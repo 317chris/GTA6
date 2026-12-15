@@ -1,0 +1,1126 @@
+{
+  "schema": "gta6-weapons-ledger/1",
+  "generated": "2026-12-15T12:48:00-05:00",
+  "verification_values": {
+    "confirmed": "two or more independent community sources agree on the location",
+    "community-reported": "reward agreed, but location or steps differ between sources, or only one source",
+    "unverified": "named but not corroborated"
+  },
+  "weapons": [
+    {
+      "id": "assassin-nipper-38",
+      "name": "Assassin Nipper .38",
+      "category": "Handguns",
+      "base_weapon": "Nipper .38 (Scorpio compact pistol, .380, 8 rounds, suppressed)",
+      "region": "Permit Keys, Mariana County (Leonida Keys)",
+      "location": "Floor hatch of the Derelict Spy Vessel, a shipwrecked boat on the southern tip of the south-east island of Permit Keys, east of Mile Zero Air Station.",
+      "steps": [
+        "Get a boat or jet ski to the south-east island of Permit Keys, east of Mile Zero Air Station. You can also fly a plane from Mile Zero Air Station and land nearby.",
+        "At the island's southern tip, find the wrecked boat. The game calls it the Derelict Spy Vessel. Scanning it with the WANK app logs a Curiosity.",
+        "Climb onto the deck and open the hatch in the floor, mid-deck.",
+        "Take the Assassin Nipper .38 from inside. It is part of the 'spy boat' puzzle and is available from Chapter 1."
+      ],
+      "map_ref": {
+        "region": "Permit Keys, Mariana County",
+        "landmark": "Derelict Spy Vessel wreck, south-east Permit Keys, east of Mile Zero Air Station",
+        "coordinates": "-5550, -6735 (GTA Town map)",
+        "links": [
+          "https://gtatown.com/locations/unique-weapon-assassin-nipper-38-permit-keys-spy-wreck",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=Ce47LOQauQY",
+        "https://www.youtube.com/watch?v=a4w_TIL3LVs",
+        "https://www.youtube.com/watch?v=XFkxRrDs-sA"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2132168041324490847",
+        "https://x.com/i/status/2130693539331797087"
+      ],
+      "sources": [
+        "https://gtatown.com/locations/unique-weapon-assassin-nipper-38-permit-keys-spy-wreck",
+        "https://www.dexerto.com/wikis/gta-6/weapons/pistols/assassin-nipper-38/",
+        "https://www.gtabase.com/gta-6/weapons/assassin-nipper-38",
+        "https://gtaforever.com/gta-6/map/unique-weapon/",
+        "https://vice-city.app/collectibles/unique-weapons",
+        "https://www.youtube.com/watch?v=Ce47LOQauQY"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "confirmed",
+      "notes": [
+        "GTA Town, Dexerto, GTABase and GTA Forever all agree on the Permit Keys spy wreck."
+      ],
+      "embed_video_id": "Ce47LOQauQY"
+    },
+    {
+      "id": "couch-potato-mustang-357",
+      "name": "Couch Potato Mustang .357",
+      "category": "Handguns",
+      "base_weapon": "Mustang .357 (Duke Arms revolver, 6 rounds, cannot be modified)",
+      "region": "Port Gellhorn, Kelly County",
+      "location": "Hidden in an old couch stuck in a tree in front of Dunk's mobile home, off Tanglewood Ln in Port Gellhorn.",
+      "steps": [
+        "Go to Tanglewood Ln in Port Gellhorn and find Dunk's trailer.",
+        "Look for the couch hanging from a tree by ropes in front of the trailer.",
+        "Shoot the ropes to bring the couch down.",
+        "Sit on the couch to find the revolver, the Couch Potato Mustang .357."
+      ],
+      "map_ref": {
+        "region": "Port Gellhorn, Kelly County",
+        "landmark": "Couch in a tree in front of Dunk's trailer, Tanglewood Ln",
+        "coordinates": "-6458, 3682 (GTA Town map)",
+        "links": [
+          "https://gtatown.com/locations/unique-weapon-couch-potato-mustang-357-port-gellhorn",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=hdRu-p0D-MQ",
+        "https://www.youtube.com/watch?v=gHMSfKADnvw",
+        "https://www.youtube.com/shorts/-mR7oqdNycw"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2130721094642381099",
+        "https://x.com/i/status/2130854339333734886",
+        "https://x.com/i/status/2130326631101440450"
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/couch-potato-mustang-357",
+        "https://gtatown.com/locations/unique-weapon-couch-potato-mustang-357-port-gellhorn",
+        "https://gtaforever.com/gta-6/map/unique-weapon/",
+        "https://vice-city.app/collectibles/unique-weapons",
+        "https://www.youtube.com/watch?v=hdRu-p0D-MQ"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "confirmed",
+      "notes": [
+        "The Shorts link (-mR7oqdNycw) has embedding disabled, so it is a link only."
+      ],
+      "embed_video_id": "hdRu-p0D-MQ"
+    },
+    {
+      "id": "turnt-nipper-38",
+      "name": "Turnt Nipper .38",
+      "category": "Handguns",
+      "base_weapon": "Nipper .38 (Scorpio compact pistol, 8 rounds, pink-and-lime finish, cannot be modified)",
+      "region": "Bobcat Bight / Bobcat Key, Mariana County (south of Capri)",
+      "location": "On the seat of a crashed paraglider or paratrike hanging in a tree at the northern tip of Bobcat Bight.",
+      "steps": [
+        "Head to the northern tip of Bobcat Bight on the west coast of Mariana County, south of Capri. Some guides call the spot Bobcat Key.",
+        "From the sandy shoreline look up into the trees for the crashed paraglider hanging by its lines.",
+        "Shoot the lines. Beebom, quoted by Every Easter Egg, counts three. The seat drops.",
+        "Loot the Turnt Nipper .38 from the wreck."
+      ],
+      "map_ref": {
+        "region": "Bobcat Bight, Mariana County",
+        "landmark": "Crashed paratrike in a tree, northern tip of Bobcat Bight",
+        "coordinates": "-7322, -709 (GTA Town map)",
+        "links": [
+          "https://gtatown.com/locations/unique-weapon-turnt-nipper-38-bobcat-bight-paratrike",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=QZe2ZFlHMeM",
+        "https://www.youtube.com/shorts/2nU0zreQEPY"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2129780464210546827",
+        "https://x.com/i/status/2127162609824612576"
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/turnt-nipper-38",
+        "https://gtatown.com/locations/unique-weapon-turnt-nipper-38-bobcat-bight-paratrike",
+        "https://everyeasteregg.com/guides/unique-weapons",
+        "https://gtaforever.com/gta-6/map/unique-weapon/",
+        "https://www.youtube.com/watch?v=QZe2ZFlHMeM"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "confirmed",
+      "notes": [
+        "Guides word the spot differently: north tip of Bobcat Bay, Bobcat Key, or the sandy tip of Bobcat Bight. All describe the same hanging paraglider.",
+        "The Shorts link (2nU0zreQEPY) has embedding disabled, so it is a link only."
+      ],
+      "embed_video_id": "QZe2ZFlHMeM"
+    },
+    {
+      "id": "low-point-nipper-38",
+      "name": "Low Point Nipper .38 (Lucia's prologue gun)",
+      "category": "Handguns",
+      "base_weapon": "Nipper .38 (Scorpio compact pistol, 8 rounds, cannot be customized)",
+      "region": "Little Cuba, Vice City (Vice-Dale County)",
+      "location": "On top of a big round vent on the roof opposite the Payday Loans store near Rosita's Cuban Cafe, Little Cuba.",
+      "steps": [
+        "Go to the Payday Loans store from the Prologue robbery, near Rosita's Cuban Cafe in Little Cuba.",
+        "Climb from the back near the parking area onto the flat roof and head toward the canal.",
+        "Among the air-conditioning units, find the large round metal vent. The pistol sits on or inside it.",
+        "If you cannot see it, use Focus mode (click both sticks). Hold L1 (PS5) or LB (Xbox) at the prompt to take it."
+      ],
+      "map_ref": {
+        "region": "Little Cuba, Vice City",
+        "landmark": "Rooftop vent opposite Payday Loans, near Rosita's Cuban Cafe",
+        "coordinates": "-1311, 442 (GTA Town map)",
+        "links": [
+          "https://gtatown.com/locations/low-point-nipper-38",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=t7D11L5UIbA"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2127012330794090922",
+        "https://x.com/i/status/2129380903403032973"
+      ],
+      "sources": [
+        "https://everyeasteregg.com/guides/unique-weapons",
+        "https://www.gtabase.com/gta-6/weapons/low-point-nipper-38",
+        "https://gtatown.com/locations/low-point-nipper-38",
+        "https://gtaforever.com/gta-6/map/unique-weapon/",
+        "https://www.youtube.com/watch?v=t7D11L5UIbA"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "confirmed",
+      "notes": [
+        "GTABase says only Lucia can pick it up. GTA Boom and Battle Royale Fanatics, quoted by Every Easter Egg, say it unlocks for both. GTA Scoop could not confirm Jason can pick it up himself. Treat this as unresolved.",
+        "Guides report picking it up in Chapter 3."
+      ],
+      "embed_video_id": "t7D11L5UIbA"
+    },
+    {
+      "id": "presidents-pistol-russo-1922",
+      "name": "President Russo's Pistol (Russo's 1922)",
+      "category": "Handguns",
+      "base_weapon": "1922 pistol (guides call it Russo's 1922 Pistol or Russo's Legendary Pistol)",
+      "region": "Sharktooth Island, north of Waning Sands",
+      "location": "In the locked safe inside the first President Russo bunker on Sharktooth Island.",
+      "steps": [
+        "Start the trail with Jose Bermudez near the Friends of Freedom landmark in eastern Downtown Vice City. He sends you to a Little Cuba apartment with bunker blueprints, a tape recorder and a Sharktooth Island photograph.",
+        "Sail to Sharktooth Island and enter the first bunker with keypad code 010317.",
+        "Restore the power, search the desk, answer the telephone and follow the radio clues. Protocol #2 gives the order for rearranging the four radio digits.",
+        "Open the safe with code 2975 for the pistol and a picture that points to the second bunker near Big Pine."
+      ],
+      "map_ref": {
+        "region": "Sharktooth Island, north of Waning Sands",
+        "landmark": "First President Russo bunker",
+        "coordinates": null,
+        "links": [
+          "https://heistnotes.net/locations/russo-bunker-1/",
+          "https://gta6one.com/en/map/sharktooth-island-russo-bunker/",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=bNqea0o7q5Q",
+        "https://www.youtube.com/watch?v=ZpJGPRfKeh8",
+        "https://www.youtube.com/watch?v=_FKia5nNPFU"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2127100382132445301",
+        "https://x.com/i/status/2132475732286947830"
+      ],
+      "sources": [
+        "https://everyeasteregg.com/guides/unique-weapons",
+        "https://gtaforever.com/gta-6/map/unique-weapon/",
+        "https://www.youtube.com/watch?v=bNqea0o7q5Q",
+        "https://heistnotes.net/locations/russo-bunker-1/"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "confirmed",
+      "notes": [
+        "The same questline ends at the Cold War 556 rifle (see Rifles). Codes are as reported by the guides and X posts above.",
+        "No coordinates found yet. The pages linked were seen in search results only."
+      ],
+      "embed_video_id": "bNqea0o7q5Q"
+    },
+    {
+      "id": "crabshack-vf5",
+      "name": "Crabshack VF5",
+      "category": "Submachine Guns",
+      "base_weapon": "VF5 (Vom Feuer military SMG, cannot take attachments)",
+      "region": "Pelican Valley Outpost, Gullet Marsh / Southern Grassrivers, Mariana County",
+      "location": "Keypad-locked boat shack at the abandoned crab research outpost on an island in the Pelican Valley swamp.",
+      "steps": [
+        "Take Jason's boat to the Pelican Valley Outpost, a medium-sized island south-west of the 'Pelican Valley' label. Avoid swimming because of gators.",
+        "Switch on the breaker box outside the main building. Words are scratched into the floor of a bedroom. The one left uncrossed, CLEAVES, is the computer password.",
+        "Use the computer. The note reads 'Safe code = Double Success'. A giant crab jumps you in a cutscene, so press the prompt to throw it off.",
+        "The experiment list marks number 36 as the success, so the safe code is 0072. The safe holds cash and a note with the code 0212.",
+        "Enter 0212 on the boathouse keypad at the dock. The Crabshack VF5 is inside, with a bag of marked bills. Marked bills must be exchanged at a Fence."
+      ],
+      "map_ref": {
+        "region": "Southern Grassrivers / Gullet Marsh, Mariana County",
+        "landmark": "Pelican Valley Outpost, island south-west of the Pelican Valley label, near a fracking tower",
+        "coordinates": "-3982, -4073 (GTA Town map)",
+        "links": [
+          "https://gtatown.com/locations/unique-weapon-crabshack-vf5-pelican-valley-outpost",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=gcEeJaT-ibU",
+        "https://www.youtube.com/watch?v=lE9iToj2tzo"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2127512518373605856",
+        "https://x.com/i/status/2126847397909201021",
+        "https://x.com/i/status/2128179895050047984"
+      ],
+      "sources": [
+        "https://everyeasteregg.com/guides/unique-weapons",
+        "https://www.polygon.com/gta-6-giant-crab-safe-code-crabshack-vf5-smg-how-to-get-pelican-valley-outpost/",
+        "https://www.videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal/",
+        "https://www.gtabase.com/gta-6/weapons/crabshack-vf5",
+        "https://gtatown.com/locations/unique-weapon-crabshack-vf5-pelican-valley-outpost",
+        "https://gtaforever.com/gta-6/map/unique-weapon/",
+        "https://www.youtube.com/watch?v=gcEeJaT-ibU"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "confirmed",
+      "notes": [
+        "Every Easter Egg reports 15 sources. Polygon, VGC, GTABase, GTA Town and GTA Forever agree on the outpost and the 0212 door code."
+      ],
+      "embed_video_id": "gcEeJaT-ibU"
+    },
+    {
+      "id": "little-friend-w-10",
+      "name": "Little Friend W-10",
+      "category": "Submachine Guns",
+      "base_weapon": "W-10 (Wortham micro SMG, shown as a sidearm on the weapon wheel)",
+      "region": "Ocean Beach, Vice City (Vice-Dale County)",
+      "location": "Second-floor room at the Sunlite Motel off Shore Drive, Ocean Beach. This is the Scarface easter egg.",
+      "steps": [
+        "On Shore Drive, find the red awning beside the tall blue Cortez Hotel sign. Arrive between noon and 1 p.m. on the in-game clock.",
+        "Cross the patio and go up the stairs under the red awning. Try the gray door next to the glass-block window. It is locked on the first attempt.",
+        "Walk along the balcony and go down the stairs at the far end. A red convertible pulls up and a street scene plays out.",
+        "Go back up. The same door is now open. Pick up the Little Friend W-10 from the floor."
+      ],
+      "map_ref": {
+        "region": "Ocean Beach, Vice-Dale County",
+        "landmark": "Sunlite Motel, Shore Drive",
+        "coordinates": "1915, 417 (GTA Town map)",
+        "links": [
+          "https://gtatown.com/locations/little-friend-w-10",
+          "https://gtatown.com/locations/sunlite-motel",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=hLwhi1rG6O4"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2130620986626375739",
+        "https://x.com/i/status/2131104902688514513"
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/little-friend-w-10",
+        "https://gtatown.com/locations/little-friend-w-10",
+        "https://leonidalist.com/en/guides/get-the-little-friend-w-10",
+        "https://gtaforever.com/gta-6/map/unique-weapon/",
+        "https://www.youtube.com/watch?v=hLwhi1rG6O4"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "confirmed",
+      "notes": [
+        "The 12 PM to 1 PM window and the far-stairs trick appear in GTABase, Leonida List and GTA Forever."
+      ],
+      "embed_video_id": "hLwhi1rG6O4"
+    },
+    {
+      "id": "double-cross-vatra",
+      "name": "Double Cross Vatra",
+      "category": "Submachine Guns",
+      "base_weapon": "Vatra (BZI heavy SMG)",
+      "region": "Gulf Leonida, west of Bobcat Key, Mariana County",
+      "location": "On the seabed under an abandoned yacht with three bodies, west of Bobcat Key off the far west coast of Grassrivers.",
+      "steps": [
+        "Sail west of Bobcat Key to the abandoned yacht. Three floating bodies near the surface mark the spot. One X post calls the yacht the Undaunted.",
+        "Board and loot the yacht. One X post says a note on a crashed plane leads here.",
+        "Dive under the hull and scan the seabed.",
+        "Pick up the Double Cross Vatra, a unique heavy SMG."
+      ],
+      "map_ref": {
+        "region": "Gulf Leonida, Mariana County",
+        "landmark": "Yacht with three bodies, west of Bobcat Key",
+        "coordinates": "-7172, -2420 (GTA Town map)",
+        "links": [
+          "https://gtatown.com/locations/double-cross-vatra",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=yIu5oGHgLDk"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2131382831423037614",
+        "https://x.com/i/status/2126096161836523740",
+        "https://x.com/i/status/2131401706781253873"
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/double-cross-vatra",
+        "https://gtatown.com/locations/double-cross-vatra",
+        "https://www.dexerto.com/wikis/gta-6/weapons/submachine-guns/double-cross-vatra/",
+        "https://gtaforever.com/gta-6/map/unique-weapon/",
+        "https://www.youtube.com/watch?v=yIu5oGHgLDk"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "confirmed",
+      "notes": [
+        "GTA Forever calls it the 'Cocaine Yacht'. GTABase and the X posts describe the same yacht by its bodies. The yacht's name is not settled in the sources."
+      ],
+      "embed_video_id": "yIu5oGHgLDk"
+    },
+    {
+      "id": "chromium-w-10",
+      "name": "Chromium W-10",
+      "category": "Submachine Guns",
+      "base_weapon": "W-10 (Wortham SMG, silenced)",
+      "region": "La Perle, north Vice City (Vice-Dale County)",
+      "location": "Inside the trap house in La Perle, looted during the La Perle Trap House Illegal Operation. It is in the gaming room or back bedroom.",
+      "steps": [
+        "Start the La Perle Trap House Illegal Operation in La Perle, north Vice City.",
+        "Get into the house. One report enters by the back door.",
+        "The silenced SMG is in the house: GTA Forever says the gaming room, and a player's clip shows a case on the bed in the back bedroom.",
+        "Take the Chromium W-10. One report says there is no safe and you escape by car."
+      ],
+      "map_ref": {
+        "region": "La Perle, Vice City",
+        "landmark": "La Perle Trap House",
+        "coordinates": "-787, 1710 (GTA Town map)",
+        "links": [
+          "https://gtatown.com/locations/chromium-w-10",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [],
+      "x_urls": [
+        "https://x.com/i/status/2127524955147354427",
+        "https://x.com/i/status/2129126198290575697"
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/chromium-w-10",
+        "https://gtatown.com/locations/chromium-w-10",
+        "https://gtaforever.com/gta-6/map/unique-weapon/",
+        "https://rotaleonida.com/en/location/chromium-w-10-micro-smg"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "confirmed",
+      "notes": [
+        "No dedicated video found. One compilation title listed Chromium W-10, but its contents were not checked, so it is not embedded.",
+        "Which room holds the gun differs between reports (gaming room vs back bedroom)."
+      ],
+      "embed_video_id": null
+    },
+    {
+      "id": "kolt-associates-vatra",
+      "name": "Kolt & Associates Vatra",
+      "category": "Submachine Guns",
+      "base_weapon": "Vatra (BZI heavy SMG, battered and covered in stickers)",
+      "region": "Port Gellhorn, Kelly County",
+      "location": "June Warehouse (June Import & Export), a Kolt & Associates hideout in Port Gellhorn across the street from Sarena's Bargain Store. The gun is in a case or on a bench near the door.",
+      "steps": [
+        "Go to the June Warehouse in Port Gellhorn and start the June Warehouse Illegal Operation (Chapter 2 per Space4Games).",
+        "Get into the yard. Guides say to follow the fence on the eastern wall to a crack, or hop the wooden fence at the back. Clear the armed guards.",
+        "Ignore the plain Vatra on a barrel at the entrance. It is not the unique one.",
+        "Inside, take the Kolt & Associates Vatra from the gun case beside the refrigerator or on the workbench. The safe is next to it and needs no code."
+      ],
+      "map_ref": {
+        "region": "Port Gellhorn, Kelly County",
+        "landmark": "June Warehouse, across from Sarena's Bargain Store",
+        "coordinates": "-6489, 3556 (GTA Town map)",
+        "links": [
+          "https://gtatown.com/locations/kolt-associates-vatra",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [],
+      "x_urls": [],
+      "sources": [
+        "https://everyeasteregg.com/guides/unique-weapons",
+        "https://www.gtabase.com/gta-6/weapons/kolt-associates-vatra",
+        "https://gtatown.com/locations/kolt-associates-vatra",
+        "https://gtaforever.com/gta-6/map/unique-weapon/",
+        "https://leonidalist.com/en/guides/loot-june-warehouse"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "confirmed",
+      "notes": [
+        "No video or X post found yet. A video titled as a Kolt & Associates warehouse robbery exists (muCFaIQbpYs) but it was not matched to this exact gun, so it is not used.",
+        "GTA Forever's wording ('inside, on the bench next to the door') differs a little from the gun-case-by-the-refrigerator wording."
+      ],
+      "embed_video_id": null
+    },
+    {
+      "id": "hellspawn-comshot-12",
+      "name": "Hellspawn Comshot 12",
+      "category": "Shotguns",
+      "base_weapon": "Comshot 12 (Goodwin combat shotgun, 7 rounds, cannot be modified)",
+      "region": "Port Gellhorn (start) and a campsite in the mountains of North Kelly County",
+      "location": "Next to the carved wooden throne at the campsite, as the reward for the secret Satan fight.",
+      "steps": [
+        "Go alone, with no partner tagging along, to the Circles of Hell house on Gellhorn Ave in northern Port Gellhorn. Go between midnight and 4 a.m. in-game, from Chapter 2 on. The painted wall reads 'Welcome to the Hell hole'.",
+        "Talk to the metalheads Beelzebub and Dave, pick 'Having Fun?' then 'It's Good'.",
+        "Wait for Steve the Serpent's van, talk to Dave at the back and pick 'Get In'.",
+        "At the campsite, walk to the bonfire and hold L2 or LT to look into the fire. You wake in Hell with an unlimited-ammo shotgun.",
+        "Beat Satan. Kill an exploding demon to turn his health bar red, then shoot him.",
+        "You wake at the throne. Pick up the Hellspawn Comshot 12 beside it before leaving. You also get a permanent max-health boost."
+      ],
+      "map_ref": {
+        "region": "Port Gellhorn and Mount Mountain, Kelly County",
+        "landmark": "Circles of Hell house, Gellhorn Ave, then the mountain campsite throne",
+        "coordinates": "-4859, 5109 (GTA Town map, campsite)",
+        "links": [
+          "https://gtatown.com/locations/hellspawn-comshot-12",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=fA3vpQtDNgo",
+        "https://www.youtube.com/watch?v=mp__MLqedt4"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2124332947188904256",
+        "https://x.com/i/status/2125301932872884555"
+      ],
+      "sources": [
+        "https://dotesports.com/gta/guides/gta-6-hell-satan-port-gellhorn",
+        "https://www.vice.com/en/article/gta-6-hellspawn-shotgun-satan-easter-egg/",
+        "https://www.gtabase.com/gta-6/weapons/hellspawn-comshot-12",
+        "https://gtatown.com/locations/hellspawn-comshot-12",
+        "https://gtaforever.com/gta-6/map/unique-weapon/",
+        "https://www.youtube.com/watch?v=fA3vpQtDNgo"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "confirmed",
+      "notes": [
+        "Dot Esports, GTABase, GTA Town and GTA Forever agree. The Vice article was seen in search results but not opened."
+      ],
+      "embed_video_id": "fA3vpQtDNgo"
+    },
+    {
+      "id": "unpacked-comshot-12",
+      "name": "Unpacked Comshot 12",
+      "category": "Shotguns",
+      "base_weapon": "Comshot 12 (Goodwin combat shotgun, 7 rounds)",
+      "region": "Key Lento, Mariana County",
+      "location": "In a waterfront house on the north-west coast of Key Lento, leaning behind the door of the back-bedroom en-suite bathroom.",
+      "steps": [
+        "Go to the house on the north-west coast of Key Lento.",
+        "Climb the outdoor stairs to the top floor and break in.",
+        "Go to the back bedroom.",
+        "The shotgun leans against the wall behind the en-suite bathroom door. GTA Town says a note on the kitchen counter hints at it. It is free from the start of the game."
+      ],
+      "map_ref": {
+        "region": "Key Lento, Mariana County",
+        "landmark": "North-west coast house with outdoor stairs",
+        "coordinates": "-2741, -6076 (GTA Town map)",
+        "links": [
+          "https://gtatown.com/locations/unpacked-comshot-12",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [],
+      "x_urls": [
+        "https://x.com/i/status/2125912871972266040",
+        "https://x.com/i/status/2124284303404142906"
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/unpacked-comshot-12",
+        "https://gtatown.com/locations/unpacked-comshot-12",
+        "https://gtaforever.com/gta-6/map/unique-weapon/"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "confirmed",
+      "notes": [
+        "One X post describes the house as a stilt house behind the minimart in the south of Key Lento. GTABase and GTA Town say the north-west coast. Map placement still needs an in-game check."
+      ],
+      "embed_video_id": null
+    },
+    {
+      "id": "smuggler-gorse-425",
+      "name": "Smuggler Gorse 425",
+      "category": "Shotguns",
+      "base_weapon": "Gorse 425 (Fortune & Son stubby pump shotgun)",
+      "region": "Permit Keys, east of Mile Zero Air Station",
+      "location": "Beside or on the deck of a tilted, beached smuggler's boat on a small islet in Permit Keys.",
+      "steps": [
+        "Take a boat to the northern Permit Keys islet east of Mile Zero Air Station.",
+        "Walk to the tilted wooden smuggler's boat in the mangroves. Cigar crates mark it.",
+        "Pick up the shotgun beside the hull, or on the deck."
+      ],
+      "map_ref": {
+        "region": "Permit Keys, Mariana County",
+        "landmark": "Beached smuggler boat, islet east of Mile Zero Air Station",
+        "coordinates": "-6113, -5959 (GTA Town map)",
+        "links": [
+          "https://gtatown.com/locations/unique-weapon-smuggler-gorse-425-permit-keys",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [],
+      "x_urls": [
+        "https://x.com/i/status/2124243711768797281",
+        "https://x.com/i/status/2130341131372138737"
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/smuggler-gorse-425",
+        "https://gtatown.com/locations/unique-weapon-smuggler-gorse-425-permit-keys",
+        "https://gtaforever.com/gta-6/map/unique-weapon/",
+        "https://vice-city.app/collectibles/unique-weapons"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "confirmed",
+      "notes": [
+        "GTA Forever and Vice-City.app group it under the Outer or Western Keys. GTABase and GTA Town say Permit Keys. All describe the same smuggler boat.",
+        "One X post links a YouTube Shorts video, but the video ID was not seen in the result, so it is not embedded."
+      ],
+      "embed_video_id": null
+    },
+    {
+      "id": "dirty-drifter",
+      "name": "Dirty Drifter",
+      "category": "Shotguns",
+      "base_weapon": "Drifter (Shrewsbury double-barrel shotgun)",
+      "region": "Bonanza, Lummox County",
+      "location": "In the trunk of a blue car stuck in a mudslide just off the coastal road in Bonanza.",
+      "steps": [
+        "Drive the coastal road in Bonanza, Lummox County.",
+        "Find the blue car buried in the mudslide just off the road.",
+        "Climb the bank to reach the car.",
+        "Open the trunk and take the Dirty Drifter."
+      ],
+      "map_ref": {
+        "region": "Bonanza, Lummox County",
+        "landmark": "Blue car in a mudslide off the coastal road",
+        "coordinates": "-3889, 8388 (GTA Town map)",
+        "links": [
+          "https://gtatown.com/locations/dirty-drifter",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [],
+      "x_urls": [
+        "https://x.com/i/status/2128470011358433410",
+        "https://x.com/i/status/2124262636309369205"
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/dirty-drifter",
+        "https://gtatown.com/locations/dirty-drifter",
+        "https://gtaforever.com/gta-6/map/unique-weapon/",
+        "https://game8.co/games/GTA-6/archives/640034"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "confirmed",
+      "notes": [
+        "The Game8 page was seen in search results only."
+      ],
+      "embed_video_id": null
+    },
+    {
+      "id": "cpd-moreland-850",
+      "name": "CPD Moreland 850",
+      "category": "Shotguns",
+      "base_weapon": "Moreland 850 (Fortune & Son pump shotgun)",
+      "region": "Capri, Mariana County",
+      "location": "Open trunk of a police car by the exit of the hidden cells in the secret 'By Invitation Only' mission.",
+      "steps": [
+        "In Capri (an X post says Beacon Circle), get a 1- or 2-star wanted level from the Capri police and surrender.",
+        "The cops lock you in a hidden cage, which starts the secret mission 'By Invitation Only' ('Capri Cops Kidnap You').",
+        "Break out of the cells.",
+        "Before you escape, take the shotgun from the open trunk of the police car on the right of the exit. If you leave without it you may never get it again."
+      ],
+      "map_ref": {
+        "region": "Capri, Mariana County",
+        "landmark": "Capri police hidden cells and the police car at the exit",
+        "coordinates": "-6938, 197 (GTA Town map)",
+        "links": [
+          "https://gtatown.com/locations/cpd-moreland-850",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=UbxIGGcT2SI",
+        "https://www.youtube.com/watch?v=ZQWt3IJeefY"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2125990738005549405",
+        "https://x.com/i/status/2128839862359146678"
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/cpd-moreland-850",
+        "https://gtatown.com/locations/cpd-moreland-850",
+        "https://gtaforever.com/gta-6/map/unique-weapon/",
+        "https://www.youtube.com/watch?v=UbxIGGcT2SI",
+        "https://www.youtube.com/watch?v=ZQWt3IJeefY"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "confirmed",
+      "notes": [
+        "Missable if you leave the cells without the gun."
+      ],
+      "embed_video_id": "UbxIGGcT2SI"
+    },
+    {
+      "id": "cockroach-xtreme-556",
+      "name": "Cockroach Xtreme 556",
+      "category": "Rifles",
+      "base_weapon": "556 Assault Rifle (Duke Arms, 40-round magazine, built-in suppressor, cannot be customized)",
+      "region": "Tequesta, Vice-Dale County",
+      "location": "Behind a stack of toilet paper in the one-car garage in the Sunrise Motel courtyard, across from the Vice Seven Condominiums gym, Tequesta.",
+      "steps": [
+        "Head to Tequesta in Vice-Dale County, east of the airport and west of Tequesta Retreat.",
+        "Find the Sunrise Motel. The storage unit is a one-car garage in its courtyard, entered from the south, across from the Vice Seven Condominiums gym.",
+        "Walk into the unlocked unit and knock down the stack of toilet paper at the back.",
+        "Take the Cockroach Xtreme 556. The Deever Tech GLR40 grenade launcher, body armor and frag grenades are in the same spot. Stow the GLR40 in a vehicle trunk, because you lose it if you die."
+      ],
+      "map_ref": {
+        "region": "Tequesta, Vice-Dale County",
+        "landmark": "Sunrise Motel courtyard garage, Bayside Dr",
+        "coordinates": "-948, -933 (GTA Town map)",
+        "links": [
+          "https://gtatown.com/locations/cockroach-xtreme-556",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=PuzvFixTFeA"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2131864875060330945",
+        "https://x.com/i/status/2127857015678812498"
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/cockroach-xtreme-556",
+        "https://gta6-life.com/en/guides/gta-6-cockroach-xtreme-556/",
+        "https://vicepulse.org/t/gta6-tequesta-storage-cockroach-xtreme-556",
+        "https://gtatown.com/locations/cockroach-xtreme-556",
+        "https://gtaforever.com/gta-6/map/unique-weapon/",
+        "https://everyeasteregg.com/guides/unique-weapons",
+        "https://vice-city.app/collectibles/unique-weapons"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "confirmed",
+      "notes": [
+        "Every Easter Egg notes the unit is described as a back storeroom by one guide and a courtyard garage by Dexerto, GTABase and Space4Games. Most sources say courtyard garage.",
+        "VicePulse labels its own entry 'Unconfirmed'. It credits the embedded TFGaming video for this location.",
+        "The embedded video's title is 'How to Get the BEST FREE Rifle in GTA 6!'. VicePulse is the source for the match."
+      ],
+      "embed_video_id": "PuzvFixTFeA"
+    },
+    {
+      "id": "black-eagle-import-m306-tmr",
+      "name": "Black Eagle Import M306 TMR",
+      "category": "Rifles",
+      "base_weapon": "M306 TMR (Hillinger tactical rifle, built-in suppressor, adjustable zoom scope)",
+      "region": "Balsero, west of Vice City (Vice-Dale County)",
+      "location": "Caged room at the back of the Black Eagle warehouse beside the Black Eagle Ammu-Nation in Balsero.",
+      "steps": [
+        "Go to the Black Eagle Ammu-Nation in Balsero and the warehouse on its right side. Enter through the open garage, or the front or side door.",
+        "Take out or knock out the workers, some of whom are armed.",
+        "At the back, use the forklift to move the pallets blocking the caged room. Or, as Lucia, go past the barred door behind the cargo truck, turn left and squeeze between the boxes and the chain-link fence.",
+        "Take the rifle from the weapon case on the table. It is free and cannot be bought or customised."
+      ],
+      "map_ref": {
+        "region": "Balsero, Vice-Dale County",
+        "landmark": "Black Eagle warehouse next to Black Eagle Ammu-Nation, beside Griffin Shooting Range",
+        "coordinates": "-2586, 1404 (GTA Town map)",
+        "links": [
+          "https://gtatown.com/locations/unique-weapon-black-eagle-m306-tmr-balsero",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [],
+      "x_urls": [
+        "https://x.com/i/status/2128840475188908126",
+        "https://x.com/i/status/2129336466883203355"
+      ],
+      "sources": [
+        "https://everyeasteregg.com/guides/unique-weapons",
+        "https://www.gtabase.com/gta-6/weapons/black-eagle-import-m306-tmr",
+        "https://gtatown.com/locations/unique-weapon-black-eagle-m306-tmr-balsero",
+        "https://gtaforever.com/gta-6/map/unique-weapon/",
+        "https://vice-city.app/collectibles/unique-weapons"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "confirmed",
+      "notes": [
+        "The warehouse also holds the Black Eagle Import Kalinga .50 pistol (safe code reports differ: 789987 vs 031462). It is not yet documented in this ledger.",
+        "GTABase says only Lucia can reach the M306 TMR. Game Rant, quoted by Every Easter Egg, describes a forklift route that does not mention this limit.",
+        "One video title ('SECRET SNIPER RARE RIFLE') may be about this gun, but it was not matched, so it is not used."
+      ],
+      "embed_video_id": null
+    },
+    {
+      "id": "cold-war-556",
+      "name": "Cold War 556",
+      "category": "Rifles",
+      "base_weapon": "556 Assault Rifle (Duke Arms, 30-round magazine, cannot be modified)",
+      "region": "Big Pine, North Mariana County (Grassrivers)",
+      "location": "Leaning against a wooden crate at the back of the vehicle bay in the IAA Black Site bunker, the second President Russo bunker, near Big Pine.",
+      "steps": [
+        "Run the first Russo bunker chain on Sharktooth Island (see President Russo's Pistol). The safe's picture points to the second bunker.",
+        "The second bunker is in the woods of southern North Mariana County between Big Pine and Tola Bay, south of Richardson Hunting Supplies. Look for a hatch in the ground and a keypad on a nearby tree.",
+        "Enter keypad code 085355 (it spells OBSESS on a calculator).",
+        "In the hangar, take the Cold War 556 from the wooden crate at the back. The hangar also gives you ammo, a frag grenade and a Hauners Ridgway armored vehicle."
+      ],
+      "map_ref": {
+        "region": "Big Pine, North Mariana County",
+        "landmark": "IAA Black Site bunker hatch in the woods between Big Pine and Tola Bay",
+        "coordinates": "-5698, -1572 (GTA Town map)",
+        "links": [
+          "https://gtatown.com/locations/cold-war-556",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=bNqea0o7q5Q",
+        "https://www.youtube.com/watch?v=ZpJGPRfKeh8",
+        "https://www.youtube.com/watch?v=_FKia5nNPFU"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2126817924287533137",
+        "https://x.com/i/status/2129836691599028624"
+      ],
+      "sources": [
+        "https://gta6.house/library/weapons/cold-war-556-assault-rifle",
+        "https://www.gtabase.com/gta-6/weapons/cold-war-556",
+        "https://gtatown.com/locations/cold-war-556",
+        "https://everyeasteregg.com/guides/unique-weapons",
+        "https://gtaforever.com/gta-6/map/unique-weapon/",
+        "https://www.youtube.com/watch?v=bNqea0o7q5Q"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "confirmed",
+      "notes": [
+        "The same video covers the Russo pistol and this rifle."
+      ],
+      "embed_video_id": "bNqea0o7q5Q"
+    },
+    {
+      "id": "copperheads-w-14",
+      "name": "Copperheads W-14",
+      "category": "Rifles",
+      "base_weapon": "W-14 (Wortham suppressed tactical rifle with an Ambrosia Copperheads wrap)",
+      "region": "Port Millport, Lummox County",
+      "location": "Inside a locked shipping container at the Millport harbor, north-east of Millport.",
+      "steps": [
+        "Reach Chapter 3 of the story. The tool that cuts open containers comes from that chapter.",
+        "Go to the container yard at the Millport harbor, north-east of Millport.",
+        "Find the yellow container full of sporting goods (GTABase and GTA Forever). A Turkish-language X post citing 100% Guides says it is a locked orange container on the second tier.",
+        "Cut the lock with the tool and take the rifle."
+      ],
+      "map_ref": {
+        "region": "Port Millport, Lummox County",
+        "landmark": "Millport harbor container yard",
+        "coordinates": "-910, 6906 (GTA Town map)",
+        "links": [
+          "https://gtatown.com/locations/copperheads-w-14",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=fVxFt-4r8SE"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2130715291055214962",
+        "https://x.com/i/status/2132559076920053852"
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/copperheads-w-14",
+        "https://gtatown.com/locations/copperheads-w-14",
+        "https://gtaforever.com/gta-6/map/unique-weapon/",
+        "https://www.youtube.com/watch?v=fVxFt-4r8SE"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "confirmed",
+      "notes": [
+        "Container colour differs between reports (yellow vs orange). The harbor and the cut-open container are consistent."
+      ],
+      "embed_video_id": "fVxFt-4r8SE"
+    },
+    {
+      "id": "drug-mule-kz-59",
+      "name": "Drug Mule KZ-59",
+      "category": "Rifles",
+      "base_weapon": "KZ-59 (Kozlov assault rifle, full-auto)",
+      "region": "Riquezas Keys, Leonida Bay (Mariana County)",
+      "location": "Underwater beneath a sunken speedboat off the north coast of Riquezas Keys, north-west of Mile Zero Air Station.",
+      "steps": [
+        "Take a jet ski or boat to the north coast of Riquezas Keys, north-west of Mile Zero Air Station.",
+        "Look for floating packages and debris on the surface.",
+        "Dive straight down to the sunken speedboat.",
+        "The rifle is under the boat. Pick it up."
+      ],
+      "map_ref": {
+        "region": "Riquezas Keys, Leonida Bay",
+        "landmark": "Sunken speedboat marked by floating packages",
+        "coordinates": "-7471, -5339 (GTA Town map)",
+        "links": [
+          "https://gtatown.com/locations/drug-mule-kz-59",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [],
+      "x_urls": [
+        "https://x.com/i/status/2127811114180165850",
+        "https://x.com/i/status/2130693539331797087"
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/drug-mule-kz-59",
+        "https://gtatown.com/locations/drug-mule-kz-59",
+        "https://gtaforever.com/gta-6/map/unique-weapon/",
+        "https://mappulse.gg/gta-6/unique-weapons/drug-mule-kz-59"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "confirmed",
+      "notes": [
+        "MapPulse lists the area as Grassrivers. GTABase, GTA Town and X posts place it off Riquezas Keys.",
+        "No dedicated video found. A generic '30 SECRET Unique Weapon Locations' compilation appeared but was not checked."
+      ],
+      "embed_video_id": null
+    },
+    {
+      "id": "internal-affairs-ff-sr",
+      "name": "Internal Affairs FF-SR",
+      "category": "Sniper Rifles",
+      "base_weapon": "FF-SR (Fairview Firearms bolt-action sniper rifle, 10 rounds, suppressed)",
+      "region": "Washington Beach, Vice Beach (Vice-Dale County)",
+      "location": "North-west edge of the roof deck of the tallest building on this stretch of Northside Ave, the skyscraper with a helipad (C. Palms Condos per Game8). Appears after the UFO sniper easter egg.",
+      "steps": [
+        "Go to the top deck of a parking garage in Washington Beach at night. Look for a paranoid man talking on his phone inside his car and let the encounter play out. Rest until evening and come back if he is not there.",
+        "Go to the tallest skyscraper along Northside Avenue, the one with a rooftop helipad (C. Palms Condos).",
+        "Take the elevator to the roof, climb the stairs and head straight.",
+        "The rifle is on the north-west side of the roof deck, by the slats. The easter egg also places the IAA SMS-01 and FIB SM-69 snipers on two other rooftops."
+      ],
+      "map_ref": {
+        "region": "Washington Beach, Vice Beach",
+        "landmark": "Helipad skyscraper on Northside Ave (C. Palms Condos)",
+        "coordinates": "1604, 2539 (GTA Town map)",
+        "links": [
+          "https://gtatown.com/locations/internal-affairs-ff-sr",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=tbscfE5hCMU"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2129215331948286238",
+        "https://x.com/i/status/2127356392021664134",
+        "https://x.com/i/status/2130352780439372132"
+      ],
+      "sources": [
+        "https://game8.co/games/GTA-6/archives/641833",
+        "https://www.gtabase.com/gta-6/weapons/internal-affairs-ff-sr",
+        "https://gtatown.com/locations/internal-affairs-ff-sr",
+        "https://gtaforever.com/gta-6/map/unique-weapon/",
+        "https://vice-city.app/collectibles/unique-weapons",
+        "https://www.youtube.com/watch?v=tbscfE5hCMU"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "confirmed",
+      "notes": [
+        "One X post names the building 'Crimson Palms condos'. Game8 says 'C. Palms Condos'."
+      ],
+      "embed_video_id": "tbscfE5hCMU"
+    },
+    {
+      "id": "kingfishers-laird-350",
+      "name": "Kingfishers Laird 350",
+      "category": "Sniper Rifles",
+      "base_weapon": "Laird 350 (Fortune & Son sniper rifle; guides call it a fully upgraded gold or legendary rifle)",
+      "region": "Manatee Motel, Gullet Marsh / Pelican Valley, south-west of Hamlet (Mariana County)",
+      "location": "Weapon case in a room at the Manatee Motel, looted during the Manatee Motel Illegal Operation.",
+      "steps": [
+        "Go to the Manatee Motel in the Pelican Valley swamp, south-west of Hamlet.",
+        "A tiger is loose in the motel. Kill it.",
+        "Keep the wall to your right and go to the next room with the open door.",
+        "Take the Kingfishers Laird 350 from the case. There is also a safe with about $1,000 to $2,000 and some cocaine bricks."
+      ],
+      "map_ref": {
+        "region": "Southern Grassrivers / Gullet Marsh, Mariana County",
+        "landmark": "Manatee Motel, Pelican Valley",
+        "coordinates": "-3011, -4131 (GTA Town map)",
+        "links": [
+          "https://gtatown.com/locations/kingfishers-laird-350-legendary-sniper-rifle",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=PTyRl3e3_6o",
+        "https://www.youtube.com/watch?v=EFJdx_gBMBw"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2123559074373501435",
+        "https://x.com/i/status/2125313963030135027"
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/kingfishers-laird-350",
+        "https://gtatown.com/locations/kingfishers-laird-350-legendary-sniper-rifle",
+        "https://vicepulse.org/t/gta6-manatee-motel-kingfishers-laird-350",
+        "https://gtaforever.com/gta-6/map/unique-weapon/",
+        "https://everyeasteregg.com/guides/unique-weapons"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "confirmed",
+      "notes": [
+        "Cash amounts vary between guides ($997, $1,012, about $2,000).",
+        "The embedded video's title is 'How to Get a FREE Weapon Early in GTA 6! (Don't Buy It)' by VicePointGTA. VicePulse is the source for the match."
+      ],
+      "embed_video_id": "PTyRl3e3_6o"
+    },
+    {
+      "id": "cruel-huntsmans-sm-69",
+      "name": "Cruel Huntsman's SM-69",
+      "category": "Sniper Rifles",
+      "base_weapon": "SM-69 (Shrewsbury hunting sniper rifle)",
+      "region": "Pelican Valley marsh, Southern Grassrivers (Mariana County)",
+      "location": "On the boardwalk between the two buildings of a ruined hunter's cabin in the Pelican Valley marsh, next to alligator carcasses.",
+      "steps": [
+        "Take an airboat or 4x4 into the Pelican Valley marsh, between Watson Bay and Hamlet. The map marker is slightly east of the Pelican Valley name label.",
+        "Find the wooden cabin on stilts. It is wrecked and blood-soaked.",
+        "Pick up the rifle and sniper ammo from the boardwalk (some guides say inside the cabin or beneath a body at a window).",
+        "The Swamp Bait Akulus revolver is in the same cabin. No fight is needed. It is a Chapter 1 pickup."
+      ],
+      "map_ref": {
+        "region": "Southern Grassrivers, Mariana County",
+        "landmark": "Hunter's cabin, Pelican Valley marsh",
+        "coordinates": "-3570, -4087 (GTA Town map)",
+        "links": [
+          "https://gtatown.com/locations/unique-weapon-cruel-huntsmans-sm-69-pelican-valley-cabin",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [],
+      "x_urls": [
+        "https://x.com/i/status/2125717723636203760",
+        "https://x.com/i/status/2132878132969410588"
+      ],
+      "sources": [
+        "https://everyeasteregg.com/guides/unique-weapons",
+        "https://www.gtabase.com/gta-6/weapons/cruel-huntsmans-sm-69",
+        "https://gtatown.com/locations/unique-weapon-cruel-huntsmans-sm-69-pelican-valley-cabin",
+        "https://gtaforever.com/gta-6/map/unique-weapon/",
+        "https://eggflag.com/gta-6/secrets/two-unique-guns-in-a-ruined-swamp-cabin-in-pelican-valley"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "confirmed",
+      "notes": [
+        "Guides disagree on whether the rifle is on the boardwalk, inside the cabin, or under a body at a window. GTABase puts the cabin in Marion County, which is probably a typo for Mariana County.",
+        "No dedicated video found. The compilation '20+ SECRET Legendary Weapons' appeared in search but was not checked."
+      ],
+      "embed_video_id": null
+    },
+    {
+      "id": "hunters-laird-350",
+      "name": "Hunter's Laird 350",
+      "category": "Sniper Rifles",
+      "base_weapon": "Laird 350 (Fortune & Son sniper rifle)",
+      "region": "South of Hamlet / Grassrivers marsh (exact spot disputed)",
+      "location": "Reward from a random event: help two hunters (one injured, named Todd) and drive him to the hospital.",
+      "steps": [
+        "Drive the road south of Hamlet and listen for a gunshot. Two hunters, one injured by a friendly-fire shot while wearing deer antlers, need help.",
+        "Take their pickup if prompted and drive the injured hunter to the hospital (reports differ on which: ER, medical center in Port Gellhorn, or the hospital).",
+        "Fights may break out on the way.",
+        "The hunter hands over the Hunter's Laird 350 when you drop him off. Check a weapon locker afterwards to confirm it is counted as owned."
+      ],
+      "map_ref": {
+        "region": "Watson Bay / Grassrivers, south of Hamlet",
+        "landmark": "Roadside hunters event south of Hamlet",
+        "coordinates": "-4674, -3698 (GTA Town map)",
+        "links": [
+          "https://gtatown.com/locations/hunters-laird-350",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=Lxml9_VNlMA"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2128234538480312543",
+        "https://x.com/i/status/2128082079694852212"
+      ],
+      "sources": [
+        "https://everyeasteregg.com/guides/unique-weapons",
+        "https://www.gtabase.com/gta-6/weapons/hunters-laird-350",
+        "https://gtatown.com/locations/hunters-laird-350",
+        "https://gtaforever.com/gta-6/map/unique-weapon/",
+        "https://www.youtube.com/watch?v=Lxml9_VNlMA",
+        "https://gta6ops.com/database/hunters-laird-350/"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "community-reported",
+      "notes": [
+        "The event location differs: an intersection south of Hamlet (FandomWire), a back road near Hamlet in Grassrivers (GTA Boom), Watson Bay (GTA Town). The reward is consistent.",
+        "Some guides say the event can be missed."
+      ],
+      "embed_video_id": "Lxml9_VNlMA"
+    },
+    {
+      "id": "twins-laird-350",
+      "name": "Twin's Laird 350",
+      "category": "Sniper Rifles",
+      "base_weapon": "Laird 350 (Fortune & Son sporting sniper rifle)",
+      "region": "Tallaloko / Mount Kalaga National Park, Lummox County",
+      "location": "On the ground below a small hunting platform in the woods just east of Kalaga Reservoir, at the scene of a hunting accident.",
+      "steps": [
+        "Go to Mount Kalaga National Park, by the Kalaga Reservoir in Lummox County.",
+        "Find the old hunting stand or sniper tower in the woods east of the reservoir.",
+        "The hunter who fell is on the ground beneath it.",
+        "Loot the Twin's Laird 350. A hunting magazine and a phone are at the top of the tower."
+      ],
+      "map_ref": {
+        "region": "Tallaloko, Lummox County",
+        "landmark": "Hunting platform east of Kalaga Reservoir",
+        "coordinates": "-2630, 6810 (GTA Town map)",
+        "links": [
+          "https://gtatown.com/locations/twins-laird-350",
+          "https://gtaforever.com/gta-6/map/unique-weapon/"
+        ]
+      },
+      "video_urls": [],
+      "x_urls": [
+        "https://x.com/i/status/2126439674537541953",
+        "https://x.com/i/status/2129296649738494152",
+        "https://x.com/i/status/2129688551470108986"
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/weapons/twins-laird-350",
+        "https://gtatown.com/locations/twins-laird-350",
+        "https://gtaforever.com/gta-6/map/unique-weapon/",
+        "https://gta-help.com/en/locations/twins-laird-350/unique-weapon-013/"
+      ],
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "verification": "confirmed",
+      "notes": [
+        "No dedicated video found. Game8 and GTABase list it as a unique Laird 350."
+      ],
+      "embed_video_id": null
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "note": "Named in community maps (GTA Forever) but not yet in weapons.json. Promote to weapons.json once steps, a map reference and two sources are confirmed.",
+  "source": "https://gtaforever.com/gta-6/map/unique-weapon/",
+  "retrieved": "2026-12-15",
+  "items": [
+    {
+      "name": "Martha's 1922 Pistol",
+      "hint": "Outlaw's Cabin fireplace, north of Moreau (Game Rant says east of the Bonanza shed)"
+    },
+    {
+      "name": "Lyle's H&L .38",
+      "hint": "Trunk of a car in the old barn at a Bonanza dead end"
+    },
+    {
+      "name": "Deadringer 1922",
+      "hint": "Mobile home on the south bank of the Moreau River, East Lummox County"
+    },
+    {
+      "name": "Money Bag 1922",
+      "hint": "Same trailer as the Deadringer 1922"
+    },
+    {
+      "name": "Donnie's H&L .38",
+      "hint": "Boot of Donnie's red Blista during the Chapter 1 mission Don Gone (missable)"
+    },
+    {
+      "name": "Stoner K17 MCD",
+      "hint": "Room 115, Big Day Motel off US-35, north of Ambrosia"
+    },
+    {
+      "name": "The Patriarch DRX",
+      "hint": "Underwater by a sunken car in south-west Kalaga Reservoir"
+    },
+    {
+      "name": "Black Eagle Import Kalinga .50",
+      "hint": "Safe in the Black Eagle warehouse, Balsero (code reports differ)"
+    },
+    {
+      "name": "Convict Kalinga .50",
+      "hint": "Collapsed tunnel at the Escaped Prisoners barn above Leonida State Prison"
+    },
+    {
+      "name": "Swamp Bait Akulus",
+      "hint": "Same Pelican Valley cabin as Cruel Huntsman's SM-69"
+    },
+    {
+      "name": "Kingfishers W-22",
+      "hint": "Fishing Shacks, Wetman Bay"
+    },
+    {
+      "name": "Gun Nut SMS-01",
+      "hint": "Key Lento house, two spots reported"
+    },
+    {
+      "name": "Mister Mangrove Laird 350",
+      "hint": "Reward of Kirk's Help Kirk Find Mr. Mangrove mission (night only)"
+    },
+    {
+      "name": "Island Poacher FF-50",
+      "hint": "Looted from the hunter on Hyde Island"
+    },
+    {
+      "name": "IAA SMS-01 and FIB SM-69",
+      "hint": "Other two rooftop snipers from the UFO sniper easter egg"
+    },
+    {
+      "name": "Mercenary LMG 6",
+      "hint": "Northern tip of the Port Vice City cargo island"
+    },
+    {
+      "name": "Kingpin Heathen",
+      "hint": "Vespucci Mansion criminal activity, and a second Kingpin Heathen spot with two safes"
+    },
+    {
+      "name": "Hostile Super400",
+      "hint": "Mill Station Radar Base Illegal Operation, Grassrivers"
+    },
+    {
+      "name": "Gutterball Moreland 850",
+      "hint": "Kingpin Bowling Illegal Operation, Port Gellhorn"
+    },
+    {
+      "name": "Buntosaurus Bat",
+      "hint": "Batting cage at Dino Golf, Emerald Springs"
+    }
+  ]
+}
