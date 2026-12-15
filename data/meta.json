@@ -1,0 +1,22 @@
+{
+  "last_updated": "2026-12-15T12:48:00-05:00",
+  "last_updated_text": "Tuesday, Dec 15, 2026, 12:48 PM ET",
+  "game_status": {
+    "released": "2026-11-19",
+    "platforms": [
+      "PS5",
+      "Xbox Series X|S"
+    ],
+    "pc_announced": false,
+    "latest_patch": "1.003.001 (PS5) / 1.0.3.1 (Xbox)",
+    "latest_patch_date": "2026-12-08"
+  },
+  "counts": {
+    "total": 25,
+    "Handguns": 5,
+    "Submachine Guns": 5,
+    "Shotguns": 5,
+    "Rifles": 5,
+    "Sniper Rifles": 5
+  }
+}

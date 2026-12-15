@@ -1,0 +1,217 @@
+{
+  "generated": "2026-12-15T12:48:00-05:00",
+  "items": [
+    {
+      "date": "2026-12-15",
+      "kind": "Community",
+      "title": "Community maps now list 117 to 224 unique weapon variants",
+      "summary": "Counts differ by map: GTA Forever lists 117, Sixth Star 116, and Vice-City.app showed 148 when opened and 224 in its search description. Only some spots are placed by two independent maps, so locations still need in-game checking.",
+      "sources": [
+        {
+          "label": "GTA Forever map",
+          "url": "https://gtaforever.com/gta-6/map/unique-weapon/"
+        },
+        {
+          "label": "Vice-City.app list",
+          "url": "https://vice-city.app/collectibles/unique-weapons"
+        },
+        {
+          "label": "Sixth Star list",
+          "url": "https://sixthstar.net/locations/gta-6-unique-weapon-locations/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "Platform news",
+      "title": "Microsoft reverses Xbox suspensions tied to a GTA 6 achievement name",
+      "summary": "Some Xbox players got two-day communication bans after an achievement with profanity in its name was auto-shared and reported. Microsoft said it fixed the issue and is removing the suspensions. Digital Foundry's page was dated 'yesterday' when read on Dec 15, which puts it at Dec 14.",
+      "sources": [
+        {
+          "label": "Digital Foundry",
+          "url": "https://www.digitalfoundry.net/news/2026/12/microsoft-admits-profanity-laced-gta-6-achievement-led-to-xbox-player-chat-bans-issues-fix"
+        },
+        {
+          "label": "TheGamer (seen in search results)",
+          "url": "https://www.thegamer.com/xbox-just-banned-people-for-getting-a-gta-6-achievement/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "Community",
+      "title": "Russo bunker chain: Cold War 556 and the free armored vehicle",
+      "summary": "gta6.house updated its Cold War 556 page on Dec 14. The chain starts on Sharktooth Island and ends in the IAA Black Site hangar near Big Pine. Both guns are documented on the Rare guns page.",
+      "sources": [
+        {
+          "label": "gta6.house: Cold War 556",
+          "url": "https://gta6.house/library/weapons/cold-war-556-assault-rifle"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "Community",
+      "title": "Scarface easter egg: the Little Friend W-10",
+      "summary": "The Sunlite Motel route in Ocean Beach has been widely posted. Leonida List updated its walkthrough on Dec 12. The 12 PM to 1 PM door trick is the key.",
+      "sources": [
+        {
+          "label": "Leonida List",
+          "url": "https://leonidalist.com/en/guides/get-the-little-friend-w-10"
+        },
+        {
+          "label": "X post",
+          "url": "https://x.com/i/status/2130620986626375739"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "Official patch",
+      "title": "Rockstar title update 1.003.001 (PS5) / 1.0.3.1 (Xbox Series X|S)",
+      "summary": "The third post-launch patch fixes progress-blocking bugs in the missions Fully Catered, Power Play and The Cartel Heist, and improves autosaves. It also fixes heat-haze graphics, merged or invisible player models, a softlock in Joey's Mod Shop, phone-map clipping, Wanted levels, Store page links, LOD pops and in-game text. Outlets list it as 'Title Update 930.087.001'. Sizes reported: about 600 MB on PlayStation and 1.78 GB on Xbox (IGN).",
+      "sources": [
+        {
+          "label": "IGN Middle East: patch notes",
+          "url": "https://me.ign.com/en/grand-theft-auto-vi/250310/gta-6-update-1003001-rockstar-releases-official-patch-notes"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/entertainment/1051883/a-few-more-fixes-for-gta-vi"
+        },
+        {
+          "label": "Insider Gaming: patch history",
+          "url": "https://insider-gaming.com/gta-6-patch-notes/"
+        },
+        {
+          "label": "GTA Playbook: official news timeline",
+          "url": "https://gtaplaybook.com/gta6/official-news/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "Platform status",
+      "title": "PC version still not announced",
+      "summary": "IGN India's explainer, updated Dec 4, says that as of Dec 2 Rockstar had not announced a PC version. Rockstar's launch announcement and Take-Two's latest results list only PS5 and Xbox Series X|S. A Q1 2027 PC window is a report, not an announcement.",
+      "sources": [
+        {
+          "label": "IGN India: GTA 6 PC release date",
+          "url": "https://in.ign.com/grand-theft-auto-vi/278600/gta-6-pc-release-date-everything-we-know-so-far"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "Community",
+      "title": "UFO sniper easter egg: three unique snipers on three rooftops",
+      "summary": "Game8's walkthrough (updated Dec 4) covers the Washington Beach garage encounter that places the Internal Affairs FF-SR, IAA SMS-01 and FIB SM-69 on rooftops.",
+      "sources": [
+        {
+          "label": "Game8: Internal Affairs FF-SR",
+          "url": "https://game8.co/games/GTA-6/archives/641833"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "Official patch",
+      "title": "Rockstar update 01.003.000 (PS5): more than 100 fixes",
+      "summary": "The second patch fixed stuck or missing missions in every chapter, crashes, black screens, stuck weather, missing audio, GPS errors, Wanted levels and a first-person camera bug after using the phone. Shacknews publishes the notes under 'Title Update 930.087.001'. Outlets disagree on how that number maps to each date, so this site lists versions as 01.003.000 and 01.003.001.",
+      "sources": [
+        {
+          "label": "Shacknews: patch notes",
+          "url": "https://www.shacknews.com/article/151506/gta-6-title-update-patch-notes-11-30-26"
+        },
+        {
+          "label": "GTA Playbook: official news timeline",
+          "url": "https://gtaplaybook.com/gta6/official-news/"
+        },
+        {
+          "label": "Insider Gaming: patch history",
+          "url": "https://insider-gaming.com/gta-6-patch-notes/"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "Community",
+      "title": "Giant crab puzzle at Pelican Valley Outpost: the Crabshack VF5",
+      "summary": "The earliest X post found for this puzzle is dated Nov 30. Polygon and VGC both have walkthroughs. The page date was not shown on the Polygon copy that was read.",
+      "sources": [
+        {
+          "label": "Polygon",
+          "url": "https://www.polygon.com/gta-6-giant-crab-safe-code-crabshack-vf5-smg-how-to-get-pelican-valley-outpost/"
+        },
+        {
+          "label": "VGC",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal/"
+        },
+        {
+          "label": "X post",
+          "url": "https://x.com/i/status/2127512518373605856"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "kind": "Community",
+      "title": "Satan boss fight: the Hellspawn Comshot 12",
+      "summary": "Dot Esports' guide (last updated Nov 26) explains the late-night Circles of Hell encounter in Port Gellhorn and the shotgun reward.",
+      "sources": [
+        {
+          "label": "Dot Esports",
+          "url": "https://dotesports.com/gta/guides/gta-6-hell-satan-port-gellhorn"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "kind": "Official patch",
+      "title": "First post-launch update, 01.002.002 (PS5) / 1.0.2.2 (Xbox)",
+      "summary": "Seven fixes, including crashes, stuck weather and autosaving, according to the GTA Playbook timeline. Insider Gaming lists it as crashing fixes, weather adjustments and autosaves.",
+      "sources": [
+        {
+          "label": "GTA Playbook: official news timeline",
+          "url": "https://gtaplaybook.com/gta6/official-news/"
+        },
+        {
+          "label": "Insider Gaming: patch history",
+          "url": "https://insider-gaming.com/gta-6-patch-notes/"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "kind": "Industry",
+      "title": "Take-Two reports $3.79 billion in day-one sales",
+      "summary": "As summarised by GTA Playbook, which says Take-Two gave that figure on Nov 20. This site did not open the Take-Two release for the sales claim, so treat the number as second-hand.",
+      "sources": [
+        {
+          "label": "GTA Playbook: official news timeline",
+          "url": "https://gtaplaybook.com/gta6/official-news/"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "kind": "Official release",
+      "title": "Grand Theft Auto VI is out on PS5 and Xbox Series X|S",
+      "summary": "Rockstar's 'Out Now' page and Take-Two's press release confirm availability worldwide for PlayStation 5 and Xbox Series X|S. The story follows Jason and Lucia across the state of Leonida. The soundtrack album, with 34 original tracks, was announced for the same day. The game is rated M by the ESRB.",
+      "sources": [
+        {
+          "label": "Rockstar Games: Out Now",
+          "url": "https://www.rockstargames.com/VI/out-now"
+        },
+        {
+          "label": "Take-Two press release",
+          "url": "https://www.take2games.com/ir/news/grand-theft-auto-vi-now-available"
+        },
+        {
+          "label": "Rockstar Store",
+          "url": "https://store.rockstargames.com/game/buy-gta-vi"
+        }
+      ]
+    }
+  ]
+}
