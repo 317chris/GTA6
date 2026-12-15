@@ -72,6 +72,15 @@ Hidden controller techniques live in `data/controls.json` and `controls.html`. `
 3. Mirror it into `controls.html` inside its category. The checkbox `data-weapon-id` is the technique id. The scripts are `assets/tracker.js` with `data-store="controls"` and `assets/controls.js`. Show Xbox and PlayStation on separate labeled rows. Chip only the button names that are already in the input string.
 4. Set `mapped_from` to `playstation` or `xbox` only when the source gave one platform and the other row was filled with the mapping in `button_mapping`. Show that note on the card. Put input disagreements in `input_dispute`, which the page shows on the disputed marker.
 
+## Secrets
+
+Easter eggs, secret encounters, and mysteries live in `data/secrets.json` and `secrets.html`. `data/secrets-backlog.json` holds names that are not written up. Do not invent a location, step, trigger, reward, video ID, or post URL.
+
+1. Never change an existing `egg-` id. Done-it progress is `localStorage` key `leonida-files.secrets.found.v1`. Guns, cars, loot, and controls keep their own keys.
+2. A new entry needs the same fields as the current ones, including `requirement_type` (`free-roam`, `chapter`, `mission`, `chapter+mission`, or `unknown`), `chapter`, `mission`, `requirement_dispute`, `trigger`, `missable`, `one_time`, `what_it_is`, `reward`, `steps`, `embed_video_id`, `video_urls`, and `x_posts`.
+3. Mirror it into `secrets.html`. The checkbox `data-weapon-id` is the egg id. The scripts are `assets/tracker.js` with `data-store="secrets"` and `assets/secrets.js`. Badge text: `free-roam` is `Free roam`; `unknown` is `Requirement unknown`; otherwise join the chapter and mission with ` · ` when both are set. A `mission` type still shows the chapter when the ledger names one. Show `Missable` only when `missable` is true, and `One-time` only when `one_time` is true.
+4. Debunked claims stay in `hoaxes_excluded` and on the page under "Debunked hoaxes — not real". Do not promote a hoax into the ledger.
+
 ## Notify the owner
 
 Tell the owner about significant new findings: a new official patch, a PC announcement, a new weapon in any category, or a correction to an existing location. Routine timestamp-only runs do not need a message.
@@ -85,11 +94,13 @@ Tell the owner about significant new findings: a new official patch, a PC announ
 | `cars.html` | The standout-vehicle guide, same card pattern as the guns page. Checkbox `data-weapon-id` is the car id. |
 | `loot.html` | The high-value loot guide, same card pattern. Checkbox `data-weapon-id` is the item id. |
 | `controls.html` | Hidden controller techniques. Xbox and PlayStation rows. Checkbox `data-weapon-id` is the technique id. |
+| `secrets.html` | Easter eggs, encounters, and mysteries. Checkbox `data-weapon-id` is the `egg-` id. |
 | `rare-guns.html`, `rare-cars.html`, `rare-loot.html` | Redirects to `guns.html`, `cars.html`, and `loot.html`. They keep the `#hash`. Do not put content here. |
 | `news.html` | Dated news and community discoveries. |
 | `assets/style.css` | Shared dark theme, including the found-state, progress-bar, and requirement-badge styles. |
-| `assets/tracker.js` | Checklist progress. Guns use `leonida-files.found.v1`. Cars use `leonida-files.cars.found.v1` (`data-store="cars"`). Loot uses `leonida-files.loot.found.v1` (`data-store="loot"`). Controls use `leonida-files.controls.found.v1` (`data-store="controls"`). Totals come from the cards on that page. |
+| `assets/tracker.js` | Checklist progress. Guns use `leonida-files.found.v1`. Cars use `leonida-files.cars.found.v1` (`data-store="cars"`). Loot uses `leonida-files.loot.found.v1` (`data-store="loot"`). Controls use `leonida-files.controls.found.v1` (`data-store="controls"`). Secrets use `leonida-files.secrets.found.v1` (`data-store="secrets"`). Totals come from the cards on that page. |
 | `assets/controls.js` | Platform switch and search on the controls page. |
+| `assets/secrets.js` | Search on the secrets page. |
 | `assets/hero.svg`, `assets/favicon.svg` | Self-made art. |
 | `data/weapons.json` | Ledger, the dedupe memory, including each weapon's requirement fields. |
 | `data/cars.json` | Standout-vehicle ledger. Same role as `weapons.json`. |
@@ -98,6 +109,8 @@ Tell the owner about significant new findings: a new official patch, a PC announ
 | `data/loot-backlog.json` | Named but not yet documented loot. |
 | `data/controls.json` | Controller-technique ledger. |
 | `data/controls-backlog.json` | Named but not yet documented techniques. |
+| `data/secrets.json` | Secrets ledger, including `hoaxes_excluded`. |
+| `data/secrets-backlog.json` | Named but not yet documented secrets. |
 | `data/news.json` | News items. |
 | `data/backlog.json` | Named but not yet documented weapons. |
 | `data/meta.json` | Timestamp and release/patch status. |
