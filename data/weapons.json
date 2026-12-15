@@ -10,6 +10,19 @@
     {
       "id": "assassin-nipper-38",
       "name": "Assassin Nipper .38",
+      "requirement_type": "free-roam",
+      "chapter": "Chapter 1",
+      "mission": null,
+      "unlock_note": "Available from Chapter 1, once free roam opens. No mission needed; a boat is needed. Free roam opens at the end of the Chapter 1 mission Gone Fishing.",
+      "requirement_sources": [
+        "https://gtatown.com/locations/unique-weapon-assassin-nipper-38-permit-keys-spy-wreck",
+        "https://game8.co/games/GTA-6/archives/639346",
+        "https://www.gtaboom.com/gta-6-chapter-1-legendary-weapon-locations-2ea1",
+        "https://retrobroker.com/en-US/de/blog/gta-6-chapter-1-free-weapons",
+        "https://outputlag.com/guides/gta-6-unique-weapons-locations/"
+      ],
+      "requirement_confidence": "confirmed",
+      "requirement_dispute": null,
       "category": "Handguns",
       "base_weapon": "Nipper .38 (Scorpio compact pistol, .380, 8 rounds, suppressed)",
       "region": "Permit Keys, Mariana County (Leonida Keys)",
@@ -57,6 +70,17 @@
     {
       "id": "couch-potato-mustang-357",
       "name": "Couch Potato Mustang .357",
+      "requirement_type": "free-roam",
+      "chapter": "Chapter 1",
+      "mission": null,
+      "unlock_note": "Available after the tutorial phase (esports.gg); Game8 lists Chapter 1. The drive from Key Lento is shorter in Chapter 2, but it is not locked. Output Lag lists it as Free roam.",
+      "requirement_sources": [
+        "https://game8.co/games/GTA-6/archives/639758",
+        "https://esports.gg/guides/grand-theft-auto-6/how-to-get-the-legendary-couch-potato-mustang-357-revolver-in-gta-6/",
+        "https://outputlag.com/guides/gta-6-unique-weapons-locations/"
+      ],
+      "requirement_confidence": "confirmed",
+      "requirement_dispute": null,
       "category": "Handguns",
       "base_weapon": "Mustang .357 (Duke Arms revolver, 6 rounds, cannot be modified)",
       "region": "Port Gellhorn, Kelly County",
@@ -104,6 +128,17 @@
     {
       "id": "turnt-nipper-38",
       "name": "Turnt Nipper .38",
+      "requirement_type": "free-roam",
+      "chapter": "Chapter 1",
+      "mission": null,
+      "unlock_note": "Available from Chapter 1. Output Lag says 'once you can reach Mariana County'.",
+      "requirement_sources": [
+        "https://game8.co/games/GTA-6/archives/639349",
+        "https://retrobroker.com/en-US/de/blog/gta-6-chapter-1-free-weapons",
+        "https://outputlag.com/guides/gta-6-unique-weapons-locations/"
+      ],
+      "requirement_confidence": "confirmed",
+      "requirement_dispute": null,
       "category": "Handguns",
       "base_weapon": "Nipper .38 (Scorpio compact pistol, 8 rounds, pink-and-lime finish, cannot be modified)",
       "region": "Bobcat Bight / Bobcat Key, Mariana County (south of Capri)",
@@ -150,6 +185,19 @@
     {
       "id": "low-point-nipper-38",
       "name": "Low Point Nipper .38 (Lucia's prologue gun)",
+      "requirement_type": "chapter",
+      "chapter": "Chapter 2 (disputed)",
+      "mission": null,
+      "unlock_note": "Finish the Prologue (GTA Scoop). Game8 says only Lucia can take it, once she is playable in free roam in Chapter 2. GTA Boom and GTA Scoop picked it up in Chapter 3 as Lucia and say the earliest point is not pinned down. An X post says it is easiest once you reach Vice City in Chapter 3.",
+      "requirement_sources": [
+        "https://game8.co/games/GTA-6/archives/641083",
+        "https://gtascoop.com/guides/gta-6-lucia-prologue-gun/",
+        "https://www.gtaboom.com/how-to-get-lucias-prologue-gun-in-gta-6-the-low-point-nipper-38-afe5",
+        "https://dotesports.com/gta/guides/gta-6-lucia-unlock",
+        "https://x.com/GTASixSpotted/status/2128931178858074410"
+      ],
+      "requirement_confidence": "community-reported",
+      "requirement_dispute": "Game8 says Chapter 2 (Lucia playable in free roam). GTA Boom and GTA Scoop only confirm Chapter 3 pickups and leave the earliest point open. Suggested tag: 'Chapter 2+ (Lucia)'. No source says it is free roam from Chapter 1.",
       "category": "Handguns",
       "base_weapon": "Nipper .38 (Scorpio compact pistol, 8 rounds, cannot be customized)",
       "region": "Little Cuba, Vice City (Vice-Dale County)",
@@ -195,6 +243,20 @@
     {
       "id": "presidents-pistol-russo-1922",
       "name": "President Russo's Pistol (Russo's 1922)",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 3 (disputed)",
+      "mission": "President Russo's Bunkers",
+      "unlock_note": "From the side mission 'President Russo's Bunkers', started by talking to Jose Bermudez at the Friends of Freedom memorial in Downtown Vice City. The pistol is in the safe of the first bunker on Sharktooth Island.",
+      "requirement_sources": [
+        "https://www.gtabase.com/gta-6/strangers/president-russos-bunkers",
+        "https://www.wikigtavi.com/side-missions/president-russos-bunkers",
+        "https://gta6.house/library/weapons/cold-war-556-assault-rifle",
+        "https://game8.co/games/GTA-6/archives/640486",
+        "https://x.com/GTA6NewsHub/status/2124773117822112029",
+        "https://x.com/BlitzThePuppets/status/2127428063113683338"
+      ],
+      "requirement_confidence": "community-reported",
+      "requirement_dispute": "GTABase, WikiGTAVI and gta6.house list the questline as Chapter 3; one X post says reach Chapter 3. Game8 lists 'Obtainable in Chapter 1', and one X post says the hunt can start in Chapter 1. Suggested tag: 'President Russo's Bunkers (Chapter 3?)'.",
       "category": "Handguns",
       "base_weapon": "1922 pistol (guides call it Russo's 1922 Pistol or Russo's Legendary Pistol)",
       "region": "Sharktooth Island, north of Waning Sands",
@@ -242,6 +304,18 @@
     {
       "id": "crabshack-vf5",
       "name": "Crabshack VF5",
+      "requirement_type": "free-roam",
+      "chapter": "Chapter 1",
+      "mission": null,
+      "unlock_note": "Available early in Chapter 1, in the first hours per Output Lag. It is an optional world puzzle, not a story mission.",
+      "requirement_sources": [
+        "https://game8.co/games/GTA-6/archives/639183",
+        "https://outputlag.com/guides/gta-6-unique-weapons-locations/",
+        "https://retrobroker.com/en-US/de/blog/gta-6-chapter-1-free-weapons",
+        "https://everyeasteregg.com/guides/unique-weapons"
+      ],
+      "requirement_confidence": "confirmed",
+      "requirement_dispute": null,
       "category": "Submachine Guns",
       "base_weapon": "VF5 (Vom Feuer military SMG, cannot take attachments)",
       "region": "Pelican Valley Outpost, Gullet Marsh / Southern Grassrivers, Mariana County",
@@ -291,6 +365,18 @@
     {
       "id": "little-friend-w-10",
       "name": "Little Friend W-10",
+      "requirement_type": "free-roam",
+      "chapter": "Chapter 1",
+      "mission": null,
+      "unlock_note": "Game8 lists Chapter 1 and calls it the Sunlite Motel Event (a time-of-day easter egg, not a story mission). GTA Scoop says no chapter or character requirement is reported. Output Lag lists Free roam.",
+      "requirement_sources": [
+        "https://game8.co/games/GTA-6/archives/640978",
+        "https://gtascoop.com/guides/gta-6-scarface-easter-egg/",
+        "https://outputlag.com/guides/gta-6-unique-weapons-locations/",
+        "https://grandleonida.com/guides/gta-6-scarface-chainsaw-room-little-friend-w-10-smg/"
+      ],
+      "requirement_confidence": "community-reported",
+      "requirement_dispute": "Grand Leonida says one guide reports Vice Beach may need Chapter 3, and advises coming back after Chapter 3 if the scene will not start. Majority say Chapter 1.",
       "category": "Submachine Guns",
       "base_weapon": "W-10 (Wortham micro SMG, shown as a sidearm on the weapon wheel)",
       "region": "Ocean Beach, Vice City (Vice-Dale County)",
@@ -336,6 +422,16 @@
     {
       "id": "double-cross-vatra",
       "name": "Double Cross Vatra",
+      "requirement_type": "free-roam",
+      "chapter": "Chapter 1",
+      "mission": null,
+      "unlock_note": "Leonida GPS: 'Any time, from chapter 1'. Game8 lists Chapter 1. Needs diving.",
+      "requirement_sources": [
+        "https://leonidagps.net/loot/double-cross-vatra/",
+        "https://game8.co/games/GTA-6/archives/639319"
+      ],
+      "requirement_confidence": "confirmed",
+      "requirement_dispute": null,
       "category": "Submachine Guns",
       "base_weapon": "Vatra (BZI heavy SMG)",
       "region": "Gulf Leonida, west of Bobcat Key, Mariana County",
@@ -381,6 +477,18 @@
     {
       "id": "chromium-w-10",
       "name": "Chromium W-10",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 1",
+      "mission": "La Perle Trap House Illegal Operation",
+      "unlock_note": "Looted during the La Perle Trap House Illegal Operation. gta6.house says you can take it from Chapter 1; Game8 lists Chapter 1.",
+      "requirement_sources": [
+        "https://gta6.house/library/locations/la-perle-trap-house",
+        "https://gta6info.com/wiki/La_Perle_Trap_House",
+        "https://game8.co/games/GTA-6/archives/640468",
+        "https://www.gtabase.com/gta-6/weapons/chromium-w-10"
+      ],
+      "requirement_confidence": "confirmed",
+      "requirement_dispute": null,
       "category": "Submachine Guns",
       "base_weapon": "W-10 (Wortham SMG, silenced)",
       "region": "La Perle, north Vice City (Vice-Dale County)",
@@ -423,6 +531,19 @@
     {
       "id": "kolt-associates-vatra",
       "name": "Kolt & Associates Vatra",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 2 (disputed)",
+      "mission": "June Warehouse Illegal Operation",
+      "unlock_note": "Looted during the June Warehouse Illegal Operation in Port Gellhorn. Eggflag says the hideout is open from Chapter 2; GTA Town lists it under Chapter 2 illegal operations.",
+      "requirement_sources": [
+        "https://eggflag.com/gta-6/money/june-warehouse-kolts-associates-illegal-operation",
+        "https://gtatown.com/robberies/illegal-operations",
+        "https://everyeasteregg.com/guides/unique-weapons",
+        "https://game8.co/games/GTA-6/archives/640042",
+        "https://x.com/jamigood24/status/2124431602357067811"
+      ],
+      "requirement_confidence": "community-reported",
+      "requirement_dispute": "Game8 lists 'Obtainable in Chapter 1'; Eggflag, GTA Town, Space4Games (quoted by Every Easter Egg) and X posts say Chapter 2.",
       "category": "Submachine Guns",
       "base_weapon": "Vatra (BZI heavy SMG, battered and covered in stickers)",
       "region": "Port Gellhorn, Kelly County",
@@ -463,6 +584,18 @@
     {
       "id": "hellspawn-comshot-12",
       "name": "Hellspawn Comshot 12",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 2 (disputed)",
+      "mission": "Defeat Satan",
+      "unlock_note": "Reward for the secret 'Defeat Satan' encounter (Circles of Hell). GTABase: 'Available After Mission (Story Mode): Defeat Satan (Chapter 2)'. Dot Esports: any time from Chapter 2.",
+      "requirement_sources": [
+        "https://www.gtabase.com/gta-6/weapons/hellspawn-comshot-12",
+        "https://dotesports.com/gta/guides/gta-6-hell-satan-port-gellhorn",
+        "https://game8.co/games/GTA-6/archives/639392",
+        "https://x.com/theneonreporter/status/2126305946611937716"
+      ],
+      "requirement_confidence": "community-reported",
+      "requirement_dispute": "Game8 lists 'Obtainable in Chapter 1'. GTABase, Dot Esports and X posts say Chapter 2.",
       "category": "Shotguns",
       "base_weapon": "Comshot 12 (Goodwin combat shotgun, 7 rounds, cannot be modified)",
       "region": "Port Gellhorn (start) and a campsite in the mountains of North Kelly County",
@@ -511,6 +644,18 @@
     {
       "id": "unpacked-comshot-12",
       "name": "Unpacked Comshot 12",
+      "requirement_type": "free-roam",
+      "chapter": "Chapter 1",
+      "mission": null,
+      "unlock_note": "GTA Town: 'free from the start of the game'. Game8: accessible as soon as free world exploration is available; Chapter 1.",
+      "requirement_sources": [
+        "https://gtatown.com/locations/unpacked-comshot-12",
+        "https://game8.co/games/GTA-6/archives/639095",
+        "https://retrobroker.com/en-US/de/blog/gta-6-chapter-1-free-weapons",
+        "https://outputlag.com/guides/gta-6-unique-weapons-locations/"
+      ],
+      "requirement_confidence": "confirmed",
+      "requirement_dispute": null,
       "category": "Shotguns",
       "base_weapon": "Comshot 12 (Goodwin combat shotgun, 7 rounds)",
       "region": "Key Lento, Mariana County",
@@ -551,6 +696,18 @@
     {
       "id": "smuggler-gorse-425",
       "name": "Smuggler Gorse 425",
+      "requirement_type": "free-roam",
+      "chapter": "Chapter 1",
+      "mission": null,
+      "unlock_note": "Available in Chapter 1 free roam (GTA Boom). Game8 lists Chapter 1.",
+      "requirement_sources": [
+        "https://www.gtaboom.com/gta-6-chapter-1-legendary-weapon-locations-2ea1",
+        "https://game8.co/games/GTA-6/archives/639503",
+        "https://retrobroker.com/en-US/de/blog/gta-6-chapter-1-free-weapons",
+        "https://outputlag.com/guides/gta-6-unique-weapons-locations/"
+      ],
+      "requirement_confidence": "confirmed",
+      "requirement_dispute": null,
       "category": "Shotguns",
       "base_weapon": "Gorse 425 (Fortune & Son stubby pump shotgun)",
       "region": "Permit Keys, east of Mile Zero Air Station",
@@ -592,6 +749,17 @@
     {
       "id": "dirty-drifter",
       "name": "Dirty Drifter",
+      "requirement_type": "free-roam",
+      "chapter": "Chapter 1",
+      "mission": null,
+      "unlock_note": "Game8 lists Chapter 1. Output Lag lists Free roam. No mission needed.",
+      "requirement_sources": [
+        "https://game8.co/games/GTA-6/archives/640034",
+        "https://outputlag.com/guides/gta-6-unique-weapons-locations/",
+        "https://retrobroker.com/en-US/de/blog/gta-6-chapter-1-free-weapons"
+      ],
+      "requirement_confidence": "confirmed",
+      "requirement_dispute": null,
       "category": "Shotguns",
       "base_weapon": "Drifter (Shrewsbury double-barrel shotgun)",
       "region": "Bonanza, Lummox County",
@@ -633,6 +801,19 @@
     {
       "id": "cpd-moreland-850",
       "name": "CPD Moreland 850",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 3 (disputed)",
+      "mission": "By Invitation Only (Capri Cops)",
+      "unlock_note": "Picked up during the secret mission 'By Invitation Only' (Capri Cops), started by getting arrested by the Capri police.",
+      "requirement_sources": [
+        "https://www.gtabase.com/gta-6/weapons/cpd-moreland-850",
+        "https://www.gtabase.com/gta-6/strangers/by-invitation-only",
+        "https://grandsix.gg/missions/capri-cops-by-invitation-only/",
+        "https://game8.co/games/GTA-6/archives/640688",
+        "https://x.com/gamerinfo_in/status/2129231447118487905"
+      ],
+      "requirement_confidence": "community-reported",
+      "requirement_dispute": "GTABase lists Chapter 3, GrandSix says play it from Chapter 3, and an X post says Chapter 3. Game8 says it can be triggered in Chapter 2 after the Coffee Break mission; GrandSix notes Pro-Gamer.gg says the same.",
       "category": "Shotguns",
       "base_weapon": "Moreland 850 (Fortune & Son pump shotgun)",
       "region": "Capri, Mariana County",
@@ -678,6 +859,20 @@
     {
       "id": "cockroach-xtreme-556",
       "name": "Cockroach Xtreme 556",
+      "requirement_type": "free-roam",
+      "chapter": "Chapter 1 (disputed)",
+      "mission": null,
+      "unlock_note": "Free pickup in the Sunrise Motel storage unit, no mission. GTA6 LIFE tags it 'From the start'; Game8 lists Chapter 1; Output Lag lists Free roam.",
+      "requirement_sources": [
+        "https://gta6-life.com/en/guides/gta-6-cockroach-xtreme-556/",
+        "https://game8.co/games/GTA-6/archives/639753",
+        "https://outputlag.com/guides/gta-6-unique-weapons-locations/",
+        "https://gta6.house/guides/gta-6-cockroach-xtreme-556-assault-rifle-location",
+        "https://gamerant.com/gta-6-how-get-cockroach-xtreme-556-assault-rifle-ar-location-no-92/",
+        "https://x.com/GTAwithTJ/status/2128607747545477157"
+      ],
+      "requirement_confidence": "community-reported",
+      "requirement_dispute": "gta6.house says 'Story progress: Chapter 3, when Vice City is open to you', and GameRant says it is easy to reach in Chapter 3. Other sources say Chapter 1 or from the start. Vice City is where the story moves at the end of Chapter 2 (ViceMissions), so Chapter 3 may only be about travel convenience. Left as free roam, Chapter 1, with this flag.",
       "category": "Rifles",
       "base_weapon": "556 Assault Rifle (Duke Arms, 40-round magazine, built-in suppressor, cannot be customized)",
       "region": "Tequesta, Vice-Dale County",
@@ -726,6 +921,18 @@
     {
       "id": "black-eagle-import-m306-tmr",
       "name": "Black Eagle Import M306 TMR",
+      "requirement_type": "free-roam",
+      "chapter": "Chapter 1",
+      "mission": null,
+      "unlock_note": "PlayGTA6: a free-roam raid you can do as early as Chapter 1, with no mission unlock; not an Illegal Operation. Game8 lists Chapter 1.",
+      "requirement_sources": [
+        "https://playgta6.co.uk/gta-6-black-eagle-warehouse/",
+        "https://game8.co/games/GTA-6/archives/639834",
+        "https://gta6missables.com/guide/chapter-1-black-eagle-m306-tmr/",
+        "https://outputlag.com/guides/gta-6-unique-weapons-locations/"
+      ],
+      "requirement_confidence": "confirmed",
+      "requirement_dispute": null,
       "category": "Rifles",
       "base_weapon": "M306 TMR (Hillinger tactical rifle, built-in suppressor, adjustable zoom scope)",
       "region": "Balsero, west of Vice City (Vice-Dale County)",
@@ -770,6 +977,20 @@
     {
       "id": "cold-war-556",
       "name": "Cold War 556",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 3 (disputed)",
+      "mission": "President Russo's Bunkers",
+      "unlock_note": "Found in the second bunker at the end of the side mission 'President Russo's Bunkers'.",
+      "requirement_sources": [
+        "https://www.gtabase.com/gta-6/weapons/cold-war-556",
+        "https://www.gtabase.com/gta-6/strangers/president-russos-bunkers",
+        "https://www.wikigtavi.com/side-missions/president-russos-bunkers",
+        "https://gta6.house/library/weapons/cold-war-556-assault-rifle",
+        "https://game8.co/games/GTA-6/archives/640467",
+        "https://x.com/GTA6NewsHub/status/2124773117822112029"
+      ],
+      "requirement_confidence": "community-reported",
+      "requirement_dispute": "GTABase lists 'President Russo's Bunkers (Chapter 3)', and gta6.house and WikiGTAVI say Chapter 3. Game8 lists 'Obtainable in Chapter 1', and one X post says the hunt can start in Chapter 1.",
       "category": "Rifles",
       "base_weapon": "556 Assault Rifle (Duke Arms, 30-round magazine, cannot be modified)",
       "region": "Big Pine, North Mariana County (Grassrivers)",
@@ -817,6 +1038,18 @@
     {
       "id": "copperheads-w-14",
       "name": "Copperheads W-14",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 3",
+      "mission": "Meet the Heders",
+      "unlock_note": "Needs the Cut-Off Tool, which Game8 says becomes available during the 'Meet the Heders' mission in Chapter 3. GTABase and GTA Town say the tool comes in Chapter 3.",
+      "requirement_sources": [
+        "https://game8.co/games/GTA-6/archives/641442",
+        "https://www.gtabase.com/gta-6/weapons/copperheads-w-14",
+        "https://gtatown.com/locations/copperheads-w-14",
+        "https://x.com/sixmostwanted/status/2129501278577570047"
+      ],
+      "requirement_confidence": "confirmed",
+      "requirement_dispute": null,
       "category": "Rifles",
       "base_weapon": "W-14 (Wortham suppressed tactical rifle with an Ambrosia Copperheads wrap)",
       "region": "Port Millport, Lummox County",
@@ -860,6 +1093,16 @@
     {
       "id": "drug-mule-kz-59",
       "name": "Drug Mule KZ-59",
+      "requirement_type": "free-roam",
+      "chapter": "Chapter 1",
+      "mission": null,
+      "unlock_note": "Game8 lists Chapter 1. RetroBroker lists it among Chapter 1 free weapons. Needs diving.",
+      "requirement_sources": [
+        "https://game8.co/games/GTA-6/archives/639101",
+        "https://retrobroker.com/en-US/de/blog/gta-6-chapter-1-free-weapons"
+      ],
+      "requirement_confidence": "confirmed",
+      "requirement_dispute": null,
       "category": "Rifles",
       "base_weapon": "KZ-59 (Kozlov assault rifle, full-auto)",
       "region": "Riquezas Keys, Leonida Bay (Mariana County)",
@@ -902,6 +1145,18 @@
     {
       "id": "internal-affairs-ff-sr",
       "name": "Internal Affairs FF-SR",
+      "requirement_type": "mission",
+      "chapter": "Chapter 1",
+      "mission": null,
+      "unlock_note": "Appears on the rooftop after a night-time parking-garage encounter in Washington Beach (the UFO sniper easter egg). Game8 lists Chapter 1, and a GTABase commenter says it can be done as early as Chapter 1.",
+      "requirement_sources": [
+        "https://game8.co/games/GTA-6/archives/641833",
+        "https://www.gtabase.com/gta-6/weapons/internal-affairs-ff-sr",
+        "https://thegameswiki.com/gta6/wiki/internal-affairs-ff-sr",
+        "https://outputlag.com/guides/gta-6-unique-weapons-locations/"
+      ],
+      "requirement_confidence": "community-reported",
+      "requirement_dispute": "GTABase and The Games Wiki say it 'only appears after a related mission' without naming it. Output Lag says 'after the related story mission' (Story progress). A GTABase comment says the map marks it as a random event, 'DRUG DEALER SHOT (3 SNIPER RIFLES)'. No source gives a story mission name, so mission is left null. Suggested tag: 'After the UFO sniper easter egg (Chapter 1)'.",
       "category": "Sniper Rifles",
       "base_weapon": "FF-SR (Fairview Firearms bolt-action sniper rifle, 10 rounds, suppressed)",
       "region": "Washington Beach, Vice Beach (Vice-Dale County)",
@@ -948,6 +1203,20 @@
     {
       "id": "kingfishers-laird-350",
       "name": "Kingfishers Laird 350",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 1 (disputed)",
+      "mission": "Manatee Motel Illegal Operation",
+      "unlock_note": "Looted during the Manatee Motel Illegal Operation. GTA Boom: 'After Gone Fishing, check the weapon case at Manatee Motel'. Eggflag: available from Chapter 1 after Gone Fishing.",
+      "requirement_sources": [
+        "https://www.gtaboom.com/gta-6-chapter-1-legendary-weapon-locations-2ea1",
+        "https://eggflag.com/gta-6/money/manatee-motel-secret-robbery-with-escaped-tiger",
+        "https://game8.co/games/GTA-6/archives/639151",
+        "https://outputlag.com/guides/gta-6-unique-weapons-locations/",
+        "https://gtatown.com/robberies/illegal-operations",
+        "https://www.gtabase.com/gta-6/weapons/kingfishers-laird-350"
+      ],
+      "requirement_confidence": "community-reported",
+      "requirement_dispute": "GTA Town lists the Manatee Motel illegal operation under Chapter 2. GTA Boom, Eggflag, Game8 and Output Lag say Chapter 1.",
       "category": "Sniper Rifles",
       "base_weapon": "Laird 350 (Fortune & Son sniper rifle; guides call it a fully upgraded gold or legendary rifle)",
       "region": "Manatee Motel, Gullet Marsh / Pelican Valley, south-west of Hamlet (Mariana County)",
@@ -994,6 +1263,17 @@
     {
       "id": "cruel-huntsmans-sm-69",
       "name": "Cruel Huntsman's SM-69",
+      "requirement_type": "free-roam",
+      "chapter": "Chapter 1",
+      "mission": null,
+      "unlock_note": "Game8: accessible as early as world exploration is available; Chapter 1. No fight needed.",
+      "requirement_sources": [
+        "https://game8.co/games/GTA-6/archives/639093",
+        "https://outputlag.com/guides/gta-6-unique-weapons-locations/",
+        "https://everyeasteregg.com/guides/unique-weapons"
+      ],
+      "requirement_confidence": "confirmed",
+      "requirement_dispute": null,
       "category": "Sniper Rifles",
       "base_weapon": "SM-69 (Shrewsbury hunting sniper rifle)",
       "region": "Pelican Valley marsh, Southern Grassrivers (Mariana County)",
@@ -1037,6 +1317,18 @@
     {
       "id": "hunters-laird-350",
       "name": "Hunter's Laird 350",
+      "requirement_type": "free-roam",
+      "chapter": "Chapter 1",
+      "mission": null,
+      "unlock_note": "Reward from a random roadside encounter with injured hunters, not a story mission. GTA Boom: the event can give the rifle once free roam opens after Gone Fishing. Game8 lists Chapter 1.",
+      "requirement_sources": [
+        "https://game8.co/games/GTA-6/archives/639347",
+        "https://www.gtaboom.com/gta-6-chapter-1-legendary-weapon-locations-2ea1",
+        "https://outputlag.com/guides/gta-6-unique-weapons-locations/",
+        "https://gta6ops.com/database/hunters-laird-350/"
+      ],
+      "requirement_confidence": "confirmed",
+      "requirement_dispute": null,
       "category": "Sniper Rifles",
       "base_weapon": "Laird 350 (Fortune & Son sniper rifle)",
       "region": "South of Hamlet / Grassrivers marsh (exact spot disputed)",
@@ -1083,6 +1375,17 @@
     {
       "id": "twins-laird-350",
       "name": "Twin's Laird 350",
+      "requirement_type": "free-roam",
+      "chapter": "Chapter 1",
+      "mission": null,
+      "unlock_note": "Game8 lists Chapter 1 (also quoted by GTA6Help). Output Lag lists Free roam.",
+      "requirement_sources": [
+        "https://game8.co/games/GTA-6/archives/640758",
+        "https://gta6help.com/weapons/sniper-rifles/",
+        "https://outputlag.com/guides/gta-6-unique-weapons-locations/"
+      ],
+      "requirement_confidence": "confirmed",
+      "requirement_dispute": null,
       "category": "Sniper Rifles",
       "base_weapon": "Laird 350 (Fortune & Son sporting sniper rifle)",
       "region": "Tallaloko / Mount Kalaga National Park, Lummox County",

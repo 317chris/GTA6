@@ -16,7 +16,7 @@ Update runs happen on **Monday, Wednesday, and Friday**, America/New_York. Skip 
 1. Read `data/weapons.json` and `data/backlog.json`. List the ids and names already documented.
 2. Research new unique-weapon finds, corrections to existing entries, new videos, and X posts. Good starting points: GTA Forever's unique weapon map, Vice-City.app, GTABase, GTA Town, Game8, Dexerto, and X search.
 3. Research official news: Rockstar Newswire and Rockstar Support patch notes, Take-Two press releases, and platform news. Check whether a PC version has been announced.
-4. For a new weapon, add an entry to `data/weapons.json` with every field: `id`, `name`, `category`, `base_weapon`, `region`, `location`, `steps`, `map_ref`, `video_urls`, `x_urls`, `sources`, `first_documented`, `last_verified`, `verification`, `notes`, `embed_video_id`. The `id` is a kebab-case slug and must be unique. Never change an existing weapon's `id`, in the ledger or in the HTML. Visitors store found-progress in `localStorage` under `leonida-files.found.v1`, keyed by that id. Renaming an id, or reusing an old id for a different gun, wipes or mislabels their checkmark. Remove the weapon from `data/backlog.json` if it was listed there.
+4. For a new weapon, add an entry to `data/weapons.json` with every field: `id`, `name`, `requirement_type`, `chapter`, `mission`, `unlock_note`, `requirement_sources`, `requirement_confidence`, `requirement_dispute`, `category`, `base_weapon`, `region`, `location`, `steps`, `map_ref`, `video_urls`, `x_urls`, `sources`, `first_documented`, `last_verified`, `verification`, `notes`, `embed_video_id`. The `id` is a kebab-case slug and must be unique. Never change an existing weapon's `id`, in the ledger or in the HTML. Visitors store found-progress in `localStorage` under `leonida-files.found.v1`, keyed by that id. Renaming an id, or reusing an old id for a different gun, wipes or mislabels their checkmark. Requirement fields come from sources you actually opened. Do not invent a chapter or mission name. `requirement_type` is `free-roam`, `chapter`, `mission`, or `chapter+mission`. Use `null` for `chapter` or `mission` when sources do not name one. `requirement_confidence` uses the same words as `verification`. If sources conflict, put the disagreement in `requirement_dispute` and still set the primary `chapter` / `mission`. Remove the weapon from `data/backlog.json` if it was listed there.
 5. For an existing weapon, update the changed fields and set `last_verified` to today. Leave `first_documented` and `id` alone.
 6. Mirror each ledger change into `rare-guns.html`. Each weapon is one `<article class="weapon" id="<id>">` block inside its category section. Copy an existing block as the template, including the checkbox. The article `id` and the checkbox `data-weapon-id` must both be the ledger id, exactly:
 
@@ -25,6 +25,18 @@ Update runs happen on **Monday, Wednesday, and Friday**, America/New_York. Skip 
    ```
 
    Do not drop that label, and do not hardcode found counts. `assets/tracker.js` counts every `article.weapon` that has this checkbox, overall and inside each category section, so a new card is included automatically. A new category section needs the same `.section-head` / `.cat-progress` wrapper as the existing ones. Update the category count in the intro on `index.html` and in the jump links.
+
+   Beside the `h3`, add the requirement badge, and make the first facts row the unlock note:
+
+   ```html
+   <div class="req-badge req-free"><span class="req-label">Free roam</span></div>
+   <div class="req-badge req-story"><span class="req-label">Chapter 3 · Meet the Heders</span><details class="dispute"><summary>disputed</summary></details></div>
+   <div><dt>Unlock</dt><dd>The unlock_note text.</dd></div>
+   ```
+
+   When `requirement_dispute` is set, also put `<p class="dispute-pop">…</p>` as the last child of that card's `<header>`, not inside `<details>`. The paragraph is the hover and tap text. Omit both the `<details>` and the paragraph when `requirement_dispute` is null.
+
+   Badge text, copied from the ledger and not invented: `free-roam` is always the muted label `Free roam` (do not print the chapter on that badge; the legend already says free roam opens after the Chapter 1 mission Gone Fishing). Any other type is the prominent badge. Join a chapter and a mission with ` · `. Drop a trailing ` (disputed)` from the chapter on the badge only; the JSON keeps it, and the disputed marker carries `requirement_dispute`. Two badges are fixed display text and must not be rewritten to the raw chapter: `low-point-nipper-38` is `Chapter 2+ (Lucia)`, and `internal-affairs-ff-sr` is `After the UFO sniper easter egg (Chapter 1)`.
 7. Add new news to `data/news.json` and `news.html`, newest first, each with source links. Official items go under "Official and platform news", community finds under "Community discoveries". Update the "Right now" box on `index.html` and the release status on `news.html` if the patch or platform status changed.
 8. On every run, even when nothing else changed, set `data/meta.json` `last_updated` to the run time in ISO 8601 with an Eastern offset, for example `2026-12-17T08:05:00-05:00`. Write the same moment into every page as plain text: `Last updated: Wednesday, Dec 17, 2026, 8:05 AM ET` (the hero pill and the footer on all three pages, plus `README.md`).
 9. Check before committing: every internal link is relative, every `<iframe>` is `youtube-nocookie.com/embed/<ID>` with an ID that passed the oEmbed check, and the JSON files parse.
@@ -44,7 +56,7 @@ Tell the owner about significant new findings: a new official patch, a PC announ
 | `assets/style.css` | Shared dark theme, including the found-state and progress-bar styles. |
 | `assets/tracker.js` | Rare-guns progress. Reads and writes `localStorage` key `leonida-files.found.v1` (object of ledger id → `true`). Totals come from the cards on the page. |
 | `assets/hero.svg`, `assets/favicon.svg` | Self-made art. |
-| `data/weapons.json` | Ledger, the dedupe memory. |
+| `data/weapons.json` | Ledger, the dedupe memory, including each weapon's requirement fields. |
 | `data/news.json` | News items. |
 | `data/backlog.json` | Named but not yet documented weapons. |
 | `data/meta.json` | Timestamp and release/patch status. |
