@@ -5,8 +5,10 @@
   var stores = {
     guns: ["leonida-files.found.v1", "leonida-files.hide-found.v1", "weapon"],
     cars: ["leonida-files.cars.found.v1", "leonida-files.cars.hide-found.v1", "vehicle"],
-    loot: ["leonida-files.loot.found.v1", "leonida-files.loot.hide-found.v1", "item"]
+    loot: ["leonida-files.loot.found.v1", "leonida-files.loot.hide-found.v1", "item"],
+    controls: ["leonida-files.controls.found.v1", "leonida-files.controls.hide-found.v1", "technique"]
   };
+  var countWord = (script && script.getAttribute("data-count-word")) || "found";
   var chosen = stores[store] || stores.guns;
   var FOUND_KEY = chosen[0];
   var HIDE_KEY = chosen[1];
@@ -65,7 +67,7 @@
   }
 
   function setMeter(countEl, meter, done, total) {
-    if (countEl) countEl.textContent = done + " / " + total + " found";
+    if (countEl) countEl.textContent = done + " / " + total + " " + countWord;
     if (!meter) return;
     var fill = meter.querySelector(".meter-fill");
     var pct = total ? (done / total) * 100 : 0;
