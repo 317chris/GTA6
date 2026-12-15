@@ -18,7 +18,7 @@ Update runs happen on **Monday, Wednesday, and Friday**, America/New_York. Skip 
 3. Research official news: Rockstar Newswire and Rockstar Support patch notes, Take-Two press releases, and platform news. Check whether a PC version has been announced.
 4. For a new weapon, add an entry to `data/weapons.json` with every field: `id`, `name`, `requirement_type`, `chapter`, `mission`, `unlock_note`, `requirement_sources`, `requirement_confidence`, `requirement_dispute`, `category`, `base_weapon`, `region`, `location`, `steps`, `map_ref`, `video_urls`, `x_urls`, `sources`, `first_documented`, `last_verified`, `verification`, `notes`, `embed_video_id`. The `id` is a kebab-case slug and must be unique. Never change an existing weapon's `id`, in the ledger or in the HTML. Visitors store found-progress in `localStorage` under `leonida-files.found.v1`, keyed by that id. Renaming an id, or reusing an old id for a different gun, wipes or mislabels their checkmark. Requirement fields come from sources you actually opened. Do not invent a chapter or mission name. `requirement_type` is `free-roam`, `chapter`, `mission`, or `chapter+mission`. Use `null` for `chapter` or `mission` when sources do not name one. `requirement_confidence` uses the same words as `verification`. If sources conflict, put the disagreement in `requirement_dispute` and still set the primary `chapter` / `mission`. Remove the weapon from `data/backlog.json` if it was listed there.
 5. For an existing weapon, update the changed fields and set `last_verified` to today. Leave `first_documented` and `id` alone.
-6. Mirror each ledger change into `rare-guns.html`. Each weapon is one `<article class="weapon" id="<id>">` block inside its category section. Copy an existing block as the template, including the checkbox. The article `id` and the checkbox `data-weapon-id` must both be the ledger id, exactly:
+6. Mirror each ledger change into `guns.html`. Each weapon is one `<article class="weapon" id="<id>">` block inside its category section. Copy an existing block as the template, including the checkbox. The article `id` and the checkbox `data-weapon-id` must both be the ledger id, exactly:
 
    ```html
    <label class="found-toggle"><input type="checkbox" class="found-check" data-weapon-id="<id>" aria-label="Found it: Weapon Name"> <span class="found-off">Found it</span><span class="found-on">Found</span></label>
@@ -44,22 +44,22 @@ Update runs happen on **Monday, Wednesday, and Friday**, America/New_York. Skip 
 
 ## Cars
 
-Standout vehicles live in `data/cars.json` and `rare-cars.html`. `data/cars-backlog.json` holds named cars that are not written up yet. Follow the same accuracy rules as weapons: do not invent a car, location, step, video ID, mission name, or X post URL.
+Standout vehicles live in `data/cars.json` and `cars.html`. `data/cars-backlog.json` holds named cars that are not written up yet. Follow the same accuracy rules as weapons: do not invent a car, location, step, video ID, mission name, or X post URL.
 
 1. Read `data/cars.json` and `data/cars-backlog.json` before adding anything. Never change an existing car `id`. Found-progress for cars is `localStorage` key `leonida-files.cars.found.v1`. Guns stay on `leonida-files.found.v1`. Renaming an id wipes that car's checkmark and must not reuse another car's id.
 2. A new car needs every field the current entries have: `id`, `name`, `category`, `base_model`, `why_rare`, `region`, `location`, `steps`, `keep_info`, `map_ref`, `video_urls`, `x_urls`, `sources`, `verification`, `requirement_type`, `chapter`, `mission`, `unlock_note`, `requirement_sources`, `requirement_confidence`, `requirement_dispute`, `notes`, `embed_video_id`, `first_documented`, `last_verified`. `requirement_type` is `free-roam`, `chapter`, `mission`, `chapter+mission`, or `unknown`. Use `null` when a chapter or mission is not named.
-3. Mirror the car into `rare-cars.html` inside its category section. Copy an existing `<article class="weapon" id="<id>">` block, including the checkbox. `data-weapon-id` is the car id. The page script is `<script src="assets/tracker.js" data-store="cars"></script>`. Do not hardcode found counts.
+3. Mirror the car into `cars.html` inside its category section. Copy an existing `<article class="weapon" id="<id>">` block, including the checkbox. `data-weapon-id` is the car id. The page script is `<script src="assets/tracker.js" data-store="cars"></script>`. Do not hardcode found counts.
 4. Badge text comes from the ledger. `free-roam` is the muted label `Free roam`. `unknown` is the muted label `Requirement unknown`. Any other type is the prominent badge: chapter and mission joined with ` · ` when both exist. If `requirement_dispute` is set, add the disputed marker and put `<p class="dispute-pop">` as the last child of the card `<header>`.
 5. Flag a card only when the write-up says so: `Missable` when the text says missable, `Can't register` when it says the car cannot be registered, and `GTA+ only` for the Venturas BLVD Elegy (the GTA+ membership car). Do not add those flags from a guess.
 6. Embed only `embed_video_id` on `youtube-nocookie.com`. Link any other given video URLs and X posts. Do not make up titles for them.
 
 ## Loot
 
-High-value finds live in `data/loot.json` and `rare-loot.html`. `data/loot-backlog.json` holds named finds that are not written up yet. Follow the same accuracy rules as weapons: do not invent an item, price, location, step, video ID, mission name, or X post URL.
+High-value finds live in `data/loot.json` and `loot.html`. `data/loot-backlog.json` holds named finds that are not written up yet. Follow the same accuracy rules as weapons: do not invent an item, price, location, step, video ID, mission name, or X post URL.
 
 1. Read `data/loot.json` and `data/loot-backlog.json` before adding anything. Never change an existing item `id`. Found-progress for loot is `localStorage` key `leonida-files.loot.found.v1`. Guns stay on `leonida-files.found.v1` and cars on `leonida-files.cars.found.v1`. Renaming an id wipes that item's checkmark.
 2. A new item needs every field the current entries have, including `value` (`amount`, `text`, `source`), `sell_info`, `why_rare`, `requirement_type`, `chapter`, `mission`, `unlock_note`, `requirement_dispute`, `video_urls`, `embed_video_id`, and `x_urls`. `requirement_type` is `free-roam`, `chapter`, `mission`, `chapter+mission`, or `unknown`.
-3. Mirror the item into `rare-loot.html`. Copy an existing card. `data-weapon-id` and `data-value` (the numeric `value.amount`, or empty when there is no amount) stay on the article. The page script is `<script src="assets/tracker.js" data-store="loot"></script>`. Do not hardcode found counts. The Sort by value button reorders cards inside each category from `data-value`.
+3. Mirror the item into `loot.html`. Copy an existing card. `data-weapon-id` and `data-value` (the numeric `value.amount`, or empty when there is no amount) stay on the article. The page script is `<script src="assets/tracker.js" data-store="loot"></script>`. Do not hardcode found counts. The Sort by value button reorders cards inside each category from `data-value`.
 4. Badge text: `free-roam` is `Free roam`. `unknown` is `Requirement unknown`. Otherwise join chapter and mission with ` · `. A watch with no sale value gets the pill `Can't be sold`. Any other item's pill is the `value.amount` formatted as dollars. Put `value.text` in the Value row. If `requirement_dispute` is set, add the disputed marker and the header `dispute-pop`.
 5. Embed only `embed_video_id` on `youtube-nocookie.com`. If that id, or another given video URL, is shared by more than one item, label it Roundup. Category roundup links from `roundup_videos` stay in that category's intro. Do not make up video titles.
 
@@ -72,9 +72,10 @@ Tell the owner about significant new findings: a new official patch, a PC announ
 | File | What it holds |
 | --- | --- |
 | `index.html` | Home page: hero, release status, latest news, links. |
-| `rare-guns.html` | The weapon guide, one section per category. Each card's checkbox `data-weapon-id` is the ledger id. |
-| `rare-cars.html` | The standout-vehicle guide, same card pattern as the guns page. Checkbox `data-weapon-id` is the car id. |
-| `rare-loot.html` | The high-value loot guide, same card pattern. Checkbox `data-weapon-id` is the item id. |
+| `guns.html` | The weapon guide, one section per category. Each card's checkbox `data-weapon-id` is the ledger id. |
+| `cars.html` | The standout-vehicle guide, same card pattern as the guns page. Checkbox `data-weapon-id` is the car id. |
+| `loot.html` | The high-value loot guide, same card pattern. Checkbox `data-weapon-id` is the item id. |
+| `rare-guns.html`, `rare-cars.html`, `rare-loot.html` | Redirects to `guns.html`, `cars.html`, and `loot.html`. They keep the `#hash`. Do not put content here. |
 | `news.html` | Dated news and community discoveries. |
 | `assets/style.css` | Shared dark theme, including the found-state, progress-bar, and requirement-badge styles. |
 | `assets/tracker.js` | Found-progress. Guns use `leonida-files.found.v1`. Cars use `leonida-files.cars.found.v1` (`data-store="cars"`). Loot uses `leonida-files.loot.found.v1` (`data-store="loot"`). Totals come from the cards on that page. |

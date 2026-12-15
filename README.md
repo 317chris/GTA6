@@ -1,17 +1,17 @@
 # Leonida Files — unofficial GTA VI fan site
 
-Static fan site for Grand Theft Auto VI: rare and unique weapon locations, standout vehicles, and high-value loot across Leonida, plus news and patch notes. Intended to be published at https://317chris.github.io/GTA6/ (repo `317chris/GTA6`), alongside the `Yankees` and `Games` Pages repos.
+Static fan site for Grand Theft Auto VI: unique weapon locations, standout vehicles, and high-value loot across Leonida, plus news and patch notes. Intended to be published at https://317chris.github.io/GTA6/ (repo `317chris/GTA6`), alongside the `Yankees` and `Games` Pages repos.
 
-**Last updated:** Tuesday, Dec 15, 2026, 2:12 PM ET
+**Last updated:** Tuesday, Dec 15, 2026, 2:22 PM ET
 
 That line is the refresh time. It is stored in `data/meta.json` as `last_updated` (ISO 8601 with an Eastern offset) and written into the HTML as plain text, the same way the Yankees site does it, so visitors see it even if JavaScript does not run.
 
 ## Pages
 
 - [index.html](index.html): home page, release status, latest news, links.
-- [rare-guns.html](rare-guns.html): 25 unique weapons, five per category (Handguns, Submachine Guns, Shotguns, Rifles, Sniper Rifles). Each has exact location, steps, map reference, sources, and a YouTube embed or X post links where found.
-- [rare-cars.html](rare-cars.html): 25 standout vehicles, five per category (Super Cars, Sports Cars, Muscle Cars, SUVs & Off-Road, Coupes). Same card pattern as the guns page, including the found checklist.
-- [rare-loot.html](rare-loot.html): 25 high-value finds, five per category (Luxury Watches, Jewelry & Fenceable Valuables, Collectible Cards, Cash Stashes & Safes, Vault & Heist Scores). Same card pattern, with a value pill and its own found checklist.
+- [guns.html](guns.html): 25 unique weapons, five per category (Handguns, Submachine Guns, Shotguns, Rifles, Sniper Rifles). Each has exact location, steps, map reference, sources, and a YouTube embed or X post links where found. `rare-guns.html` redirects here and keeps any `#hash`.
+- [cars.html](cars.html): 25 standout vehicles, five per category (Super Cars, Sports Cars, Muscle Cars, SUVs & Off-Road, Coupes). Same card pattern as the guns page, including the found checklist. `rare-cars.html` redirects here.
+- [loot.html](loot.html): 25 high-value finds, five per category (Luxury Watches, Jewelry & Fenceable Valuables, Collectible Cards, Cash Stashes & Safes, Vault & Heist Scores). Same card pattern, with a value pill and its own found checklist. `rare-loot.html` redirects here.
 - [news.html](news.html): dated official news, patches, and notable community finds, each with a source link.
 
 ## Data
@@ -27,7 +27,7 @@ That line is the refresh time. It is stored in `data/meta.json` as `last_updated
 
 ## Conventions
 
-- Plain static HTML and one shared stylesheet (`assets/style.css`). No build step. `rare-guns.html`, `rare-cars.html`, and `rare-loot.html` load `assets/tracker.js` for the found checklist. Guns, cars, and loot save progress separately. The rest of the site is unchanged if that script does not run.
+- Plain static HTML and one shared stylesheet (`assets/style.css`). No build step. `guns.html`, `cars.html`, and `loot.html` load `assets/tracker.js` for the found checklist. Guns, cars, and loot save progress separately. The old `rare-guns.html`, `rare-cars.html`, and `rare-loot.html` addresses redirect to the new pages. The rest of the site is unchanged if that script does not run.
 - Relative links only for internal pages, so the site works under the `/GTA6/` path.
 - `.nojekyll` is present, so GitHub Pages serves the files as they are. Markdown files are not rendered as pages.
 - The background art (`assets/hero.svg`) is self-made. No Rockstar artwork is used or hotlinked.
