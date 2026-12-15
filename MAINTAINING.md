@@ -63,6 +63,15 @@ High-value finds live in `data/loot.json` and `loot.html`. `data/loot-backlog.js
 4. Badge text: `free-roam` is `Free roam`. `unknown` is `Requirement unknown`. Otherwise join chapter and mission with ` · `. A watch with no sale value gets the pill `Can't be sold`. Any other item's pill is the `value.amount` formatted as dollars. Put `value.text` in the Value row. If `requirement_dispute` is set, add the disputed marker and the header `dispute-pop`.
 5. Embed only `embed_video_id` on `youtube-nocookie.com`. If that id, or another given video URL, is shared by more than one item, label it Roundup. Category roundup links from `roundup_videos` stay in that category's intro. Do not make up video titles.
 
+## Controls
+
+Hidden controller techniques live in `data/controls.json` and `controls.html`. `data/controls-backlog.json` holds named inputs that are not written up. Do not invent a button, stick direction, or combination. Copy inputs from a source you opened.
+
+1. Never change an existing technique `id`. Tried-it progress is `localStorage` key `leonida-files.controls.found.v1`. Guns, cars, and loot keep their own keys. The platform choice is `leonida-files.controls.platform` and is not progress.
+2. A new technique needs the same fields as the current entries, including `xbox_input`, `playstation_input`, `mapped_from`, `context`, `control_scheme_note`, `tips`, `input_dispute`, `youtube_ids`, and `x_posts`. All inputs are for the Default scheme unless `control_scheme_note` gives a Classic difference.
+3. Mirror it into `controls.html` inside its category. The checkbox `data-weapon-id` is the technique id. The scripts are `assets/tracker.js` with `data-store="controls"` and `assets/controls.js`. Show Xbox and PlayStation on separate labeled rows. Chip only the button names that are already in the input string.
+4. Set `mapped_from` to `playstation` or `xbox` only when the source gave one platform and the other row was filled with the mapping in `button_mapping`. Show that note on the card. Put input disagreements in `input_dispute`, which the page shows on the disputed marker.
+
 ## Notify the owner
 
 Tell the owner about significant new findings: a new official patch, a PC announcement, a new weapon in any category, or a correction to an existing location. Routine timestamp-only runs do not need a message.
@@ -75,16 +84,20 @@ Tell the owner about significant new findings: a new official patch, a PC announ
 | `guns.html` | The weapon guide, one section per category. Each card's checkbox `data-weapon-id` is the ledger id. |
 | `cars.html` | The standout-vehicle guide, same card pattern as the guns page. Checkbox `data-weapon-id` is the car id. |
 | `loot.html` | The high-value loot guide, same card pattern. Checkbox `data-weapon-id` is the item id. |
+| `controls.html` | Hidden controller techniques. Xbox and PlayStation rows. Checkbox `data-weapon-id` is the technique id. |
 | `rare-guns.html`, `rare-cars.html`, `rare-loot.html` | Redirects to `guns.html`, `cars.html`, and `loot.html`. They keep the `#hash`. Do not put content here. |
 | `news.html` | Dated news and community discoveries. |
 | `assets/style.css` | Shared dark theme, including the found-state, progress-bar, and requirement-badge styles. |
-| `assets/tracker.js` | Found-progress. Guns use `leonida-files.found.v1`. Cars use `leonida-files.cars.found.v1` (`data-store="cars"`). Loot uses `leonida-files.loot.found.v1` (`data-store="loot"`). Totals come from the cards on that page. |
+| `assets/tracker.js` | Checklist progress. Guns use `leonida-files.found.v1`. Cars use `leonida-files.cars.found.v1` (`data-store="cars"`). Loot uses `leonida-files.loot.found.v1` (`data-store="loot"`). Controls use `leonida-files.controls.found.v1` (`data-store="controls"`). Totals come from the cards on that page. |
+| `assets/controls.js` | Platform switch and search on the controls page. |
 | `assets/hero.svg`, `assets/favicon.svg` | Self-made art. |
 | `data/weapons.json` | Ledger, the dedupe memory, including each weapon's requirement fields. |
 | `data/cars.json` | Standout-vehicle ledger. Same role as `weapons.json`. |
 | `data/cars-backlog.json` | Named but not yet documented cars. |
 | `data/loot.json` | High-value loot ledger, including each item's `value`. |
 | `data/loot-backlog.json` | Named but not yet documented loot. |
+| `data/controls.json` | Controller-technique ledger. |
+| `data/controls-backlog.json` | Named but not yet documented techniques. |
 | `data/news.json` | News items. |
 | `data/backlog.json` | Named but not yet documented weapons. |
 | `data/meta.json` | Timestamp and release/patch status. |

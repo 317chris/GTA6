@@ -1,0 +1,2586 @@
+{
+  "schema": "gta6-controls-ledger/1",
+  "generated": "2026-12-15",
+  "generated_for": "GTA 6 controls page (non-obvious controller combinations), Xbox and PlayStation side by side; research only",
+  "control_scheme": "All inputs are for the Default control scheme unless noted. Classic changes on-foot Run/Jump/Melee/Crouch and several vehicle buttons; Left-Handed swaps sticks and shoulders/triggers.",
+  "button_mapping": "A=Cross, B=Circle, X=Square, Y=Triangle, LB=L1, RB=R1, LT=L2, RT=R2, LS=L3, RS=R3, View=Touchpad, Menu=Options. mapped_from is set when a source gave only one platform and the other was filled in with this mapping.",
+  "verification_values": {
+    "confirmed": "official control tables or 2+ independent sources agree",
+    "community_reported": "single source, player reports, or sources disagree",
+    "unverified": "named only"
+  },
+  "excluded_basics": "Basic controls everyone knows (enter vehicle, sprint, aim, shoot, jump, phone, map) are left out unless they hide a second function.",
+  "video_note": "YouTube IDs were checked via YouTube oEmbed (HTTP 200) and their titles read; videos were not watched. IDs are roundup/guide videos that cover the technique, not necessarily timestamped to it. X posts were seen in X search results.",
+  "categories": [
+    {
+      "id": "melee",
+      "name": "Fight & Melee",
+      "blurb": "Dodges, counters, grapples, wrestling and running attacks.",
+      "count": 19
+    },
+    {
+      "id": "vehicles",
+      "name": "Vehicles & Driving",
+      "blurb": "Rolling exits, driverless cars, door slams, ducking, menus and more.",
+      "count": 26
+    },
+    {
+      "id": "movement",
+      "name": "On-Foot Movement & Camera",
+      "blurb": "Hood slides, chain jumps, trick jumps, resting and first-person inspect.",
+      "count": 8
+    },
+    {
+      "id": "weapons",
+      "name": "Weapons & Gunfights",
+      "blurb": "Quick swaps, shoulder swap, aim down sights, Focus and Sync Shot.",
+      "count": 11
+    },
+    {
+      "id": "stealth",
+      "name": "Stealth",
+      "blurb": "Takedowns, whistles, tags and distractions.",
+      "count": 4
+    },
+    {
+      "id": "partner",
+      "name": "Partner & Character Switching",
+      "blurb": "Switching Jason and Lucia, partner driving and relationship gestures.",
+      "count": 5
+    },
+    {
+      "id": "phone-camera",
+      "name": "Phone, Menus & Photo Mode",
+      "blurb": "Phone, scanner, waypoints and Photo Studio shortcuts.",
+      "count": 6
+    },
+    {
+      "id": "water-air",
+      "name": "Boats, Bikes & Aircraft",
+      "blurb": "Boat deck walking, anchors, wheelies and bike tricks.",
+      "count": 6
+    },
+    {
+      "id": "gestures",
+      "name": "Gestures & Everyday Interactions",
+      "blurb": "Middle finger, cigarette flick, pets, dancing and style.",
+      "count": 6
+    },
+    {
+      "id": "settings",
+      "name": "Settings That Change Controls",
+      "blurb": "Control schemes and camera settings that affect inputs.",
+      "count": 2
+    }
+  ],
+  "items": [
+    {
+      "id": "ctl-melee-dodge-counter",
+      "name": "Timed dodge and counter",
+      "category": "melee",
+      "what_it_does": "Dodges an incoming punch at the last moment and opens the attacker up for a counter hit.",
+      "when_to_use": "In fistfights instead of trading blows; counters do the most damage.",
+      "xbox_input": "Tap A just before the hit lands, then press X",
+      "playstation_input": "Tap Cross just before the hit lands, then press Square",
+      "mapped_from": null,
+      "context": "On foot, in melee. Lock on first (hold LT / L2).",
+      "control_scheme_note": "Default scheme. On Classic, dodge/block moves to X / Square (GTAnswers, GTABase melee guide).",
+      "tips": [
+        "Watch the opponent's wind-up or shoulders turning.",
+        "Holding A / Cross blocks instead; blocking soaks hits but does not open a counter.",
+        "Stamina drains when you dodge; running empty weakens you."
+      ],
+      "youtube_ids": [
+        "RFbnO9SE7UI"
+      ],
+      "x_posts": [],
+      "sources": [
+        "https://gtanswers.com/guides/controls-and-fighting/",
+        "https://gta6helphub.com/guides/gta-6-melee-combat/",
+        "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/",
+        "https://www.gtabase.com/gta-6/articles/how-to-master-melee-combat-in-gta-6-punches-dodges-grapples",
+        "https://howtovideogame.com/gta-6-secret-controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "How To Video Game calls the timed press a 'parry'. GTABase's hidden-controls article says in passing that players dodge 'with Circle'; every dedicated melee table says Cross / A on Default, so that looks like a loose or Classic-scheme reference.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-melee-heavy-attack",
+      "name": "Heavy attack",
+      "category": "melee",
+      "what_it_does": "A slower, harder strike; holding the melee button also unlocks different moves depending on how you tilt the left stick.",
+      "when_to_use": "On stunned or weakened enemies.",
+      "xbox_input": "Hold X",
+      "playstation_input": "Hold Square",
+      "mapped_from": null,
+      "context": "On foot, in melee.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "GTABase: holding melee gives different moves based on the left-stick tilt."
+      ],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://gtanswers.com/guides/controls-and-fighting/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/",
+        "https://www.gtabase.com/gta-6/articles/how-to-master-melee-combat-in-gta-6-punches-dodges-grapples"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-melee-grapple",
+      "name": "Grapple / clinch",
+      "category": "melee",
+      "what_it_does": "Grabs the opponent. Most special wrestling moves start from a grapple.",
+      "when_to_use": "To set up throws, chokes, suplexes and slams.",
+      "xbox_input": "Hold RT (while locked on)",
+      "playstation_input": "Hold R2 (while locked on)",
+      "mapped_from": null,
+      "context": "On foot, in melee, locked on.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "Some NPCs fight back; weaken them with strikes first (GTABase).",
+        "Sometimes a prompt shows for grappling wrestling moves."
+      ],
+      "youtube_ids": [
+        "RFbnO9SE7UI"
+      ],
+      "x_posts": [],
+      "sources": [
+        "https://gtanswers.com/guides/controls-and-fighting/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/",
+        "https://www.gtabase.com/gta-6/articles/how-to-master-melee-combat-in-gta-6-punches-dodges-grapples"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-melee-grapple-followup",
+      "name": "Grapple follow-up strike and vulnerable position",
+      "category": "melee",
+      "what_it_does": "While holding an opponent, a tap hits them; holding the button puts them in a weaker hold, such as a reverse chokehold from behind.",
+      "when_to_use": "To soften a grabbed enemy or set up a choke.",
+      "xbox_input": "While grappling: press X (hit) or hold X (vulnerable position)",
+      "playstation_input": "While grappling: press Square (hit) or hold Square (vulnerable position)",
+      "mapped_from": null,
+      "context": "On foot, while grappling.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://gtanswers.com/guides/controls-and-fighting/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-melee-chokehold",
+      "name": "Chokehold",
+      "category": "melee",
+      "what_it_does": "Chokes the grabbed enemy until they pass out, knocking them out without punching.",
+      "when_to_use": "Non-lethal fight endings; helps keep your Criminal Profile cleaner.",
+      "xbox_input": "Hold RT to grab, hold X, then tap X repeatedly",
+      "playstation_input": "Hold R2 to grab, hold Square, then tap Square repeatedly",
+      "mapped_from": null,
+      "context": "On foot, in melee.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://in.ign.com/grand-theft-auto-vi/277722/the-secret-controls-gta-6-doesnt-tell-you-about-how-to-flip-your-car-flip-the-bird-and-muc",
+        "https://techwiser.com/gta-6-secret-controls/",
+        "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout"
+      ],
+      "verification": "confirmed",
+      "input_dispute": "GAMINGbible says: hold RT / R2, hold X / Square and 'press the D-pad'. OutputLag lists the same D-pad version as unconfirmed. IGN, TechWiser, Dexerto and GTABase say mash X / Square, so the mash version is used here.",
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-melee-throw",
+      "name": "Directional throw (into walls, over railings, into water)",
+      "category": "melee",
+      "what_it_does": "Throws the grabbed enemy in the direction you choose; nearby walls, railings, vehicles or water change the animation.",
+      "when_to_use": "To knock enemies over fences or railings.",
+      "xbox_input": "Hold RT to grab, flick the left stick toward the target, then press RT again",
+      "playstation_input": "Hold R2 to grab, flick the left stick toward the target, then press R2 again",
+      "mapped_from": null,
+      "context": "On foot, in melee, near an object or edge.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "Throwing someone into water or off a height counts as lethal (GTABase)."
+      ],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-hidden-controls-you-should-know",
+        "https://fandomwire.com/gta-6-all-hidden-combat-moves-how-to-perform-them/",
+        "https://techwiser.com/gta-6-secret-controls/",
+        "https://gta6pocket.com/en/controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "GTABase hidden controls phrases it as flicking the left stick 'before releasing R2'; Dexerto, FandomWire, TechWiser and GTA6 Pocket say press R2 again.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-melee-german-suplex",
+      "name": "German suplex",
+      "category": "melee",
+      "what_it_does": "Lifts the enemy from behind and slams them backwards over your shoulder.",
+      "when_to_use": "Against weakened opponents grabbed from behind; strong enemies may escape.",
+      "xbox_input": "Grab from behind with RT, hold X briefly and let go, then pull the left stick back and press X again",
+      "playstation_input": "Grab from behind with R2, hold Square briefly and let go, then pull the left stick back and press Square again",
+      "mapped_from": null,
+      "context": "On foot, in melee, standing directly behind the target.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "Works best on weakened opponents."
+      ],
+      "youtube_ids": [],
+      "x_posts": [
+        "https://x.com/IGN/status/2128581764813668860"
+      ],
+      "sources": [
+        "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/",
+        "https://fandomwire.com/gta-6-all-hidden-combat-moves-how-to-perform-them/",
+        "https://gta6pocket.com/en/controls/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-hidden-controls-you-should-know"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "GTABase hidden controls gives a shorter version: from behind, RT / R2 + left stick down + mash X / Square.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "character": "Jason only"
+    },
+    {
+      "id": "ctl-melee-flying-triangle-choke",
+      "name": "Flying triangle choke",
+      "category": "melee",
+      "what_it_does": "Lucia leaps onto the enemy and chokes them with her legs until they lose consciousness.",
+      "when_to_use": "A flashy, non-lethal finisher in fistfights.",
+      "xbox_input": "Hold RT to grab from the front, pull the left stick straight down, tap X, then mash X",
+      "playstation_input": "Hold R2 to grab from the front, pull the left stick straight down, tap Square, then mash Square",
+      "mapped_from": null,
+      "context": "On foot, in melee, grabbing from the front.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [
+        "https://x.com/IGN/status/2128581764813668860"
+      ],
+      "sources": [
+        "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/",
+        "https://fandomwire.com/gta-6-all-hidden-combat-moves-how-to-perform-them/",
+        "https://gta6pocket.com/en/controls/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-hidden-controls-you-should-know"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "character": "Lucia only"
+    },
+    {
+      "id": "ctl-melee-spear",
+      "name": "Running spear (tackle)",
+      "category": "melee",
+      "what_it_does": "A running tackle that takes the enemy to the ground.",
+      "when_to_use": "To open a fight or knock down an armed enemy.",
+      "xbox_input": "Click LS to sprint at the enemy, then hold X as you reach them",
+      "playstation_input": "Click L3 to sprint at the enemy, then hold Square as you reach them",
+      "mapped_from": null,
+      "context": "On foot, sprinting toward the target, from the front or behind.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "Make sure you are sprinting, not just running (FandomWire)."
+      ],
+      "youtube_ids": [
+        "RFbnO9SE7UI"
+      ],
+      "x_posts": [],
+      "sources": [
+        "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/",
+        "https://fandomwire.com/gta-6-all-hidden-combat-moves-how-to-perform-them/",
+        "https://gtanswers.com/guides/controls-and-fighting/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-melee-dropkick",
+      "name": "Running dropkick / flying kick",
+      "category": "melee",
+      "what_it_does": "A running kick: Jason does a dropkick, Lucia a spinning single-leg flying kick.",
+      "when_to_use": "To start a fight with a strong strike or disarm a gunman.",
+      "xbox_input": "Hold LS to run (don't click it), then press X as you reach the enemy",
+      "playstation_input": "Hold L3 to run (don't click it), then press Square as you reach the enemy",
+      "mapped_from": null,
+      "context": "On foot, running toward the target; FandomWire says it is more likely from the side.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/",
+        "https://fandomwire.com/gta-6-all-hidden-combat-moves-how-to-perform-them/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-hidden-controls-you-should-know",
+        "https://gtanswers.com/guides/controls-and-fighting/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "Dexerto distinguishes holding the stick to run from clicking it to sprint (the spear). Other guides just say 'sprint' or 'running'.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "character": "Jason: dropkick. Lucia: flying kick."
+    },
+    {
+      "id": "ctl-melee-clothesline",
+      "name": "Running clothesline",
+      "category": "melee",
+      "what_it_does": "Swings an arm across the opponent's upper body and knocks them backwards.",
+      "when_to_use": "When an enemy is walking or running toward you.",
+      "xbox_input": "Run toward the enemy and hold X as you get close",
+      "playstation_input": "Run toward the enemy and hold Square as you get close",
+      "mapped_from": "playstation",
+      "context": "On foot, against an enemy moving toward you.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://fandomwire.com/gta-6-all-hidden-combat-moves-how-to-perform-them/",
+        "https://gta6pocket.com/en/controls/",
+        "https://www.gtabase.com/gta-6/articles/how-to-master-melee-combat-in-gta-6-punches-dodges-grapples"
+      ],
+      "verification": "community_reported",
+      "input_dispute": null,
+      "notes": "FandomWire gives PlayStation buttons only; Xbox mapped with the standard X = Square mapping.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-melee-lift-slam",
+      "name": "Lift and slam (environment grapple)",
+      "category": "melee",
+      "what_it_does": "Traps the opponent in a guillotine-like hold against a nearby wall or surface, lifts them and slams them.",
+      "when_to_use": "Finisher near a wall.",
+      "xbox_input": "Hold RT to grapple, push the left stick toward a wall, press RT again, then tap X repeatedly",
+      "playstation_input": "Hold R2 to grapple, push the left stick toward a wall, press R2 again, then tap Square repeatedly",
+      "mapped_from": "playstation",
+      "context": "On foot, in melee, next to a wall or surface.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "Can knock an opponent out immediately (FandomWire)."
+      ],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://fandomwire.com/gta-6-all-hidden-combat-moves-how-to-perform-them/"
+      ],
+      "verification": "community_reported",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-melee-scoop-slam-rock-bottom",
+      "name": "Scoop slam / Rock Bottom",
+      "category": "melee",
+      "what_it_does": "A ground slam; on an injured opponent it becomes the Scoop Slam, on a healthy one a Rock Bottom-style slam.",
+      "when_to_use": "Finisher after weakening an enemy.",
+      "xbox_input": "Weaken the enemy, hold RT to grapple, hold LT, move the left stick diagonally down-right, press X, then press X again",
+      "playstation_input": "Weaken the enemy, hold R2 to grapple, hold L2, move the left stick diagonally down-right, press Square, then press Square again",
+      "mapped_from": "playstation",
+      "context": "On foot, in melee.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://fandomwire.com/gta-6-all-hidden-combat-moves-how-to-perform-them/",
+        "https://www.gtabase.com/gta-6/articles/how-to-master-melee-combat-in-gta-6-punches-dodges-grapples"
+      ],
+      "verification": "community_reported",
+      "input_dispute": null,
+      "notes": "GTABase lists Rock Bottom as a known move that needs a face-to-face grapple, but gives no buttons.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-melee-arm-break",
+      "name": "Arm break / standing arm break",
+      "category": "melee",
+      "what_it_does": "Trips the opponent into a vulnerable position, then breaks their arm.",
+      "when_to_use": "Brutal finisher in fistfights.",
+      "xbox_input": "Hold RT to grapple, move the left stick diagonally down and press X; then push the stick straight down and press X again",
+      "playstation_input": "Hold R2 to grapple, move the left stick diagonally down and press Square; then push the stick straight down and press Square again",
+      "mapped_from": "playstation",
+      "context": "On foot, in melee.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "FandomWire describes a standing version where the second stick input is also diagonal-down on one read and straight down on the other; the straight-down version is listed here."
+      ],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://fandomwire.com/gta-6-all-hidden-combat-moves-how-to-perform-them/",
+        "https://www.gtabase.com/gta-6/articles/gta-6-hidden-controls-you-should-know",
+        "https://techwiser.com/gta-6-secret-controls/"
+      ],
+      "verification": "community_reported",
+      "input_dispute": "TechWiser: walk up holding RT / R2, press X / Square to trip, then press Y / Triangle to snap the arm. GTABase: after a Judo Throw, left stick down + X / Square. Inputs differ between sources.",
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "character": "Lucia (GTABase hidden controls)"
+    },
+    {
+      "id": "ctl-melee-judo-throw",
+      "name": "Judo throw",
+      "category": "melee",
+      "what_it_does": "A judo throw from a grapple; can be followed by an arm break.",
+      "when_to_use": "Close-quarters finisher.",
+      "xbox_input": "Hold RT, then press X",
+      "playstation_input": "Hold R2, then press Square",
+      "mapped_from": "playstation",
+      "context": "On foot, in melee.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "Then left stick down + X / Square to break the arm (GTABase)."
+      ],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/gta-6/articles/gta-6-hidden-controls-you-should-know"
+      ],
+      "verification": "community_reported",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "character": "Lucia"
+    },
+    {
+      "id": "ctl-melee-single-leg-hip-toss",
+      "name": "Single-leg takedown / hip toss",
+      "category": "melee",
+      "what_it_does": "Attacks the opponent's leg; depending on health, weight and position it can become a hip toss.",
+      "when_to_use": "When fighting several enemies.",
+      "xbox_input": "Hold RT to grapple, push the left stick diagonally down, and hold X",
+      "playstation_input": "Hold R2 to grapple, push the left stick diagonally down, and hold Square",
+      "mapped_from": "playstation",
+      "context": "On foot, in melee.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://fandomwire.com/gta-6-all-hidden-combat-moves-how-to-perform-them/"
+      ],
+      "verification": "community_reported",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-melee-flying-elbow",
+      "name": "Flying elbow",
+      "category": "melee",
+      "what_it_does": "Jumps off something high onto the opponent.",
+      "when_to_use": "From a raised spot, e.g. the backyard wrestling random event.",
+      "xbox_input": "Jump, then press X",
+      "playstation_input": "Jump, then press Square",
+      "mapped_from": null,
+      "context": "On foot, jumping from a height toward an opponent.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://gta6pocket.com/en/controls/",
+        "https://www.gtabase.com/gta-6/articles/how-to-master-melee-combat-in-gta-6-punches-dodges-grapples"
+      ],
+      "verification": "community_reported",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-melee-disarm",
+      "name": "Pistol-whip or disarm an armed enemy",
+      "category": "melee",
+      "what_it_does": "A melee attack with a gun out, or a disarm when you hit melee right next to an armed NPC.",
+      "when_to_use": "Close range against gunmen.",
+      "xbox_input": "Press X right next to the armed enemy",
+      "playstation_input": "Press Square right next to the armed enemy",
+      "mapped_from": null,
+      "context": "On foot, very close to an armed NPC.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://gtanswers.com/guides/controls-and-fighting/",
+        "https://www.gtabase.com/gta-6/articles/how-to-master-melee-combat-in-gta-6-punches-dodges-grapples"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-melee-slap",
+      "name": "Slap or shove out of combat",
+      "category": "melee",
+      "what_it_does": "Out of combat, the melee button slaps a person facing you or shoves someone from behind; it can knock a phone or drink out of their hand.",
+      "when_to_use": "To stop a witness calling 911, or start trouble without a full fight.",
+      "xbox_input": "Tap X (weapon holstered, a short step back, person facing you)",
+      "playstation_input": "Tap Square (weapon holstered, a short step back, person facing you)",
+      "mapped_from": null,
+      "context": "On foot, out of combat.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "If already in a fighting pose the same button punches; repeated presses become punches."
+      ],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://gta6communitywiki.com/tips/controls",
+        "https://gtanswers.com/guides/hidden-controls-and-shortcuts/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-rolling-exit",
+      "name": "Jump out of a moving car (rolling exit) and leave the engine running",
+      "category": "vehicles",
+      "what_it_does": "You bail out while the car keeps going. The engine, lights and radio stay on; at speed the car keeps moving forward.",
+      "when_to_use": "Quick getaways after robberies, or to send a driverless car rolling while you escape on foot.",
+      "xbox_input": "Double-tap Y while driving",
+      "playstation_input": "Double-tap Triangle while driving",
+      "mapped_from": null,
+      "context": "In a vehicle, including at speed. Works on boats too (you can walk the deck while it sails).",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "A normal tap exits and turns the engine off.",
+        "Hold Y / Triangle instead to stop the car fully before getting out.",
+        "One fan X post says it also works on helicopters (not confirmed elsewhere)."
+      ],
+      "youtube_ids": [
+        "nUd2AAJPLcU",
+        "e7XJhrlnOEQ",
+        "BuoEBQYYVYI"
+      ],
+      "x_posts": [
+        "https://x.com/NeonCityGuides/status/2126873933009838462",
+        "https://x.com/GTA6OhNo/status/2131912204425601226"
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+        "https://in.ign.com/grand-theft-auto-vi/277722/the-secret-controls-gta-6-doesnt-tell-you-about-how-to-flip-your-car-flip-the-bird-and-muc",
+        "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+        "https://gtanswers.com/guides/hidden-vehicle-controls/",
+        "https://gta6guide.help/e/gameplay-systems--leave-car-running",
+        "https://gta6communitywiki.com/tips/hidden-features",
+        "https://gta6communitywiki.com/latest/hidden-controls-jump-out-moving-car-change-headl-tt_7711815546152488206"
+      ],
+      "verification": "confirmed",
+      "input_dispute": "A Reddit player quoted by the GTA 6 Community Wiki gives a second method: press attack (Square) and Triangle at the same time. Every guide source says double-tap Triangle / Y.",
+      "notes": "This is the 'bailing out of a rolling car' move Chris asked about. GTABase: 'At speed, the accelerator jams and the vehicle keeps speeding forward.'",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-brick-accelerator",
+      "name": "Brick on the accelerator (driverless getaway car)",
+      "category": "vehicles",
+      "what_it_does": "You jump out and the car keeps accelerating on its own in a straight line until it hits something. It cannot steer itself.",
+      "when_to_use": "Distraction during police chases, robberies or gang hideouts; send a car into water to dump it. Works with motorboats too.",
+      "xbox_input": "Hold RT + LT, then double-tap Y",
+      "playstation_input": "Hold R2 + L2, then double-tap Triangle",
+      "mapped_from": null,
+      "context": "In a car (or motorboat), moving.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "Point the car where you want it to go before bailing.",
+        "Notebookcheck says Reddit users report the trick is explained in the game's help menu."
+      ],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.dexerto.com/wikis/gta-6/how-to-put-brick-on-accelerator/",
+        "https://www.notebookcheck.net/Many-players-missed-it-GTA-6-button-combo-lets-cars-drive-on-their-own.1473861.0.html",
+        "https://gta6pocket.com/en/controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "Different from the plain double-tap exit: holding both triggers locks the accelerator so the car keeps speeding up.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-stop-then-exit",
+      "name": "Stop, then exit",
+      "category": "vehicles",
+      "what_it_does": "The vehicle brakes to a full stop before you get out.",
+      "when_to_use": "When you want a clean stop instead of bailing.",
+      "xbox_input": "Hold Y",
+      "playstation_input": "Hold Triangle",
+      "mapped_from": null,
+      "context": "In a vehicle.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://gtanswers.com/guides/hidden-vehicle-controls/",
+        "https://gta6guide.help/e/gameplay-systems--leave-car-running"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-door-attack",
+      "name": "Car door slam / bike kick",
+      "category": "vehicles",
+      "what_it_does": "Swings the driver's door open hard into nearby people, bikes or cars; on a bike, scooter or bicycle your character kicks out instead.",
+      "when_to_use": "To knock bikers off or hit cops trying to pull you out.",
+      "xbox_input": "Press X while seated or riding",
+      "playstation_input": "Press Square while seated or riding",
+      "mapped_from": null,
+      "context": "In a car, or on a bike/scooter/bicycle.",
+      "control_scheme_note": "Default scheme. GamesRadar: Circle / B on Classic controls.",
+      "tips": [],
+      "youtube_ids": [
+        "nUd2AAJPLcU"
+      ],
+      "x_posts": [
+        "https://x.com/GTA6OhNo/status/2131912204425601226"
+      ],
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+        "https://in.ign.com/grand-theft-auto-vi/277722/the-secret-controls-gta-6-doesnt-tell-you-about-how-to-flip-your-car-flip-the-bird-and-muc",
+        "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
+        "https://goleonida.com/blog/gta-6-hidden-controls-mechanics"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-duck",
+      "name": "Duck down in a vehicle",
+      "category": "vehicles",
+      "what_it_does": "Your character ducks below the windows to hide from police or avoid gunfire.",
+      "when_to_use": "After breaking line of sight from the cops; also works in a parked car.",
+      "xbox_input": "Hold B",
+      "playstation_input": "Hold Circle",
+      "mapped_from": null,
+      "context": "In a vehicle, parked or driving.",
+      "control_scheme_note": "Default scheme. GamesRadar and OutputLag: Square / X on Classic controls.",
+      "tips": [
+        "Cops can still spot you if the vehicle has Heat (GamesRadar).",
+        "A quick tap of the same button changes the headlights instead."
+      ],
+      "youtube_ids": [
+        "nUd2AAJPLcU"
+      ],
+      "x_posts": [
+        "https://x.com/GTA6OhNo/status/2131912204425601226"
+      ],
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+        "https://in.ign.com/grand-theft-auto-vi/277722/the-secret-controls-gta-6-doesnt-tell-you-about-how-to-flip-your-car-flip-the-bird-and-muc",
+        "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
+        "https://techwiser.com/gta-6-secret-controls/",
+        "https://www.gamingbible.com/news/gta-6-19-helpful-hidden-controller-inputs-ps5-xbox-773139-20261125"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-menu",
+      "name": "Hidden Vehicle Controls menu",
+      "category": "vehicles",
+      "what_it_does": "Opens vehicle options: headlights (Off/Auto/Low/High), hazards, windows, convertible roof, trunk/truck bed, engine on/off, boat anchor and underglow.",
+      "when_to_use": "To toggle hazards, windows, roof, engine or anchor without digging through menus.",
+      "xbox_input": "Hold D-pad Left, then flick the right stick up",
+      "playstation_input": "Hold D-pad Left, then flick the right stick up",
+      "mapped_from": null,
+      "context": "In a vehicle or boat.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [
+        "nUd2AAJPLcU",
+        "6VjuianAvd8"
+      ],
+      "x_posts": [
+        "https://x.com/NeonCityGuides/status/2126873933009838462"
+      ],
+      "sources": [
+        "https://gtanswers.com/guides/hidden-vehicle-controls/",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
+        "https://in.ign.com/grand-theft-auto-vi/277722/the-secret-controls-gta-6-doesnt-tell-you-about-how-to-flip-your-car-flip-the-bird-and-muc",
+        "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+        "https://techwiser.com/gta-6-secret-controls/",
+        "https://outputlag.com/guides/gta-6-controls"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-headlights",
+      "name": "Cycle headlights",
+      "category": "vehicles",
+      "what_it_does": "Switches headlights between off, low and high beams.",
+      "when_to_use": "Night driving on dark roads.",
+      "xbox_input": "Tap B while driving",
+      "playstation_input": "Tap Circle while driving",
+      "mapped_from": null,
+      "context": "In a vehicle.",
+      "control_scheme_note": "Default scheme. GamesRadar: Square / X on Classic controls.",
+      "tips": [
+        "Hold the same button to duck instead."
+      ],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
+        "https://techwiser.com/gta-6-secret-controls/",
+        "https://outputlag.com/guides/gta-6-controls",
+        "https://goleonida.com/blog/gta-6-hidden-controls-mechanics"
+      ],
+      "verification": "confirmed",
+      "input_dispute": "A TikTok transcript on the GTA 6 Community Wiki says double-tap Circle / B cycles headlights. GAMINGbible says holding Circle / B toggles headlights. Most guides say tap.",
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-turn-signals",
+      "name": "Turn signals",
+      "category": "vehicles",
+      "what_it_does": "Turns on the left or right indicator; it cancels after the turn, and other drivers react.",
+      "when_to_use": "Role-play driving; GamesRadar says traffic is more likely to give way.",
+      "xbox_input": "Tap D-pad Left or D-pad Right while driving",
+      "playstation_input": "Tap D-pad Left or D-pad Right while driving",
+      "mapped_from": null,
+      "context": "In a vehicle. A player clip says they only work while moving.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+        "https://in.ign.com/grand-theft-auto-vi/277722/the-secret-controls-gta-6-doesnt-tell-you-about-how-to-flip-your-car-flip-the-bird-and-muc",
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
+        "https://gta6communitywiki.com/tips/hidden-features"
+      ],
+      "verification": "confirmed",
+      "input_dispute": "A Reddit list quoted by the GTA 6 Community Wiki gives Circle or Square for the blinkers; guides consistently say D-pad Left / Right.",
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-radio-toggle",
+      "name": "Quick radio on/off",
+      "category": "vehicles",
+      "what_it_does": "Turns the radio on or off instantly.",
+      "when_to_use": "To hear dialogue or a phone call.",
+      "xbox_input": "Double-tap D-pad Left",
+      "playstation_input": "Double-tap D-pad Left",
+      "mapped_from": null,
+      "context": "In a vehicle; also works with earbuds on foot (GamesRadar).",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [
+        "https://x.com/NeonCityGuides/status/2126873933009838462"
+      ],
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+        "https://in.ign.com/grand-theft-auto-vi/277722/the-secret-controls-gta-6-doesnt-tell-you-about-how-to-flip-your-car-flip-the-bird-and-muc",
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
+        "https://outputlag.com/guides/gta-6-controls"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-auto-drive",
+      "name": "Cinematic Auto-Drive",
+      "category": "vehicles",
+      "what_it_does": "Your character drives to the waypoint on their own, following traffic laws.",
+      "when_to_use": "Sightseeing; not meant for police chases (Goleonida).",
+      "xbox_input": "Set a waypoint, hold D-pad Down + press Menu, then hold B",
+      "playstation_input": "Set a waypoint, hold D-pad Down + press Options, then hold Circle",
+      "mapped_from": null,
+      "context": "Driving on a road, or on navigable water in a boat.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "LT / L2 and RT / R2 change between three speeds.",
+        "Hold D-pad Down again to stop.",
+        "Default Auto Drive is Restricted; set Unrestricted in Settings > Gameplay to use it more widely."
+      ],
+      "youtube_ids": [
+        "nUd2AAJPLcU"
+      ],
+      "x_posts": [],
+      "sources": [
+        "https://in.ign.com/grand-theft-auto-vi/277722/the-secret-controls-gta-6-doesnt-tell-you-about-how-to-flip-your-car-flip-the-bird-and-muc",
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://gtanswers.com/guides/hidden-vehicle-controls/",
+        "https://gta6communitywiki.com/tips/auto-drive",
+        "https://techwiser.com/gta-6-secret-controls/",
+        "https://gta6-madara.com/en/game-system/driving/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-handbrake-drift",
+      "name": "Handbrake drift / U-turn",
+      "category": "vehicles",
+      "what_it_does": "Pulls a handbrake turn to drift around sharp corners.",
+      "when_to_use": "Quick direction changes; works on boats for tight turns.",
+      "xbox_input": "Hold A while turning at speed",
+      "playstation_input": "Hold Cross while turning at speed",
+      "mapped_from": null,
+      "context": "In a car or boat, at speed.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://gtanswers.com/guides/controls-and-fighting/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-push-flip",
+      "name": "Push a car or flip an overturned vehicle",
+      "category": "vehicles",
+      "what_it_does": "Pushes a stalled car, or shoves an overturned car, boat or large vehicle back onto its wheels.",
+      "when_to_use": "After rolling a car, or when out of fuel.",
+      "xbox_input": "Walk into the vehicle (side for a flip, front or back to push), then hold X",
+      "playstation_input": "Walk into the vehicle (side for a flip, front or back to push), then hold Square",
+      "mapped_from": null,
+      "context": "On foot, next to the vehicle. Not in races (use reset instead).",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "Push from the middle of the side; clear space on the far side.",
+        "Flipping does not repair damage.",
+        "In a race, hold View / Touchpad to reset the car."
+      ],
+      "youtube_ids": [],
+      "x_posts": [
+        "https://x.com/GTA6OhNo/status/2131912204425601226"
+      ],
+      "sources": [
+        "https://gta6communitywiki.com/tips/flip-car",
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://in.ign.com/grand-theft-auto-vi/277722/the-secret-controls-gta-6-doesnt-tell-you-about-how-to-flip-your-car-flip-the-bird-and-muc",
+        "https://techwiser.com/gta-6-secret-controls/",
+        "https://www.gamingbible.com/news/gta-6-19-helpful-hidden-controller-inputs-ps5-xbox-773139-20261125",
+        "https://outputlag.com/guides/gta-6-controls"
+      ],
+      "verification": "confirmed",
+      "input_dispute": "Some sources say click LS / L3 first, then hold X / Square (IGN, TechWiser, GAMINGbible, GTABase controls table: 'Press the first, then hold the second'). Polygon and Goleonida say walking into the car starts the push and you just hold X / Square. TechWiser's push section says hold L3 to push harder.",
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-jetski-push",
+      "name": "Push a beached jet ski back into the water",
+      "category": "vehicles",
+      "what_it_does": "Slides a stuck jet ski off the sand into the water.",
+      "when_to_use": "When a jet ski beaches.",
+      "xbox_input": "Stand behind it and hold RB",
+      "playstation_input": "Stand behind it and hold R1",
+      "mapped_from": null,
+      "context": "On foot, behind the jet ski.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://in.ign.com/grand-theft-auto-vi/277722/the-secret-controls-gta-6-doesnt-tell-you-about-how-to-flip-your-car-flip-the-bird-and-muc",
+        "https://techwiser.com/gta-6-secret-controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": "The GTA 6 Community Wiki quotes Kotaku as using the normal push move (click left stick, then hold X / Square). OutputLag lists 'hold L1' as unconfirmed. GTABase's control table and IGN say hold R1 / RB.",
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-talk-from-car",
+      "name": "Talk to people from inside a car",
+      "category": "vehicles",
+      "what_it_does": "Opens the same Greet / Taunt / interact options you get on foot, without leaving the vehicle.",
+      "when_to_use": "Talking to NPCs or your partner from the driver's seat.",
+      "xbox_input": "Hold D-pad Up while looking at someone",
+      "playstation_input": "Hold D-pad Up while looking at someone",
+      "mapped_from": null,
+      "context": "In a vehicle.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "The game only shows this in some story moments, but it works any time (PC Gamer)."
+      ],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://www.gtabase.com/gta-6/articles/gta-6-hidden-controls-you-should-know",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
+        "https://techwiser.com/gta-6-secret-controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-road-rage",
+      "name": "Road rage yell",
+      "category": "vehicles",
+      "what_it_does": "Shouts out of the window at nearby drivers or pedestrians.",
+      "when_to_use": "Provoking traffic.",
+      "xbox_input": "Press RS while driving",
+      "playstation_input": "Press R3 while driving",
+      "mapped_from": null,
+      "context": "In a vehicle.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+        "https://in.ign.com/grand-theft-auto-vi/277722/the-secret-controls-gta-6-doesnt-tell-you-about-how-to-flip-your-car-flip-the-bird-and-muc",
+        "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
+        "https://techwiser.com/gta-6-secret-controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": "GAMINGbible says double-tap R3 / RS.",
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-middle-finger",
+      "name": "Flip people off from a car or bike",
+      "category": "vehicles",
+      "what_it_does": "Gives nearby NPCs the middle finger from the vehicle.",
+      "when_to_use": "Provoking drivers.",
+      "xbox_input": "Press or hold RB (no weapon out)",
+      "playstation_input": "Press or hold R1 (no weapon out)",
+      "mapped_from": null,
+      "context": "In a vehicle, unarmed.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+        "https://www.gtabase.com/gta-6/articles/gta-6-hidden-controls-you-should-know",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
+        "https://gtanswers.com/guides/hidden-vehicle-controls/",
+        "https://gta6communitywiki.com/tips/gestures"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "Sources vary on press vs hold.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-rear-seat",
+      "name": "Get in the back seat",
+      "category": "vehicles",
+      "what_it_does": "Enters the rear doors instead of the driver's seat.",
+      "when_to_use": "Riding with others.",
+      "xbox_input": "Hold Y next to the rear doors",
+      "playstation_input": "Hold Triangle next to the rear doors",
+      "mapped_from": null,
+      "context": "On foot, next to a vehicle's rear doors.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
+        "https://gta6communitywiki.com/latest/hidden-controls-leave-engine-running-drive-speed-yt_e7XJhrlnOEQ"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-speed-limit",
+      "name": "Speed-limit cruise (PS5 adaptive trigger)",
+      "category": "vehicles",
+      "what_it_does": "Holding the accelerator at the trigger's resistance point keeps the car at the local speed limit.",
+      "when_to_use": "Driving lawfully or slowly through neighborhoods.",
+      "xbox_input": "No Xbox equivalent given; sources describe it as a PS5 DualSense adaptive-trigger feature",
+      "playstation_input": "Hold R2 at its first resistance point",
+      "mapped_from": null,
+      "context": "Driving.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/gta-6/articles/gta-6-hidden-controls-you-should-know",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
+        "https://gtanswers.com/guides/hidden-vehicle-controls/",
+        "https://techwiser.com/gta-6-secret-controls/",
+        "https://outputlag.com/guides/gta-6-controls"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "PS5-only per GTABase, GTAnswers and TechWiser ('Xbox support is unconfirmed'). OutputLag names the setting 'Adaptive Speed Limiter' (Settings > Controller, on by default). MrDalekJD's video summary mentions half-pressing RT, but no source confirms an Xbox resistance point.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-drink-smoke",
+      "name": "Drink or smoke while driving",
+      "category": "vehicles",
+      "what_it_does": "Takes a swig or a drag without stopping.",
+      "when_to_use": "Flavor.",
+      "xbox_input": "Equip a beer or cigarette, then hold RB while driving",
+      "playstation_input": "Equip a beer or cigarette, then hold R1 while driving",
+      "mapped_from": null,
+      "context": "In a vehicle.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "TechWiser says the cigarette version also works on a mobility scooter."
+      ],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://techwiser.com/gta-6-secret-controls/"
+      ],
+      "verification": "community_reported",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-passenger-first-person",
+      "name": "Passenger first-person look",
+      "category": "vehicles",
+      "what_it_does": "Looks around the cabin in first person while riding as a passenger.",
+      "when_to_use": "Screenshots, looking around.",
+      "xbox_input": "Hold LT + click RS",
+      "playstation_input": "Hold L2 + click R3",
+      "mapped_from": null,
+      "context": "Passenger seat.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
+        "https://gtanswers.com/guides/hidden-vehicle-controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-info-hud",
+      "name": "Vehicle stats on the HUD",
+      "category": "vehicles",
+      "what_it_does": "Shows vehicle stats such as fuel and trackers.",
+      "when_to_use": "Checking fuel.",
+      "xbox_input": "Press D-pad Down while driving",
+      "playstation_input": "Press D-pad Down while driving",
+      "mapped_from": null,
+      "context": "In a vehicle.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://gtanswers.com/guides/hidden-vehicle-controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-drive-by",
+      "name": "Drive-by shooting and vehicle weapons",
+      "category": "vehicles",
+      "what_it_does": "Draws a sidearm and fires from a vehicle; holding the loadout button selects installed vehicle weapons.",
+      "when_to_use": "Shootouts and chases; shoot cop tires to slow pursuits (GTABase).",
+      "xbox_input": "Tap LB to draw the sidearm, then press RB to fire (hold RB to aim and fire)",
+      "playstation_input": "Tap L1 to draw the sidearm, then press R1 to fire (hold R1 to aim and fire)",
+      "mapped_from": null,
+      "context": "In a vehicle, aircraft or on a bicycle/parachute (R1 / RB shoots there too).",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "Drive-By Assist auto-aims by default; turn it off in Settings > Gameplay > Combat."
+      ],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://beebom.com/gta-6-controls/",
+        "https://gta6guide.help/e/gameplay-systems--aim-and-shoot-while-driving",
+        "https://gtanswers.com/guides/hidden-vehicle-controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-police-siren",
+      "name": "Police siren and lights",
+      "category": "vehicles",
+      "what_it_does": "Turns the siren and lightbar on or off; holding or tilting the stick changes tones.",
+      "when_to_use": "In stolen police cars, ambulances and other emergency vehicles.",
+      "xbox_input": "Click LS to toggle; click and hold LS for the Priority tone; hold LS + push left stick up for Yelp",
+      "playstation_input": "Click L3 to toggle; click and hold L3 for the Priority tone; hold L3 + push left stick up for Yelp",
+      "mapped_from": null,
+      "context": "Driving an emergency vehicle.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "No lights-only option (RetroBroker, OutputLag).",
+        "Double-tap Y / Triangle to get out and leave the lights flashing."
+      ],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://retrobroker.com/en-US/us/blog/turn-police-sirens-on-gta-6",
+        "https://outputlag.com/guides/gta-6-controls",
+        "https://gta6communitywiki.com/tips/controls",
+        "https://gta6pocket.com/en/controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": "The GTA 6 Community Wiki says GTA6Controls claims the stick click sounds the horn and pushing the stick up starts the siren. RetroBroker, OutputLag and GTA6 Pocket say click the left stick for the siren; OutputLag says left stick up is the manual siren and down is the horn.",
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-police-searchlight",
+      "name": "Police searchlight",
+      "category": "vehicles",
+      "what_it_does": "Turns on a police vehicle's spotlight, which follows where you look.",
+      "when_to_use": "Lighting up alleys at night.",
+      "xbox_input": "Hold D-pad Left to open the vehicle functions menu, then select the searchlight",
+      "playstation_input": "Hold D-pad Left to open the vehicle functions menu, then select the searchlight",
+      "mapped_from": null,
+      "context": "In an equipped police cruiser or sheriff truck.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://retrobroker.com/en-US/us/blog/turn-police-sirens-on-gta-6",
+        "https://outputlag.com/guides/gta-6-controls",
+        "https://gta6communitywiki.com/tips/hidden-features"
+      ],
+      "verification": "community_reported",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-lock-fob",
+      "name": "Lock a keyless car and fold its mirrors",
+      "category": "vehicles",
+      "what_it_does": "Locks the vehicle with the key fob and folds the side mirrors.",
+      "when_to_use": "Flavor after parking.",
+      "xbox_input": "Get out, step away, press Y again (or hold Y while getting out)",
+      "playstation_input": "Get out, step away, press Triangle again (or hold Triangle while getting out)",
+      "mapped_from": null,
+      "context": "Vehicles with an electronic key, e.g. Bravado Bison.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://gta6-japan.com/en/tips/lock-keyless-car-fold-mirrors/",
+        "https://gta6communitywiki.com/latest/hidden-controls-leave-engine-running-drive-speed-yt_e7XJhrlnOEQ"
+      ],
+      "verification": "community_reported",
+      "input_dispute": null,
+      "notes": "Player reports; which models support it is unclear.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-vehicle-shopping-cart",
+      "name": "Push a shopping cart",
+      "category": "vehicles",
+      "what_it_does": "Pushes a shopping cart; you can aim it at pedestrians.",
+      "when_to_use": "Chaos/flavor.",
+      "xbox_input": "Walk into the cart, then hold X",
+      "playstation_input": "Walk into the cart, then hold Square",
+      "mapped_from": null,
+      "context": "On foot, next to a shopping cart.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://techwiser.com/gta-6-secret-controls/"
+      ],
+      "verification": "community_reported",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-move-hood-slide",
+      "name": "Slide over a car hood",
+      "category": "movement",
+      "what_it_does": "Slides across a car hood without losing momentum.",
+      "when_to_use": "Chases on foot.",
+      "xbox_input": "Sprint toward the car and press A at the hood",
+      "playstation_input": "Sprint toward the car and press Cross at the hood",
+      "mapped_from": null,
+      "context": "On foot, sprinting.",
+      "control_scheme_note": "Default scheme. GamesRadar: Square / B on Classic controls.",
+      "tips": [],
+      "youtube_ids": [
+        "MxustkfwUfU",
+        "Qpb3yf2kEsU"
+      ],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://in.ign.com/grand-theft-auto-vi/277722/the-secret-controls-gta-6-doesnt-tell-you-about-how-to-flip-your-car-flip-the-bird-and-muc",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
+        "https://gtanswers.com/guides/hidden-controls-and-shortcuts/",
+        "https://techwiser.com/gta-6-secret-controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-move-chain-jumps",
+      "name": "Chain jumps after climbing",
+      "category": "movement",
+      "what_it_does": "Jumps again right after climbing an obstacle to keep momentum.",
+      "when_to_use": "Escaping on foot.",
+      "xbox_input": "Press A again right after climbing",
+      "playstation_input": "Press Cross again right after climbing",
+      "mapped_from": null,
+      "context": "On foot, vaulting obstacles.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://gtanswers.com/guides/hidden-controls-and-shortcuts/",
+        "https://gta6pocket.com/en/controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-move-trick-jump",
+      "name": "Stylish jump / trick dive",
+      "category": "movement",
+      "what_it_does": "Holding jump gives a random stylish animation such as a cannonball, flip or backflip.",
+      "when_to_use": "Jumping from rooftops, pool edges or docks.",
+      "xbox_input": "Hold A as you jump",
+      "playstation_input": "Hold Cross as you jump",
+      "mapped_from": null,
+      "context": "On foot, from a height or at the water's edge.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [
+        "Qpb3yf2kEsU"
+      ],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://gtanswers.com/guides/hidden-controls-and-shortcuts/",
+        "https://techwiser.com/gta-6-secret-controls/",
+        "https://gta6pocket.com/en/controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-move-rest",
+      "name": "Rest, sit or lean anywhere",
+      "category": "movement",
+      "what_it_does": "Leans on a wall or car, sits on a bench, dock or pool edge, or strikes a relaxed pose in the open.",
+      "when_to_use": "Flavor.",
+      "xbox_input": "Hold B on foot",
+      "playstation_input": "Hold Circle on foot",
+      "mapped_from": null,
+      "context": "On foot, standing still.",
+      "control_scheme_note": "Default scheme. GTAnswers: hold L3 / LS on Classic.",
+      "tips": [],
+      "youtube_ids": [
+        "MxustkfwUfU"
+      ],
+      "x_posts": [],
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://gtanswers.com/guides/hidden-controls-and-shortcuts/",
+        "https://goleonida.com/blog/gta-6-hidden-controls-mechanics",
+        "https://outputlag.com/guides/gta-6-controls"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-move-lean-railing",
+      "name": "Lean on a railing",
+      "category": "movement",
+      "what_it_does": "Leans on a railing.",
+      "when_to_use": "Flavor.",
+      "xbox_input": "Click RS (or LS) near a railing",
+      "playstation_input": "Click R3 (or L3) near a railing",
+      "mapped_from": null,
+      "context": "On foot, next to a railing.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://in.ign.com/grand-theft-auto-vi/277722/the-secret-controls-gta-6-doesnt-tell-you-about-how-to-flip-your-car-flip-the-bird-and-muc",
+        "https://techwiser.com/gta-6-secret-controls/",
+        "https://gta6pocket.com/en/controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": "GTABase controls, IGN and TechWiser say R3 / RS. GTA6 Pocket, GAMINGbible and a Reddit list say L3 / LS. GTAnswers notes guides differ.",
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-move-crouch-run",
+      "name": "Move faster while crouched",
+      "category": "movement",
+      "what_it_does": "Lets you move faster without standing up from a crouch.",
+      "when_to_use": "Stealth movement.",
+      "xbox_input": "Click LS while crouched",
+      "playstation_input": "Click L3 while crouched",
+      "mapped_from": null,
+      "context": "On foot, crouched.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://outputlag.com/guides/gta-6-controls"
+      ],
+      "verification": "community_reported",
+      "input_dispute": null,
+      "notes": "OutputLag: unless you turned on 'Stand & Sprint'.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-move-inspect",
+      "name": "First-person Inspect view",
+      "category": "movement",
+      "what_it_does": "Looks through the character's eyes while standing still; hold the fire trigger to zoom.",
+      "when_to_use": "Reading signs, posters and safe codes.",
+      "xbox_input": "Hold LT, then click RS (then hold RT to zoom)",
+      "playstation_input": "Hold L2, then click R3 (then hold R2 to zoom)",
+      "mapped_from": null,
+      "context": "On foot, unarmed; you cannot move.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [
+        "MxustkfwUfU"
+      ],
+      "x_posts": [],
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+        "https://in.ign.com/grand-theft-auto-vi/277722/the-secret-controls-gta-6-doesnt-tell-you-about-how-to-flip-your-car-flip-the-bird-and-muc",
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://gtanswers.com/guides/hidden-controls-and-shortcuts/",
+        "https://goleonida.com/blog/gta-6-hidden-controls-mechanics"
+      ],
+      "verification": "confirmed",
+      "input_dispute": "The GTA 6 Community Wiki quotes VGC: stand still, hold L2, then press L3 + R3 together. Most sources say hold L2 / LT + click R3 / RS.",
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-move-look-behind",
+      "name": "Look behind",
+      "category": "movement",
+      "what_it_does": "Turns the camera behind you.",
+      "when_to_use": "Checking pursuers.",
+      "xbox_input": "Hold RS",
+      "playstation_input": "Hold R3",
+      "mapped_from": null,
+      "context": "On foot, driving, swimming, parachuting.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://gtanswers.com/guides/hidden-controls-and-shortcuts/",
+        "https://www.gamingbible.com/news/gta-6-19-helpful-hidden-controller-inputs-ps5-xbox-773139-20261125"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-weapon-quick-swap",
+      "name": "Quick swap weapon while aiming",
+      "category": "weapons",
+      "what_it_does": "Swaps your active gun without opening the weapon wheel.",
+      "when_to_use": "Mid-fight weapon changes.",
+      "xbox_input": "While aiming, press Y",
+      "playstation_input": "While aiming, press Triangle",
+      "mapped_from": null,
+      "context": "Aiming.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://gtanswers.com/guides/controls-and-fighting/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://gtanswers.com/guides/hidden-controls-and-shortcuts/",
+        "https://goleonida.com/blog/gta-6-hidden-controls-mechanics",
+        "https://beebom.com/gta-6-controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-weapon-shoulder-swap",
+      "name": "Switch aiming shoulder",
+      "category": "weapons",
+      "what_it_does": "Moves the camera to the other shoulder so you can peek around cover.",
+      "when_to_use": "Shooting around corners.",
+      "xbox_input": "While aiming, press D-pad Left",
+      "playstation_input": "While aiming, press D-pad Left",
+      "mapped_from": null,
+      "context": "Aiming.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [
+        "MxustkfwUfU"
+      ],
+      "x_posts": [],
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+        "https://in.ign.com/grand-theft-auto-vi/277722/the-secret-controls-gta-6-doesnt-tell-you-about-how-to-flip-your-car-flip-the-bird-and-muc",
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://techwiser.com/gta-6-secret-controls/",
+        "https://goleonida.com/blog/gta-6-hidden-controls-mechanics"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "OutputLag lists 'D-pad left / right'.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-weapon-ads-zoom",
+      "name": "Aim down sights / tighten spread",
+      "category": "weapons",
+      "what_it_does": "With an optic, aims in first person; without one, tightens spread at the cost of camera speed.",
+      "when_to_use": "Long-range shots.",
+      "xbox_input": "While aiming, click RS (D-pad Up / Down zooms a scope)",
+      "playstation_input": "While aiming, click R3 (D-pad Up / Down zooms a scope)",
+      "mapped_from": null,
+      "context": "Aiming.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [
+        "MxustkfwUfU",
+        "Qpb3yf2kEsU"
+      ],
+      "x_posts": [],
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+        "https://in.ign.com/grand-theft-auto-vi/277722/the-secret-controls-gta-6-doesnt-tell-you-about-how-to-flip-your-car-flip-the-bird-and-muc",
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://gtanswers.com/guides/hidden-controls-and-shortcuts/",
+        "https://techwiser.com/gta-6-secret-controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-weapon-quick-throw",
+      "name": "Quick throw last explosive and detonate",
+      "category": "weapons",
+      "what_it_does": "Throws your last equipped explosive without lowering the gun; detonates placed explosives.",
+      "when_to_use": "Fast explosive use in fights.",
+      "xbox_input": "While aiming, hold RB; press D-pad Right to detonate",
+      "playstation_input": "While aiming, hold R1; press D-pad Right to detonate",
+      "mapped_from": null,
+      "context": "Aiming.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://beebom.com/gta-6-controls/",
+        "https://gtanswers.com/guides/controls-and-fighting/",
+        "https://gtanswers.com/guides/hidden-controls-and-shortcuts/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-weapon-quick-heal",
+      "name": "Quick-heal with Zombix / use Adrenaline",
+      "category": "weapons",
+      "what_it_does": "Uses Zombix to heal, or Adrenaline to boost health, stamina and Focus, without opening the wheel.",
+      "when_to_use": "Mid-fight recovery.",
+      "xbox_input": "Hold LB + press X (Zombix); hold LB + press Y (Adrenaline)",
+      "playstation_input": "Hold L1 + press Square (Zombix); hold L1 + press Triangle (Adrenaline)",
+      "mapped_from": null,
+      "context": "On foot.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://gtanswers.com/guides/hidden-controls-and-shortcuts/",
+        "https://gta6communitywiki.com/tips/controls",
+        "https://outputlag.com/guides/gta-6-controls",
+        "https://howtovideogame.com/gta-6-secret-controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-weapon-drop",
+      "name": "Drop a weapon",
+      "category": "weapons",
+      "what_it_does": "Drops an unwanted or unowned gun.",
+      "when_to_use": "Before using an Ammu-Nation locker (GTAnswers).",
+      "xbox_input": "Hold LB + press B",
+      "playstation_input": "Hold L1 + press Circle",
+      "mapped_from": null,
+      "context": "On foot with a gun out.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://gtanswers.com/guides/hidden-controls-and-shortcuts/"
+      ],
+      "verification": "community_reported",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-weapon-flashlight",
+      "name": "Tactical flashlight",
+      "category": "weapons",
+      "what_it_does": "Toggles the weapon flashlight.",
+      "when_to_use": "Dark interiors.",
+      "xbox_input": "Aim with LT, then press D-pad Up (again to turn off)",
+      "playstation_input": "Aim with L2, then press D-pad Up (again to turn off)",
+      "mapped_from": "playstation",
+      "context": "Aiming a gun with a flashlight.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://howtovideogame.com/gta-6-secret-controls/"
+      ],
+      "verification": "community_reported",
+      "input_dispute": null,
+      "notes": "How To Video Game tested on PS5 and quotes the in-game tip; Xbox mapped with D-pad identical.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-weapon-one-handed",
+      "name": "Fire one-handed from the hip",
+      "category": "weapons",
+      "what_it_does": "Firing without aiming shoots one-handed; aiming uses both hands.",
+      "when_to_use": "Fast, loose shooting.",
+      "xbox_input": "Press RT without holding LT",
+      "playstation_input": "Press R2 without holding L2",
+      "mapped_from": null,
+      "context": "On foot with a pistol.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://techwiser.com/gta-6-secret-controls/",
+        "https://outputlag.com/guides/gta-6-controls"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-weapon-focus-combat",
+      "name": "Combat Focus (slow motion)",
+      "category": "weapons",
+      "what_it_does": "Slows time and highlights weak points: red zones are lethal, yellow zones (knees, elbows) incapacitate without killing.",
+      "when_to_use": "Outnumbered shootouts; non-lethal shots help a Professional Criminal Profile.",
+      "xbox_input": "Draw a weapon, hold LT to aim, click LS + RS",
+      "playstation_input": "Draw a weapon, hold L2 to aim, click L3 + R3",
+      "mapped_from": null,
+      "context": "In combat. LibertyCity says Focus is first encountered in Chapter 1, 'Gone Fishing'.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "Clicking both sticks without aiming starts the out-of-combat Focus that highlights items."
+      ],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://gtanswers.com/guides/controls-and-fighting/",
+        "https://libertycity.net/guides/gta-6/10528-how-to-use-refill-and-upgrade-focus-in.html",
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://goleonida.com/blog/gta-6-hidden-controls-mechanics"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-weapon-sync-shot",
+      "name": "Sync Shot (partner takedown)",
+      "category": "weapons",
+      "what_it_does": "Tag enemies for your partner; when you shoot, your partner takes out the tagged enemy at the same time.",
+      "when_to_use": "Stealth: dropping two guards together.",
+      "xbox_input": "Aim at an enemy and press D-pad Right to tag, then shoot",
+      "playstation_input": "Aim at an enemy and press D-pad Right to tag, then shoot",
+      "mapped_from": null,
+      "context": "With your partner present. Only shown with Lucia firing first; either character is inferred, not confirmed (PlayGTA6).",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "Both partners should carry suppressed weapons for stealth.",
+        "Partner needs line of sight."
+      ],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://tposegaming.com/gta-6-sync-shot/",
+        "https://playgta6.co.uk/gta-6-sync-shot/",
+        "https://gta6pocket.com/en/controls/"
+      ],
+      "verification": "community_reported",
+      "input_dispute": null,
+      "notes": "No separate trigger button; the partner fires automatically.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-weapon-cover-corner",
+      "name": "Move around a corner in cover",
+      "category": "weapons",
+      "what_it_does": "Slides around a corner without leaving cover.",
+      "when_to_use": "Peeking in shootouts.",
+      "xbox_input": "In cover, press A",
+      "playstation_input": "In cover, press Cross",
+      "mapped_from": null,
+      "context": "In cover.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://gtanswers.com/guides/controls-and-fighting/",
+        "https://www.gtavibes.com/guides/gta-6-stealth-guide-how-to-sneak-takedowns-whistle"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-stealth-takedown",
+      "name": "Stealth takedown",
+      "category": "stealth",
+      "what_it_does": "Grabs an unaware enemy from behind and chokes them out quietly.",
+      "when_to_use": "Robberies, gang hideouts and stealth routes.",
+      "xbox_input": "Crouch (B), sneak up behind, hold RT to grab, then tap X repeatedly",
+      "playstation_input": "Crouch (Circle), sneak up behind, hold R2 to grab, then tap Square repeatedly",
+      "mapped_from": null,
+      "context": "On foot, behind an unaware enemy.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "One tap is not enough.",
+        "Knocked-out guards can get back up."
+      ],
+      "youtube_ids": [
+        "Nj-kr2lILB8",
+        "MfDNA5wkVco"
+      ],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://gtanswers.com/guides/controls-and-fighting/",
+        "https://gta6communitywiki.com/tips/stealth",
+        "https://www.gtavibes.com/guides/gta-6-stealth-guide-how-to-sneak-takedowns-whistle",
+        "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-stealth-whistle",
+      "name": "Whistle to lure a guard",
+      "category": "stealth",
+      "what_it_does": "Whistles at a targeted guard so they walk over.",
+      "when_to_use": "Splitting guards from a group.",
+      "xbox_input": "Put the gun away, hold LT on the guard, press Y when Whistle shows",
+      "playstation_input": "Put the gun away, hold L2 on the guard, press Triangle when Whistle shows",
+      "mapped_from": null,
+      "context": "On foot, targeting a guard or hostile enemy.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtavibes.com/guides/gta-6-stealth-guide-how-to-sneak-takedowns-whistle",
+        "https://gta6communitywiki.com/tips/gestures",
+        "https://howtovideogame.com/gta-6-secret-controls/",
+        "https://outputlag.com/guides/gta-6-controls",
+        "https://gtanswers.com/guides/controls-and-fighting/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "GTAnswers says hold L2 / LT while looking at a guard; other sources specify pressing Y / Triangle when the prompt shows. The Community Wiki stealth page calls a whistle 'while aiming' unconfirmed.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-stealth-tag",
+      "name": "Tag enemies",
+      "category": "stealth",
+      "what_it_does": "Marks an enemy with a white marker that stays on them and the minimap.",
+      "when_to_use": "Tracking guards; first step of a Sync Shot.",
+      "xbox_input": "Aim (or use binoculars) at the enemy and press D-pad Right",
+      "playstation_input": "Aim (or use binoculars) at the enemy and press D-pad Right",
+      "mapped_from": null,
+      "context": "Aiming or looking through binoculars.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [
+        "MfDNA5wkVco"
+      ],
+      "x_posts": [],
+      "sources": [
+        "https://gta6communitywiki.com/tips/stealth",
+        "https://www.gtavibes.com/guides/gta-6-stealth-guide-how-to-sneak-takedowns-whistle",
+        "https://gta6communitywiki.com/tips/controls",
+        "https://tposegaming.com/gta-6-sync-shot/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-stealth-bottle",
+      "name": "Throw a bottle to distract",
+      "category": "stealth",
+      "what_it_does": "Throws a held bottle; the noise draws enemies away, and a thrown bottle can knock someone out.",
+      "when_to_use": "Luring guards away.",
+      "xbox_input": "Hold a bottle, press or hold RT",
+      "playstation_input": "Hold a bottle, press or hold R2",
+      "mapped_from": null,
+      "context": "On foot, holding a bottle.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://gta6communitywiki.com/tips/stealth",
+        "https://www.gtavibes.com/guides/gta-6-stealth-guide-how-to-sneak-takedowns-whistle",
+        "https://gta6communitywiki.com/tips/controls"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-partner-switch",
+      "name": "Switch between Jason and Lucia",
+      "category": "partner",
+      "what_it_does": "Swaps control to the other character.",
+      "when_to_use": "Partner play, flanking in stealth.",
+      "xbox_input": "Hold D-pad Right + press RB",
+      "playstation_input": "Hold D-pad Right + press R1",
+      "mapped_from": null,
+      "context": "Free switching unlocks in Chapter 2 (Community Wiki controls page; GTAnswers: after Chapter 2 'Coffee Break').",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "Sometimes your partner is busy and switching is blocked."
+      ],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-switch-characters-command/",
+        "https://gta6communitywiki.com/tips/controls",
+        "https://gtanswers.com/guides/hidden-vehicle-controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-partner-menu-meetup",
+      "name": "Partner menu: meet up / check in",
+      "category": "partner",
+      "what_it_does": "Calls your partner to come to you, or messages them.",
+      "when_to_use": "Regrouping.",
+      "xbox_input": "Hold D-pad Right + press Y",
+      "playstation_input": "Hold D-pad Right + press Triangle",
+      "mapped_from": null,
+      "context": "When apart.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-switch-characters-command/",
+        "https://gta6communitywiki.com/tips/controls"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-partner-drive",
+      "name": "Hand over the wheel to your partner",
+      "category": "partner",
+      "what_it_does": "Your partner drives; set a destination and they go there.",
+      "when_to_use": "Relaxing, using your phone while travelling.",
+      "xbox_input": "Near a car with both characters together, hold D-pad Right + press A",
+      "playstation_input": "Near a car with both characters together, hold D-pad Right + press Cross",
+      "mapped_from": null,
+      "context": "Both characters together, near or in a car.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "As passenger, hold D-pad Right and use Square / X to speed up or slow down, or Cross / A to pull over (GTAnswers)."
+      ],
+      "youtube_ids": [
+        "nUd2AAJPLcU"
+      ],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://in.ign.com/grand-theft-auto-vi/277722/the-secret-controls-gta-6-doesnt-tell-you-about-how-to-flip-your-car-flip-the-bird-and-muc",
+        "https://gtanswers.com/guides/hidden-vehicle-controls/",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-switch-characters-command/",
+        "https://gta6pocket.com/en/controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-partner-hold-hands",
+      "name": "Hold hands",
+      "category": "partner",
+      "what_it_does": "Holds your partner's hand while walking together.",
+      "when_to_use": "Relationship flavor.",
+      "xbox_input": "Hold RT while walking beside your partner",
+      "playstation_input": "Hold R2 while walking beside your partner",
+      "mapped_from": "playstation",
+      "context": "On foot, beside your partner.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://howtovideogame.com/gta-6-secret-controls/"
+      ],
+      "verification": "community_reported",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-partner-hug",
+      "name": "Hug or kiss your partner",
+      "category": "partner",
+      "what_it_does": "Starts a hug or kiss.",
+      "when_to_use": "Relationship.",
+      "xbox_input": "Hold LT on your partner, then hold X until you pull away with the left stick",
+      "playstation_input": "Hold L2 on your partner, then hold Square until you pull away with the left stick",
+      "mapped_from": null,
+      "context": "On foot, next to your partner.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [
+        "Qpb3yf2kEsU"
+      ],
+      "x_posts": [],
+      "sources": [
+        "https://gtanswers.com/guides/hidden-controls-and-shortcuts/"
+      ],
+      "verification": "community_reported",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-phone-reject-call",
+      "name": "Reject a call without opening the phone",
+      "category": "phone-camera",
+      "what_it_does": "Declines an incoming call.",
+      "when_to_use": "Saving time.",
+      "xbox_input": "Press B when the phone rings",
+      "playstation_input": "Press Circle when the phone rings",
+      "mapped_from": null,
+      "context": "Incoming call.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://in.ign.com/grand-theft-auto-vi/277722/the-secret-controls-gta-6-doesnt-tell-you-about-how-to-flip-your-car-flip-the-bird-and-muc",
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://techwiser.com/gta-6-secret-controls/",
+        "https://gtanswers.com/guides/hidden-controls-and-shortcuts/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-phone-waink",
+      "name": "Open the WAiNK scanner directly",
+      "category": "phone-camera",
+      "what_it_does": "Launches straight into the WAiNK scanner; hold the bumper to scan a vehicle.",
+      "when_to_use": "Checking car value and trackers.",
+      "xbox_input": "Hold D-pad Up, then hold RB to scan",
+      "playstation_input": "Hold D-pad Up, then hold R1 to scan",
+      "mapped_from": null,
+      "context": "On foot or in vehicles.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [
+        "MxustkfwUfU"
+      ],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://gtanswers.com/guides/hidden-controls-and-shortcuts/",
+        "https://gta6communitywiki.com/tips/controls"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-camera-quick-waypoint",
+      "name": "Quick Navigation waypoint",
+      "category": "phone-camera",
+      "what_it_does": "Slows time and lets you set a waypoint on a nearby landmark without opening the map.",
+      "when_to_use": "Fast routing.",
+      "xbox_input": "Hold D-pad Down, then click RS on a landmark icon",
+      "playstation_input": "Hold D-pad Down, then click R3 on a landmark icon",
+      "mapped_from": null,
+      "context": "Anywhere.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [
+        "MxustkfwUfU"
+      ],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://gtanswers.com/guides/hidden-controls-and-shortcuts/",
+        "https://outputlag.com/guides/gta-6-controls"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-camera-photo-studio",
+      "name": "Photo Studio shortcut",
+      "category": "phone-camera",
+      "what_it_does": "Opens Photo Studio (photo mode).",
+      "when_to_use": "Screenshots.",
+      "xbox_input": "Press Menu, then immediately press X",
+      "playstation_input": "Press Options, then immediately press Square",
+      "mapped_from": null,
+      "context": "Anywhere photo mode is allowed.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [
+        "faFUDKEAua4"
+      ],
+      "x_posts": [],
+      "sources": [
+        "https://gtanswers.com/guides/hidden-controls-and-shortcuts/",
+        "https://gta6communitywiki.com/tips/controls"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-camera-selfie",
+      "name": "Selfie mode and poses",
+      "category": "phone-camera",
+      "what_it_does": "Switches the phone camera to selfie; change pose and expression.",
+      "when_to_use": "Photos.",
+      "xbox_input": "In the phone camera, click RS (D-pad Up/Down pose, Left/Right expression)",
+      "playstation_input": "In the phone camera, click R3 (D-pad Up/Down pose, Left/Right expression)",
+      "mapped_from": null,
+      "context": "Phone camera.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://gtanswers.com/guides/hidden-controls-and-shortcuts/"
+      ],
+      "verification": "community_reported",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-camera-skip-slowmo",
+      "name": "Skip the slow-motion crash/stunt camera",
+      "category": "phone-camera",
+      "what_it_does": "Skips the slow-motion view after a crash or stunt.",
+      "when_to_use": "Getting back to driving fast.",
+      "xbox_input": "Click RS when the slow-motion view starts",
+      "playstation_input": "Click R3 when the slow-motion view starts",
+      "mapped_from": null,
+      "context": "After crashes or stunts.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://gta6communitywiki.com/tips/hidden-features"
+      ],
+      "verification": "community_reported",
+      "input_dispute": null,
+      "notes": "Two Reddit players, Nov 30, 2026; not confirmed by Rockstar.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-boat-walk-deck",
+      "name": "Leave the wheel and walk the deck",
+      "category": "water-air",
+      "what_it_does": "The boat keeps sailing straight while you walk around on it.",
+      "when_to_use": "Changing into scuba gear or shooting from the deck.",
+      "xbox_input": "Double-tap Y at the helm",
+      "playstation_input": "Double-tap Triangle at the helm",
+      "mapped_from": null,
+      "context": "At a boat's helm.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "Drop anchor first if you want the boat to stay put."
+      ],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://in.ign.com/grand-theft-auto-vi/277722/the-secret-controls-gta-6-doesnt-tell-you-about-how-to-flip-your-car-flip-the-bird-and-muc",
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
+        "https://www.boostbasegg.com/gta-6/guides/how-to-drop-anchor-in-gta-6"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-boat-anchor",
+      "name": "Drop anchor",
+      "category": "water-air",
+      "what_it_does": "Keeps the boat in place while you fish, swim or explore.",
+      "when_to_use": "Fishing, diving, boarding yachts.",
+      "xbox_input": "Stop the boat, hold D-pad Left, push right stick up to the Vehicle tab, move to Anchor with LB / RB, press A on Lower",
+      "playstation_input": "Stop the boat, hold D-pad Left, push right stick up to the Vehicle tab, move to Anchor with L1 / R1, press Cross on Lower",
+      "mapped_from": null,
+      "context": "In a boat.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.boostbasegg.com/gta-6/guides/how-to-drop-anchor-in-gta-6",
+        "https://gta6pocket.com/en/controls/",
+        "https://techwiser.com/gta-6-secret-controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-bike-wheelie",
+      "name": "Wheelie and stoppie",
+      "category": "water-air",
+      "what_it_does": "Lifts the front wheel (wheelie) or the back wheel (stoppie).",
+      "when_to_use": "Stunts.",
+      "xbox_input": "Pull the left stick back while accelerating (wheelie); push forward while braking (stoppie)",
+      "playstation_input": "Pull the left stick back while accelerating (wheelie); push forward while braking (stoppie)",
+      "mapped_from": null,
+      "context": "On a motorcycle.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://in.ign.com/grand-theft-auto-vi/277722/the-secret-controls-gta-6-doesnt-tell-you-about-how-to-flip-your-car-flip-the-bird-and-muc",
+        "https://techwiser.com/gta-6-secret-controls/",
+        "https://gta6pocket.com/en/controls/",
+        "https://howtovideogame.com/gta-6-secret-controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-bike-burnout",
+      "name": "Burnout and rim riding",
+      "category": "water-air",
+      "what_it_does": "Spins the rear wheel; keep it up and the tire can pop, then you ride on the rim.",
+      "when_to_use": "Flavor.",
+      "xbox_input": "Hold RT + LT on a motorbike",
+      "playstation_input": "Hold R2 + L2 on a motorbike",
+      "mapped_from": null,
+      "context": "On a motorbike.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://techwiser.com/gta-6-secret-controls/"
+      ],
+      "verification": "community_reported",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-bike-bunnyhop",
+      "name": "Bicycle bunnyhop",
+      "category": "water-air",
+      "what_it_does": "Hops the bicycle.",
+      "when_to_use": "Jumps on a bike.",
+      "xbox_input": "Press B on a bicycle",
+      "playstation_input": "Press Circle on a bicycle",
+      "mapped_from": null,
+      "context": "Riding a bicycle.",
+      "control_scheme_note": "Default scheme. Beebom: Square / X on Classic.",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://beebom.com/gta-6-controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-air-landing-gear",
+      "name": "Landing gear",
+      "category": "water-air",
+      "what_it_does": "Raises or lowers a plane's landing gear.",
+      "when_to_use": "Takeoff and landing.",
+      "xbox_input": "Click LS",
+      "playstation_input": "Click L3",
+      "mapped_from": null,
+      "context": "In a plane.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://beebom.com/gta-6-controls/",
+        "https://gta6pocket.com/en/controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-gesture-middle-finger",
+      "name": "Flip someone off on foot",
+      "category": "gestures",
+      "what_it_does": "Raises the middle finger at a targeted person.",
+      "when_to_use": "Provoking NPCs.",
+      "xbox_input": "Unarmed, hold LT on the person, then press RB",
+      "playstation_input": "Unarmed, hold L2 on the person, then press R1",
+      "mapped_from": null,
+      "context": "On foot, unarmed.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "Insulting police can give a wanted star."
+      ],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+        "https://in.ign.com/grand-theft-auto-vi/277722/the-secret-controls-gta-6-doesnt-tell-you-about-how-to-flip-your-car-flip-the-bird-and-muc",
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://gta6communitywiki.com/tips/gestures",
+        "https://howtovideogame.com/gta-6-secret-controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-gesture-cigarette",
+      "name": "Flick a lit cigarette",
+      "category": "gestures",
+      "what_it_does": "Flicks a lit cigarette forward, e.g. at someone.",
+      "when_to_use": "Flavor.",
+      "xbox_input": "While smoking, hold LT, then pull RT",
+      "playstation_input": "While smoking, hold L2, then pull R2",
+      "mapped_from": null,
+      "context": "On foot, smoking.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://in.ign.com/grand-theft-auto-vi/277722/the-secret-controls-gta-6-doesnt-tell-you-about-how-to-flip-your-car-flip-the-bird-and-muc",
+        "https://techwiser.com/gta-6-secret-controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": "GAMINGbible and OutputLag (unconfirmed) say hold RT / R2 on its own.",
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-gesture-swap-hand",
+      "name": "Swap a drink or snack to the other hand",
+      "category": "gestures",
+      "what_it_does": "Moves a held drink or food item to the other hand.",
+      "when_to_use": "Flavor; TechWiser says you can then throw it.",
+      "xbox_input": "Press D-pad Left while holding the item",
+      "playstation_input": "Press D-pad Left while holding the item",
+      "mapped_from": null,
+      "context": "On foot, holding a drink or snack in one hand.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://gta6pocket.com/en/controls/",
+        "https://outputlag.com/guides/gta-6-controls",
+        "https://www.gamingbible.com/news/gta-6-19-helpful-hidden-controller-inputs-ps5-xbox-773139-20261125",
+        "https://techwiser.com/gta-6-secret-controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "TechWiser says Left or Right on the D-pad.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-gesture-pet-animals",
+      "name": "Pet, study and feed dogs and cats",
+      "category": "gestures",
+      "what_it_does": "Reveals Study, Praise, Pet or Feed prompts on domestic animals.",
+      "when_to_use": "Flavor; kind acts can give Focus.",
+      "xbox_input": "Walk up slowly and hold LT; Pet with Y",
+      "playstation_input": "Walk up slowly and hold L2; Pet with Triangle",
+      "mapped_from": null,
+      "context": "On foot, near a dog or cat.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [
+        "s5Gslx5INtI"
+      ],
+      "x_posts": [],
+      "sources": [
+        "https://gtanswers.com/guides/hidden-controls-and-shortcuts/"
+      ],
+      "verification": "community_reported",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-gesture-dance",
+      "name": "Dance with flair",
+      "category": "gestures",
+      "what_it_does": "Starts dancing near music; an extra move adds flair.",
+      "when_to_use": "Nightlife.",
+      "xbox_input": "Hold RT near music, then press X",
+      "playstation_input": "Hold R2 near music, then press Square",
+      "mapped_from": null,
+      "context": "Near a radio, jukebox or music.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://gta6communitywiki.com/tips/gestures",
+        "https://howtovideogame.com/gta-6-secret-controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-gesture-hat-style",
+      "name": "Change how a cap is worn",
+      "category": "gestures",
+      "what_it_does": "Flips a cap backwards or changes its wear style.",
+      "when_to_use": "Style.",
+      "xbox_input": "Hold LB, RB to Items, highlight the headwear, press D-pad Up / Down",
+      "playstation_input": "Hold L1, R1 to Items, highlight the headwear, press D-pad Up / Down",
+      "mapped_from": null,
+      "context": "Anywhere the item wheel works.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [
+        "Qpb3yf2kEsU"
+      ],
+      "x_posts": [],
+      "sources": [
+        "https://gtanswers.com/guides/hidden-controls-and-shortcuts/",
+        "https://www.gamingbible.com/news/gta-6-19-helpful-hidden-controller-inputs-ps5-xbox-773139-20261125",
+        "https://gta6pocket.com/en/controls/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-settings-classic",
+      "name": "Classic control scheme",
+      "category": "settings",
+      "what_it_does": "Switches to a layout closer to older GTA games: Run on A / Cross, Jump on X / Square, Melee on B / Circle, Crouch on LS / L3.",
+      "when_to_use": "If buttons don't match guides or you prefer GTA 5 muscle memory.",
+      "xbox_input": "Menu > Settings > Control Scheme > Classic",
+      "playstation_input": "Options > Settings > Control Scheme > Classic",
+      "mapped_from": null,
+      "context": "Settings.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [
+        "Many tricks change buttons on Classic: ducking moves to X / Square, hood slide to X / B, headlights to X / Square."
+      ],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+        "https://beebom.com/gta-6-controls/",
+        "https://outputlag.com/guides/gta-6-controls",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/"
+      ],
+      "verification": "confirmed",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    },
+    {
+      "id": "ctl-settings-touchpad-camera",
+      "name": "Touchpad / View as camera button",
+      "category": "settings",
+      "what_it_does": "Switches the Touchpad / View button from Map to Camera.",
+      "when_to_use": "Preference.",
+      "xbox_input": "Settings > Controller > Touch Pad Button",
+      "playstation_input": "Settings > Controller > Touch Pad Button",
+      "mapped_from": null,
+      "context": "Settings.",
+      "control_scheme_note": "Default control scheme. Buttons can differ on the Classic or Left-Handed schemes (Settings > Control Scheme).",
+      "tips": [],
+      "youtube_ids": [],
+      "x_posts": [],
+      "sources": [
+        "https://outputlag.com/guides/gta-6-controls"
+      ],
+      "verification": "community_reported",
+      "input_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15"
+    }
+  ]
+}

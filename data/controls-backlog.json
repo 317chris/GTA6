@@ -1,0 +1,90 @@
+{
+  "note": "Named by a source but not written up in controls.json. Each item keeps its own source and note.",
+  "retrieved": "2026-12-15",
+  "items": [
+    {
+      "name": "Combat roll while aiming",
+      "category": "weapons",
+      "note": "Disputed. GTA6 Pocket lists 'hold LT + left stick + A' and FandomWire says 'while aiming with L2, tap X' (PlayStation Cross). IGN retracted its combat-roll claim; GTAnswers says retracted/not confirmed; How To Video Game tested the GTA 5 input on Default and saw no roll.",
+      "source": "https://howtovideogame.com/gta-6-roll/"
+    },
+    {
+      "name": "Directional dodge with the left stick (melee)",
+      "category": "melee",
+      "note": "Help Hub says one guide describes a directional dodge; others only describe the timed tap. May differ by scheme.",
+      "source": "https://gta6helphub.com/guides/gta-6-melee-combat/"
+    },
+    {
+      "name": "Standing physical takedown with Circle",
+      "category": "stealth",
+      "note": "GTA6Info via Community Wiki; unclear, possibly Classic scheme.",
+      "source": "https://gta6communitywiki.com/tips/stealth"
+    },
+    {
+      "name": "Alternate engine-running exit: Square + Triangle together",
+      "category": "vehicles",
+      "note": "One Reddit player via Community Wiki.",
+      "source": "https://gta6communitywiki.com/tips/hidden-features"
+    },
+    {
+      "name": "Hold L3 at a railing to lean",
+      "category": "movement",
+      "note": "Disputed railing lean button (L3 vs R3).",
+      "source": "https://outputlag.com/guides/gta-6-controls"
+    },
+    {
+      "name": "First-person driving via phone",
+      "category": "phone-camera",
+      "note": "Phone first-person trick; the Nov 30 update 01.003.000 fixed the first-person view after using the phone.",
+      "source": "https://gta6communitywiki.com/tips/first-person"
+    },
+    {
+      "name": "First-person glitch via garage vehicle swap",
+      "category": "phone-camera",
+      "note": "Unconfirmed TikTok method after update 1.003.",
+      "source": "https://gta6communitywiki.com/tips/first-person"
+    },
+    {
+      "name": "Smoke a cigarette while aiming a rifle (R1)",
+      "category": "weapons",
+      "note": "One Reddit report; unconfirmed.",
+      "source": "https://gta6communitywiki.com/tips/focus"
+    },
+    {
+      "name": "Pick up small animals and store them in a truck",
+      "category": "gestures",
+      "note": "One Reddit report, no button given.",
+      "source": "https://gta6communitywiki.com/tips/hidden-features"
+    },
+    {
+      "name": "Jump from boat to boat in chases",
+      "category": "water-air",
+      "note": "Polygon reports no clear prompt; button not established.",
+      "source": "https://gta6communitywiki.com/tips/controls"
+    },
+    {
+      "name": "Bribe guard dogs with a pet treat",
+      "category": "stealth",
+      "note": "One player clip; no button given.",
+      "source": "https://gta6communitywiki.com/tips/stealth"
+    },
+    {
+      "name": "Hold the horn behind an NPC car to make it move",
+      "category": "vehicles",
+      "note": "Unconfirmed player tip.",
+      "source": "https://gta6communitywiki.com/tips/auto-drive"
+    },
+    {
+      "name": "Lucia judo throw and arm break",
+      "category": "melee",
+      "note": "Included as community-reported item; inputs differ across sources.",
+      "source": "https://www.gtabase.com/gta-6/articles/gta-6-hidden-controls-you-should-know"
+    },
+    {
+      "name": "Prone / crawling",
+      "category": "movement",
+      "note": "Not in the game at launch (GTAnswers).",
+      "source": "https://gtanswers.com/guides/hidden-controls-and-shortcuts/"
+    }
+  ]
+}
