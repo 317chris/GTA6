@@ -1,0 +1,1426 @@
+{
+  "schema": "gta6-cars-ledger/1",
+  "generated": "2026-12-15",
+  "generated_for": "cars.html – top 5 per category; research only",
+  "term_note": "The community calls these 'Standout Vehicles' (281 in total per KeenGamer/IGN/GTABase). Categories follow the in-game/tracker class lists (gta.guide 'All vehicles by class', tracker.gg).",
+  "verification_values": {
+    "confirmed": "2+ independent sources agree on location/method",
+    "community_reported": "single source, or sources materially disagree",
+    "unverified": "named only"
+  },
+  "requirement_scheme": {
+    "free-roam": "no chapter/mission gate stated by sources (not a guarantee; registering/keeping needs Moses in Chapter 2 or a Pay 'n' Spray in Chapter 3)",
+    "chapter": "gated to a chapter only",
+    "chapter+mission": "gated by a named mission and chapter",
+    "unknown": "sources do not say"
+  },
+  "video_note": "All video IDs returned HTTP 200 from YouTube oEmbed (embeddable) and have titles naming the car, but their content was not watched. X posts were all confirmed to exist via getPostsByIds.",
+  "categories": [
+    {
+      "id": "super-cars",
+      "name": "Super Cars",
+      "blurb": "Hypercars and supercars: Emerus, Thrax, Cheetah, Tempesta, Vitello – the fastest one-off Standouts (Progress-menu class 'Supercars'; tracker.gg 'Super Cars').",
+      "count_documented": 5
+    },
+    {
+      "id": "sports-cars",
+      "name": "Sports Cars",
+      "blurb": "Growler, Comet, Coquette, Sultan and other sports one-offs (gta.guide 'Sports cars'; tracker.gg 'Sports Cars').",
+      "count_documented": 5
+    },
+    {
+      "id": "muscle-cars",
+      "name": "Muscle Cars",
+      "blurb": "Dominator, Gauntlet, Hermes, Bobcat and other muscle/retro one-offs (tracker.gg 'Muscle Cars', 45 listed).",
+      "count_documented": 5
+    },
+    {
+      "id": "suvs-off-road",
+      "name": "SUVs & Off-Road",
+      "blurb": "Toros, Kamacho, Dubsta and monster-truck Standouts – SUV and off-road classes combined because the off-road list is small (tracker.gg 'SUVs' 18 + 'Off Road Vehicles' 9).",
+      "count_documented": 5
+    },
+    {
+      "id": "coupes",
+      "name": "Coupes",
+      "blurb": "Elegy 'Skyline' variants, Penumbra, Cypher and other coupes (gta.guide 'Coupes'; tracker.gg 'Coupes', 23 listed).",
+      "count_documented": 5
+    }
+  ],
+  "cars": [
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "royal-ruby-emerus",
+      "name": "Progen Royal Ruby Emerus",
+      "category": "super-cars",
+      "base_model": "Progen Emerus (McLaren Senna-inspired)",
+      "why_rare": "One-off blood-red Emerus from the Ultra-Luxe Standout set (Speed 8.6), one of four Key Valuables in the Vespucci Mansion robbery; never spawns in traffic.",
+      "region": "Vice City – Rialto Islands (Vespucci Island)",
+      "location": "Vespucci Mansion, Neptune Circle, Vespucci Island: the open garage beside the front courtyard, just inside the front gate.",
+      "steps": [
+        "Head to Neptune Circle on Vespucci Island (the middle Rialto island, between downtown Vice City and Vice Beach) and mark the walled mansion with armed guards.",
+        "Climb the front fence by the courtyard (KeenGamer) – you can also take the spiral stairs to the roof for a stealth route.",
+        "Find the red Emerus in the open garage beside the courtyard; scan it with WAiNK first (Hold Up on the D-pad, then R1/RB).",
+        "Run to the front gate and open it with its control BEFORE getting into the car, or you get boxed in the courtyard.",
+        "Drive out. Keep it: register at Moses (Port Gellhorn, from Chapter 2, first registration free) or a Pay 'n' Spray; fee $29,900."
+      ],
+      "keep_info": "Register at Moses' garage (Chapter 2+, first registration free) or a Pay 'n' Spray for $29,900 (KeenGamer, LeoniHub, Heistbook). Unregistered it can be lost; sells for about $30,000 in top condition.",
+      "map_ref": {
+        "region": "Vice City – Rialto Islands",
+        "landmark": "Vespucci Mansion, Neptune Circle, Vespucci Island",
+        "coordinates": null,
+        "links": [
+          "https://www.gtabase.com/gta-6/vehicles/royal-ruby-emerus",
+          "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=TeEcGiqZoE4"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2131517573510451430",
+        "https://x.com/i/status/2132878201084854297"
+      ],
+      "sources": [
+        "https://www.keengamer.com/articles/guides/gta-6-royal-ruby-emerus-location-and-vespucci-mansion-loot/",
+        "https://www.gtabase.com/gta-6/vehicles/royal-ruby-emerus",
+        "https://game8.co/games/gta-6/archives/639210",
+        "https://leonihub.com/en/free-cars/",
+        "https://heistbook.com/guides/gta-6-free-early-supercars/",
+        "https://gta6sec.com/vehicles/standout-vehicles.html",
+        "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "free-roam",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "No chapter or mission gate in KeenGamer's or Game8's write-ups (doors unlocked, no Key Cloner). KeenGamer advises taking it in Chapter 2 or later so Moses' registration is available to keep it; LeoniHub lists 'From Chapter 2'.",
+      "requirement_sources": [
+        "https://www.keengamer.com/articles/guides/gta-6-royal-ruby-emerus-location-and-vespucci-mansion-loot/",
+        "https://leonihub.com/en/free-cars/"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": "Tracker disputed: KeenGamer, LeoniHub and Heistbook say no tracker; GTABase says Standard Tracker; Game-Checklists says Advanced Tracker. Scan with WAiNK in your own game. Location also described as 'Rialto Islands' (Game8/Dojo) vs 'Vespucci Island' (KeenGamer) – same island chain.",
+      "notes": "Same mansion also holds two armory safes (no code needed) and the Kingpin Heathen rifle (KeenGamer). A nearby Neptune Circle garage holds the '97 Penumbra FF (see Coupes). One LeoniHub-cited X post claims a Key Cloner is needed; the guides above say no.",
+      "embed_video_id": "TeEcGiqZoE4"
+    },
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "purple-drank-emerus",
+      "name": "Progen Purple Drank Emerus",
+      "category": "super-cars",
+      "base_model": "Progen Emerus (McLaren Senna-inspired)",
+      "why_rare": "One-off pearlescent-purple Emerus with Nitrous already fitted, stashed by car thieves in an open shipping container; Speed 8.5 / best asphalt handling (8.8) of the free Emerus.",
+      "region": "Vice City – Waxman Island",
+      "location": "Chatfield Storage & Logistics (Illegal Operation) on Waxman Island, directly north of the island's Pay 'n' Spray; open container in the yard.",
+      "steps": [
+        "Cross the bridge onto Waxman Island from the Sahara Arena side of Vice City and go to the Pay 'n' Spray.",
+        "Walk round the east side of the shop to the back and enter the yard through the chain-link fence (climb where there is no barbed wire).",
+        "Take out the car-thief guards (silenced pistol recommended), then use the control by the security cabin to open the main gate BEFORE getting in the car.",
+        "Turn round: the Emerus sits in an open shipping container. Drive out through the gate.",
+        "Optional: upstairs office safe code 5800 (~$9,000) – the code is on a laptop in an open container in the yard.",
+        "Keep it: drive to the Pay 'n' Spray next door and register for $29,900 (or Moses' free first registration, Chapter 2+)."
+      ],
+      "keep_info": "No tracker. Register at the adjacent Pay 'n' Spray for $29,900, or at Moses (Chapter 2+). Resale about $30,000 (Randy paid that per KeenGamer).",
+      "map_ref": {
+        "region": "Vice City – Waxman Island",
+        "landmark": "Chatfield Storage & Logistics, north of the Waxman Island Pay 'n' Spray",
+        "coordinates": null,
+        "links": [
+          "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=a6RPsqniCnc",
+        "https://www.youtube.com/watch?v=XlPFV6-2tdM",
+        "https://www.youtube.com/watch?v=bC1Ya_FB7bg"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2130395084457972094",
+        "https://x.com/i/status/2132243548137525525"
+      ],
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-purple-drank-emerus-location/",
+        "https://www.keengamer.com/articles/guides/gta-6-purple-drank-emerus-location-and-chatfield-storage-safe-code/",
+        "https://game8.co/games/GTA-6/archives/639160",
+        "https://leonihub.com/en/free-cars/",
+        "https://heistbook.com/guides/gta-6-free-early-supercars/",
+        "https://game-checklists.com/gta6/standout-vehicles-checklist/",
+        "https://gtadojo.com/guides/best-free-cars"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "free-roam",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "VICE, KeenGamer and Game-Checklists describe no chapter or mission gate; no Key Cloner needed. LeoniHub lists 'From Chapter 2' (when Moses' registration opens).",
+      "requirement_sources": [
+        "https://www.vice.com/en/article/gta-6-purple-drank-emerus-location/",
+        "https://leonihub.com/en/free-cars/"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": null,
+      "notes": "Also holds the unique Quarter Mile ES9 pistol upstairs (KeenGamer via LeoniHub).",
+      "embed_video_id": "a6RPsqniCnc"
+    },
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "black-widow-emerus",
+      "name": "Progen Black Widow Emerus",
+      "category": "super-cars",
+      "base_model": "Progen Emerus (McLaren Senna-inspired)",
+      "why_rare": "Carbon-fibre, race-liveried Emerus (Street Racer set, Speed 8.9, ties fastest Emerus) sealed in a SCOOP container – only reachable with the Chapter 3 Cut-Off Tool; no tracker.",
+      "region": "Vice City – Port Vice City docks",
+      "location": "Ground-level yellow SCOOP container (marked D-38 per Leonida Motor Club) in the north-east / east container yard of Port Vice City, beside an orange loader.",
+      "steps": [
+        "Finish the Chapter 3 mission 'Meet the Heders' to receive the Cut-Off Tool (it then stays with both characters).",
+        "Go to Port Vice City's north-east container yard – a restricted dock area with guards. LeoniHub suggests approaching by boat/swimming from the east park and climbing the dock ladder.",
+        "Quietly deal with the single guard, find the yellow SCOOP container at ground level next to the orange loader.",
+        "Use the Cut-Off Tool on the doors, get in and drive out (no alarm, no tracker, no Key Cloner).",
+        "Register: $29,900 (Leonida Motor Club quotes it at the Stockyard Pay 'n' Spray; LeoniHub/AltChar at Waxman Island) or Moses (Chapter 2+ free first registration)."
+      ],
+      "keep_info": "No tracker; $29,900 to register at Moses or a Pay 'n' Spray.",
+      "map_ref": {
+        "region": "Vice City – Port Vice City",
+        "landmark": "North-east container yard, yellow SCOOP container D-38",
+        "coordinates": null,
+        "links": [
+          "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=ZmySFImE51o",
+        "https://www.youtube.com/watch?v=3fFZA9Ryv68"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2131852997571629490",
+        "https://x.com/i/status/2132766362699506070"
+      ],
+      "sources": [
+        "https://leonidamotorclub.com/gta-6/cars/black-widow-emerus/",
+        "https://insider-gaming.com/progen-black-widow-emerus-gta-6/",
+        "https://game8.co/games/GTA-6/archives/640734",
+        "https://leonihub.com/en/free-cars/",
+        "https://www.gtaboom.com/gta-6-scoop-container-locations-all-17-free-vehicles-b7c6",
+        "https://gta6sec.com/vehicles/standout-vehicles.html",
+        "https://www.vicehunters.com/cars/supercars"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 3",
+      "mission": "Meet the Heders",
+      "unlock_note": "Cut-Off Tool (needed to open the SCOOP container) is given during 'Meet the Heders' in Chapter 3.",
+      "requirement_sources": [
+        "https://game8.co/games/GTA-6/archives/640734",
+        "https://insider-gaming.com/progen-black-widow-emerus-gta-6/",
+        "https://leonidamotorclub.com/gta-6/cars/black-widow-emerus/"
+      ],
+      "requirement_confidence": "high",
+      "requirement_dispute": "Minor: Pay 'n' Spray used for registration quoted differently (Stockyard vs Waxman Island); container ID D-38 only from Leonida Motor Club.",
+      "notes": "Vice Hunters tags this find 'Working' (creator-confirmed).",
+      "embed_video_id": "ZmySFImE51o"
+    },
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "andrew-nodes-thrax",
+      "name": "Truffade Andrew Node's Thrax",
+      "category": "super-cars",
+      "base_model": "Truffade Thrax (Bugatti Divo-inspired)",
+      "why_rare": "Fastest car reported in the game (Speed 9.2); a one-off blue Thrax from the Ultra-Luxe set, hidden behind the 'No Flusher' WAiNK tag hunt; no tracker.",
+      "region": "Vice City – Starfish Island",
+      "location": "Andrew Node's luxury mansion garage, Starfish Island (sources disagree: east, south or south-east side of the island; Heistbook names Sabal Cir).",
+      "steps": [
+        "Open the WAiNK app and scan the No Flusher tags in Ocean Beach / Vice Beach – start with the blue toilet tag at a corner of South Ocean Beach; Cal adds you to the No Flusher group chat.",
+        "Scan all 10 tags (Progress → Collections → WAiNK → No Flusher Tags). A text then sends you to CANTCLONETHIS89's garage in south Ocean Beach.",
+        "Enter the garage keypad code 8554013 (Game8, PlayerManual) – LeoniHub says the code is on a note beside the keypad. Inside, a laptop and map point to Andrew Node's mansion.",
+        "Go to Starfish Island (by boat is easiest), hop the fence, deal with the guard, open the garage and drive out the blue Thrax.",
+        "Keep it: register at a Pay 'n' Spray for $70,000 (or use Moses' free first registration if unused). Changing its unique parts removes the Standout look."
+      ],
+      "keep_info": "No tracker. Registration $70,000 (KeenGamer, LeoniHub, GameSpot). Fragile (Strength ~3.0).",
+      "map_ref": {
+        "region": "Vice City – Starfish Island",
+        "landmark": "Andrew Node's mansion garage, Starfish Island",
+        "coordinates": null,
+        "links": [
+          "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=V8Bre5CAcsk",
+        "https://www.youtube.com/watch?v=zd85kLl6ar0",
+        "https://www.youtube.com/watch?v=km51HmZK8Ug"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2131917912852066312",
+        "https://x.com/i/status/2130743709675520126"
+      ],
+      "sources": [
+        "https://www.gamespot.com/articles/how-to-find-the-truffade-thrax-in-gta-6/",
+        "https://game8.co/games/GTA-6/archives/641955",
+        "https://game8.co/games/GTA-6/archives/641949",
+        "https://leonihub.com/en/free-cars/",
+        "https://heistbook.com/guides/gta-6-free-early-supercars/",
+        "https://gtadojo.com/guides/best-free-cars",
+        "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "unknown",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "Unlocked by scanning 10 WAiNK 'No Flusher' tags (side activity). None of the guides opened states the chapter in which the WAiNK tags/quest start. Heistbook mentions an 'early Chapter 2' door-clip alternative, which implies the garage is reachable by Chapter 2.",
+      "requirement_sources": [
+        "https://game8.co/games/GTA-6/archives/641949",
+        "https://leonihub.com/en/free-cars/",
+        "https://heistbook.com/guides/gta-6-free-early-supercars/"
+      ],
+      "requirement_confidence": "low",
+      "requirement_dispute": "Mansion side disputed (east: VICE; south: KeenGamer, Insider Gaming, Heistbook; south-east: Game8). Garage glitch (clip through the door) is 'Unconfirmed' on Vice Hunters and may be patched. A different Randy's Thrax (Dalton Island) cannot be registered – not this car.",
+      "notes": "Glitch route is not recommended; legit No Flusher route takes about 20 minutes (LeoniHub).",
+      "embed_video_id": "V8Bre5CAcsk"
+    },
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "1010-cheetah",
+      "name": "Grotti 1010 Cheetah",
+      "category": "super-cars",
+      "base_model": "'95 Grotti Cheetah (classic Luxury supercar)",
+      "why_rare": "Secret pink-and-purple '95 Cheetah with its own free garage, rewarded for photographing five 1010 murals; Speed 7.7 vs base 6.6. The triggering Snapmatic post is missable and sometimes does not appear.",
+      "region": "Vice City – Salton / Southside",
+      "location": "Southside Storage keypad garage, southern Salton (south-west Tequesta), next door to Slator Towing Inc.",
+      "steps": [
+        "In Chapter 3, after the mission 'Dealer's Choice', open Snapmatic (middle tab with the eye icon) and look for the post 'New 1010 X Grotti Collab'.",
+        "Read 1010's comments to start the hunt; 'Find 1010's Murals' appears under Exploration with a 0/5 counter. Make a manual save right after it appears.",
+        "Photograph all five 1010 murals (locations in VICE's guide).",
+        "Go to Southside Storage in southern Salton and enter code 1010 on the keypad; take the Cheetah (free) and the garage."
+      ],
+      "keep_info": "Reward car – it comes with the free garage; scan/register as normal. Register soon after you get it (reward Standouts have no parking spot to respawn at, per KeenGamer).",
+      "map_ref": {
+        "region": "Vice City – Salton",
+        "landmark": "Southside Storage, southern Salton, beside Slator Towing Inc.",
+        "coordinates": null,
+        "links": [
+          "https://gtatown.com/garage/vehicles/1010-cheetah",
+          "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=tCO1dXCyCDk",
+        "https://www.youtube.com/watch?v=rvlTU5xwq5s",
+        "https://www.youtube.com/watch?v=_-Pm2DgA2bw"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2130346673771835558"
+      ],
+      "sources": [
+        "https://gtatown.com/garage/vehicles/1010-cheetah",
+        "https://www.vice.com/en/article/gta-6-1010-murals-locations/",
+        "https://www.vice.com/en/article/gta-6-1010-snapmatic-post-not-showing-up/",
+        "https://www.keengamer.com/articles/guides/gta-6-standout-vehicles-how-to-find-register-and-respawn-rare-cars/",
+        "https://gta.guide/gta-6/guides/all-vehicles-by-class"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 3",
+      "mission": "Dealer's Choice",
+      "unlock_note": "The 1010 Snapmatic post appears in Chapter 3 after completing 'Dealer's Choice'. It can disappear as you progress.",
+      "requirement_sources": [
+        "https://www.vice.com/en/article/gta-6-1010-murals-locations/",
+        "https://www.vice.com/en/article/gta-6-1010-snapmatic-post-not-showing-up/"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": "Only VICE documents the exact trigger mission; some players report the post appearing in Chapter 4 after driving past Southside Storage, others never see it. GTA Town says only 'Chapter 3 / Ultimate Edition bonus'. Garage code: 1010 per KeenGamer/X; other sources just say 'keypad'.",
+      "notes": "Do not confuse with the Ultimate Edition-only Grotti '95 / Preziosa Cheetah (KeenGamer, Fextralife list those separately).",
+      "embed_video_id": "tCO1dXCyCDk"
+    },
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "vanessas-growler",
+      "name": "Pfister Vanessa's Growler",
+      "category": "sports-cars",
+      "base_model": "Pfister Growler (Porsche 718 Cayman-inspired)",
+      "why_rare": "Pink Girlypop one-off hidden in a code-locked lockup; comes with a free garage and registers as yours automatically. Missable if you leave Chapter 3 without opening it.",
+      "region": "Vice City – La Perle",
+      "location": "Del Rio Boulevard Garage, a concrete alley garage with a pink-bow graffiti and 'Warning: Do Not Park Here' sign, near Auntie's Place / R&L Pawn in southern La Perle.",
+      "steps": [
+        "In Chapter 3 you move into Bayside Apartments 201. Inspect the framed dog memorial photo near the entrance (dog's name: Muffins).",
+        "In the master bedroom inspect the dog-with-crown drawing on the nightstand (Queen) and flip it over to read 15.",
+        "Use the laptop in the pink-walled bedroom: enter the passwords Muffins, Queen, 15, then read the chat from 'Unknown' for the garage location and keypad code.",
+        "Drive to southern La Perle, to the back alley by Auntie's Place / the pawn shop; enter 92665 on the keypad under the pink bow.",
+        "Walk in: the Growler and the Del Rio Blvd Garage are yours (no Pay 'n' Spray fee)."
+      ],
+      "keep_info": "Becomes your personal vehicle automatically at no cost, plus a free garage slot (Heistbook, GTA Town, Gameta).",
+      "map_ref": {
+        "region": "Vice City – La Perle",
+        "landmark": "Del Rio Boulevard Garage, La Perle (near Auntie's Place / R&L Pawn)",
+        "coordinates": null,
+        "links": [
+          "https://gtatown.com/garage/vehicles/vanessas-growler",
+          "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=1rEmYmC5AaA",
+        "https://www.youtube.com/watch?v=QcKLudCwVjQ"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2130727468294353310"
+      ],
+      "sources": [
+        "https://gtatown.com/garage/vehicles/vanessas-growler",
+        "https://gameta.gg/gta6/guides/vanessas-growler/",
+        "https://beebom.com/gta-6-vanessas-growler-pink-porsche-location-stats/",
+        "https://heistbook.com/guides/gta-6-free-early-supercars/",
+        "https://gtadojo.com/guides/best-free-cars",
+        "https://game-checklists.com/gta6/standout-vehicles-checklist/",
+        "https://www.polygon.com/gta-6-standout-vehicles-vice-city-north-locations-list-grand-theft-auto/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "chapter",
+      "chapter": "Chapter 3",
+      "mission": null,
+      "unlock_note": "The clue (laptop in Bayside Apartments 201) is only available while Chapter 3 is active; leaving Chapter 3 without opening the garage locks you out (Heistbook, GTA Town).",
+      "requirement_sources": [
+        "https://heistbook.com/guides/gta-6-free-early-supercars/",
+        "https://gtatown.com/garage/vehicles/vanessas-growler",
+        "https://gameta.gg/gta6/guides/vanessas-growler/"
+      ],
+      "requirement_confidence": "high",
+      "requirement_dispute": "Location disputed: GTA Town, Gameta, Heistbook and X posts say La Perle (Del Rio Blvd Garage); Polygon and Game-Checklists say a Rockridge garage. Majority = La Perle.",
+      "notes": "Missable. Gta.guide lists Growler as a Luxury-type sports car.",
+      "embed_video_id": "1rEmYmC5AaA"
+    },
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "moses-sultan",
+      "name": "Emperor Moses' Sultan",
+      "category": "sports-cars",
+      "base_model": "Emperor Sultan (Street Racer set)",
+      "why_rare": "Moses Watkins' personal custom Sultan – given as a reward for delivering all his stolen-car jobs; not found anywhere else.",
+      "region": "Port Gellhorn (Kelly County)",
+      "location": "Small separate garage next to Moses' main workshop at Watkins Auto Parts, Port Gellhorn.",
+      "steps": [
+        "Meet Moses in Chapter 2 and complete 'Steal Vehicles for Moses': deliver every vehicle he texts you about (one video guide counts 7 jobs).",
+        "Moses texts that he left something for you ('Collect Moses' Gift' – a Strangers & Freaks side mission).",
+        "Go to Moses' shop in Port Gellhorn as Jason or Lucia and open the smaller garage door beside the main workshop.",
+        "Take the Sultan; register it as yours (you must pick between selling and registering, so keep a free garage slot) or sell it."
+      ],
+      "keep_info": "No tracker. Register it or sell it – choose before you drive off, and make sure you have a free garage slot.",
+      "map_ref": {
+        "region": "Port Gellhorn (Kelly County)",
+        "landmark": "Watkins Auto Parts (Moses' garage), Port Gellhorn",
+        "coordinates": null,
+        "links": [
+          "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=lakK8gnLpQk"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2126805838828626419"
+      ],
+      "sources": [
+        "https://gtatown.com/track/missions/collect-moses-gift",
+        "https://game8.co/games/GTA-6/archives/641840",
+        "https://www.gtabase.com/gta-6/strangers/collect-moses-gift",
+        "https://leonihub.com/en/free-cars/",
+        "https://gtadojo.com/guides/best-free-cars",
+        "https://www.keengamer.com/articles/guides/gta-6-standout-vehicles-how-to-find-register-and-respawn-rare-cars/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 2",
+      "mission": "Steal Vehicles for Moses → Collect Moses' Gift",
+      "unlock_note": "Deliver every vehicle in 'Steal Vehicles for Moses', then Moses texts you to collect the gift (GTABase files it as a Strangers & Freaks mission).",
+      "requirement_sources": [
+        "https://www.gtabase.com/gta-6/strangers/collect-moses-gift",
+        "https://gtatown.com/track/missions/collect-moses-gift",
+        "https://game8.co/games/GTA-6/archives/641840"
+      ],
+      "requirement_confidence": "high",
+      "requirement_dispute": "Minor: Game8 says the garage is 'south' of Moses' garage; others say 'next to'.",
+      "notes": "Dojo calls it a free Street Racer; gta.guide lists it with Sports cars.",
+      "embed_video_id": "lakK8gnLpQk"
+    },
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "enforcer-coquette",
+      "name": "Invetero Enforcer Coquette",
+      "category": "sports-cars",
+      "base_model": "Invetero Coquette D10 (Law & Order promo version)",
+      "why_rare": "Police display car on a pedestal outside the Capri Police Station; Advanced Tracker and cannot be registered, kept or sold – a drive-it-for-fun Standout.",
+      "region": "Leonida Keys – Capri (Mariana County)",
+      "location": "On a round pedestal outside the Capri Police Station, Vela Rota Drive, north-west Capri.",
+      "steps": [
+        "Get the Key Cloner (Chapter 3 – see requirement).",
+        "Go to the Capri Police Station on Vela Rota Drive and find the Coquette on the round pedestal out front.",
+        "Scan it with WAiNK, use the Key Cloner (the alarm will go off) and drive away; the Advanced Tracker alerts police if you slow down.",
+        "You cannot register it at Moses or a Pay 'n' Spray, so treat it as a joyride."
+      ],
+      "keep_info": "Cannot be registered, kept or sold (GTABase, GTA Boss, X posts).",
+      "map_ref": {
+        "region": "Leonida Keys – Capri",
+        "landmark": "Capri Police Station, Vela Rota Drive",
+        "coordinates": null,
+        "links": [
+          "https://gta6gps.com/map/places/invetero-enforcer-coquette",
+          "https://www.gtabase.com/gta-6/vehicles/enforcer-coquette"
+        ]
+      },
+      "video_urls": [],
+      "x_urls": [
+        "https://x.com/i/status/2126405700574396885"
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/enforcer-coquette",
+        "https://www.gtaboss.gg/gta-6/vehicles/invetero-enforcer-coquette",
+        "https://game8.co/games/GTA-6/archives/638813",
+        "https://game-checklists.com/gta6/standout-vehicles-checklist/",
+        "https://gtadojo.com/guides/best-free-cars",
+        "https://gta6sec.com/vehicles/standout-vehicles.html"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "chapter",
+      "chapter": "Chapter 3",
+      "mission": null,
+      "unlock_note": "Needs the Key Cloner, which is unlocked in Chapter 3 (GTA Boss, GTABase, X post).",
+      "requirement_sources": [
+        "https://www.gtaboss.gg/gta-6/vehicles/invetero-enforcer-coquette",
+        "https://www.gtabase.com/gta-6/vehicles/enforcer-coquette"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": "Key Cloner mission naming disputed – see notes on Bubblegum Growler.",
+      "notes": "No dedicated, title-verified YouTube video found. Companion police car: Valiant Tempesta (Vice Museum of Art) – in backlog.",
+      "embed_video_id": null
+    },
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "bubblegum-growler",
+      "name": "Pfister Bubblegum Growler",
+      "category": "sports-cars",
+      "base_model": "Pfister Growler (Girlypop set)",
+      "why_rare": "Hot-pink Girlypop one-off parked in a pink-walled villa garage; alarmed, Standard Tracker, Key Cloner required.",
+      "region": "Vice City – Rialto Islands (Vespucci Island)",
+      "location": "Right-hand bay of a pink-walled double garage at a villa on Neptune Circle, Vespucci Island (shares the garage with the Pink Licorice Astron).",
+      "steps": [
+        "Set a marker on the villa on Neptune Circle, Vespucci Island (Rialto Islands).",
+        "Go through the front gate to the double garage; you can reach it on foot.",
+        "Scan the Growler with WAiNK (alarm + standard tracker), use the Key Cloner (Chapter 3) and drive out.",
+        "Register at a Pay 'n' Spray; Leonida Motor Club's quoted prices: registration $29,450, sale value $12,100 (one sample; check your own scan)."
+      ],
+      "keep_info": "Standard tracker → register at a Pay 'n' Spray (Chapter 3+). Registration quoted around $29,450.",
+      "map_ref": {
+        "region": "Vice City – Rialto Islands",
+        "landmark": "Pink villa garage, Neptune Circle, Vespucci Island",
+        "coordinates": null,
+        "links": [
+          "https://gtatown.com/locations/girlypop-bubblegum-growler-rialto-islands",
+          "https://gtatown.com/garage/vehicles/bubblegum-growler"
+        ]
+      },
+      "video_urls": [],
+      "x_urls": [
+        "https://x.com/i/status/2129606013544489468"
+      ],
+      "sources": [
+        "https://leonidamotorclub.com/gta-6/cars/bubblegum-growler/",
+        "https://gtatown.com/locations/girlypop-bubblegum-growler-rialto-islands",
+        "https://game8.co/games/GTA-6/archives/639802",
+        "https://game-checklists.com/gta6/standout-vehicles-checklist/",
+        "https://gtadojo.com/guides/best-free-cars"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 3",
+      "mission": "Clonin' Keys, Makin' Gs",
+      "unlock_note": "Game8: the car 'cannot be driven until you unlock the Key Cloner option', progressed in Chapter 3. The Key Cloner comes from Randy's Chapter 3 mission 'Clonin' Keys, Makin' Gs' (Zero1, GTA6-Japan, Magic Game World).",
+      "requirement_sources": [
+        "https://game8.co/games/GTA-6/archives/639802",
+        "https://gta6-japan.com/en/guides/lustrous-toros-casanova-island/",
+        "https://zero1.gg/features/7-cars-to-look-for-while-exploring-leonida"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": "Key Cloner mission name disputed: three sources say 'Clonin' Keys, Makin' Gs'; Heistbook says 'Steal the Zorrusso for Randy'. A Leonida Motor Club note warns not to confuse this garage with Vanessa's La Perle garage.",
+      "notes": "No title-verified video found (a 'Pfister Growler secret car' video was too ambiguous to attach).",
+      "embed_video_id": null
+    },
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "class-act-comet",
+      "name": "Pfister Class Act Comet",
+      "category": "sports-cars",
+      "base_model": "Pfister Comet S2 / '88 Comet (Rauh-Welt Porsche 911-inspired widebody)",
+      "why_rare": "Luxury-modded Retro-set Comet (Speed ~8.5) sitting in a Starfish Island mansion driveway; alarm + Advanced Tracker, one of the quickest sports-class Standouts.",
+      "region": "Vice City – Starfish Island",
+      "location": "South-west Starfish Island: up the mansion driveway, in the corner outside the two garage doors.",
+      "steps": [
+        "Get the Key Cloner (Chapter 3 – see requirement).",
+        "Go to the south-west Starfish Island mansion, walk up the driveway and look in the corner outside the two garage doors (no safe code or lock between you and the car).",
+        "Scan it with WAiNK, clone the keys and drive off – it has an active alarm and Advanced Tracker, so keep moving.",
+        "To keep it: deliver Randy's Mamba GT and wait for his follow-up call, then register at a Pay 'n' Spray."
+      ],
+      "keep_info": "Advanced tracker: can only be registered after Randy's Mamba GT delivery unlocks the service (Leonida List, LeoniHub). Stolen sell value ~$17,050 (Game-Checklists).",
+      "map_ref": {
+        "region": "Vice City – Starfish Island",
+        "landmark": "Mansion driveway, south-west Starfish Island",
+        "coordinates": null,
+        "links": [
+          "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=6KJneB37rcI"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2128177357936906312"
+      ],
+      "sources": [
+        "https://leonidalist.com/en/guides/find-the-class-act-comet",
+        "https://game8.co/games/GTA-6/archives/639201",
+        "https://www.magicgameworld.com/gta-6-class-act-comet-guide-starfish-island-location-key-cloner-and-registration/",
+        "https://game-checklists.com/gta6/standout-vehicles-checklist/",
+        "https://gta6sec.com/vehicles/standout-vehicles.html",
+        "https://leonihub.com/en/free-cars/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 3",
+      "mission": "Clonin' Keys, Makin' Gs",
+      "unlock_note": "Key Cloner needed; Game8 says it comes with Chapter 3 progress; Magic Game World names Randy's Chapter 3 mission 'Clonin' Keys, Makin' Gs'. Keeping it needs Randy's Mamba GT (Chapter 4 per LeoniHub).",
+      "requirement_sources": [
+        "https://game8.co/games/GTA-6/archives/639201",
+        "https://www.magicgameworld.com/gta-6-class-act-comet-guide-starfish-island-location-key-cloner-and-registration/",
+        "https://leonidalist.com/en/guides/find-the-class-act-comet"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": "Same Key Cloner mission-name dispute as Bubblegum Growler. 'Class Act Comet' base listed as Comet S2 (Game-Checklists) vs Comet '88 (gta6sec/Gameta vary).",
+      "notes": "Registered under the Retro Standout set.",
+      "embed_video_id": "6KJneB37rcI"
+    },
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "devils-rope-gauntlet",
+      "name": "Bravado Devil's Rope Gauntlet",
+      "category": "muscle-cars",
+      "base_model": "Bravado Gauntlet Hellfire (Dodge Challenger SRT Hellcat-inspired)",
+      "why_rare": "Barbed-wire-liveried, genuinely bulletproof Gauntlet (GameRant tested) kept by the Final Chapter biker gang; Speed 8.3, one of the quickest muscle standouts, no tracker.",
+      "region": "Ambrosia (Vice-Dale County)",
+      "location": "Hog Stars Garage on Acacia Street, Ambrosia – a Final Chapter gang headquarters north of the local Pay 'n' Spray.",
+      "steps": [
+        "Go to Hog Stars Garage in Ambrosia (north of the Pay 'n' Spray); a Robbery Opportunity pops up as you pass the guarded door.",
+        "Clear or sneak past the Final Chapter bikers (the compound is usually full of gang members).",
+        "Take the Devil's Rope Gauntlet from inside the garage and drive out – no tracker, so Moses can register it.",
+        "Register it for about $8,500 (PC Gamer, Heistbook)."
+      ],
+      "keep_info": "No tracker – registrable at Moses (Chapter 2+) or a Pay 'n' Spray; fee about $8,500.",
+      "map_ref": {
+        "region": "Ambrosia (Vice-Dale County)",
+        "landmark": "Hog Stars Garage, Acacia Street",
+        "coordinates": null,
+        "links": [
+          "https://gta-6-map.com/place/hog-stars-garage",
+          "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=fxZlTpBYrEs",
+        "https://www.youtube.com/watch?v=F6AyX1kz9HI",
+        "https://www.youtube.com/watch?v=OG-lBfKEm2A"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2131803624531722521",
+        "https://x.com/i/status/2132071673490800704"
+      ],
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
+        "https://gamerant.com/gta-6-bulletproof-car-gauntlet-location/",
+        "https://game8.co/games/GTA-6/archives/639406",
+        "https://game-checklists.com/gta6/standout-vehicles-checklist/",
+        "https://heistbook.com/guides/gta-6-free-early-supercars/",
+        "https://gtadojo.com/guides/best-free-cars",
+        "https://gta6sec.com/vehicles/standout-vehicles.html"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "free-roam",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "GameRant: 'isn't locked behind any specific missions… regardless of which chapter they're in.' Keeping it needs Moses (Chapter 2) or a Pay 'n' Spray.",
+      "requirement_sources": [
+        "https://gamerant.com/gta-6-bulletproof-car-gauntlet-location/"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": "Sec/Gameta describe it as 'kept at an Ambrosia garage by the Final Chapter'; Game8 says 'during the Final Chapter' – read as the gang name, not the game chapter.",
+      "notes": "Game8's wording 'Final Chapter' = the biker gang, not a story chapter. GameRant tested the bulletproof claim in game.",
+      "embed_video_id": "fxZlTpBYrEs"
+    },
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "firebug-dominator",
+      "name": "Vapid Firebug Dominator",
+      "category": "muscle-cars",
+      "base_model": "Vapid Dominator (supercharged, Ripped & Shredded set)",
+      "why_rare": "Flame-liveried, supercharged one-off (Speed 6.5 vs stock 5.6, ~155 mph) guarded at a Kolt & Associates hideout; no tracker and the cheapest of the free Standouts to register.",
+      "region": "Port Gellhorn (Kelly County)",
+      "location": "La Cascara Motel – an abandoned beach motel in north-west Port Gellhorn overrun by Kolt & Associates (parked outside).",
+      "steps": [
+        "Go to the La Cascara Motel on the Port Gellhorn shoreline (a Kolt & Associates Illegal Operation) – expect armed gang members.",
+        "Take out or sneak past the guards (X posts say the motel also holds a top-floor safe and a Scrapper SMG).",
+        "Get into the Firebug Dominator outside and drive off – no tracker.",
+        "Register at Moses (free first registration, Chapter 2+) or pay $2,950; steal it BEFORE starting Moses' car-job mission, because its spawn is switched off while that mission runs (The Games Wiki)."
+      ],
+      "keep_info": "No tracker; $2,950 registration (The Games Wiki, GTA Town) or Moses' free first registration. Sell value ~$7,205.",
+      "map_ref": {
+        "region": "Port Gellhorn (Kelly County)",
+        "landmark": "La Cascara Motel, north-west Port Gellhorn",
+        "coordinates": null,
+        "links": [
+          "https://gtatown.com/garage/vehicles/firebug-dominator",
+          "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=HIDIvx96WRA",
+        "https://www.youtube.com/watch?v=eYqYSK-OE_4"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2128719697747001438",
+        "https://x.com/i/status/2132838312582746119"
+      ],
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/firebug-dominator",
+        "https://gtatown.com/garage/vehicles/firebug-dominator",
+        "https://game8.co/games/GTA-6/archives/639161",
+        "https://game-checklists.com/gta6/standout-vehicles-checklist/",
+        "https://gta6sec.com/vehicles/standout-vehicles.html",
+        "https://gtadojo.com/guides/best-free-cars"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "free-roam",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "No chapter or mission gate in The Games Wiki or GTA Town; registering for free with Moses requires Chapter 2.",
+      "requirement_sources": [
+        "https://thegameswiki.com/gta6/wiki/firebug-dominator",
+        "https://gtatown.com/garage/vehicles/firebug-dominator"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": null,
+      "notes": "Spawn paused while Moses' mission is running (The Games Wiki).",
+      "embed_video_id": "HIDIvx96WRA"
+    },
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "cuban-hermes",
+      "name": "Albany Cuban Hermes",
+      "category": "muscle-cars",
+      "base_model": "'50 Albany Hermes (Throwback/Nostalgia set; flame decals)",
+      "why_rare": "Vice City–style flame-decal '50 Hermes locked in a yellow SCOOP container on Draper Island; needs the Chapter 3 Cut-Off Tool and Moses will not register it.",
+      "region": "Port Gellhorn (Kelly County) – Draper Island",
+      "location": "Yellow SCOOP container at the loading area on the south-west docks of Draper Island (Draper Island Docks).",
+      "steps": [
+        "Finish 'Meet the Heders' (Chapter 3) so both characters carry the Cut-Off Tool – before that the padlock will not open.",
+        "Get onto Draper Island quietly (over a fence, not through the tollgate).",
+        "Find the orange TH42 telehandler by the railway/trailers; push the rust-coloured container sideways to clear the yellow container's doors (leave the blue one on top).",
+        "Back the telehandler out, interact with the container doors and hold R2/RT to cut the padlock.",
+        "Drive the Hermes out and register it at a Pay 'n' Spray (Moses won't take it); it then appears under Progress → Vehicles → Standout."
+      ],
+      "keep_info": "Standard tracker (KeenGamer). Moses won't register it – use a Pay 'n' Spray with a free garage slot (GTA Scoop).",
+      "map_ref": {
+        "region": "Port Gellhorn – Draper Island",
+        "landmark": "South-west docks, yellow SCOOP container",
+        "coordinates": null,
+        "links": [
+          "https://www.gtabase.com/gta-6/vehicles/cuban-hermes",
+          "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=aAlhUVFv_XQ",
+        "https://www.youtube.com/watch?v=-yc3MdLMPRU",
+        "https://www.youtube.com/watch?v=s2hwnuvqofw"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2132871806893850827",
+        "https://x.com/i/status/2132773872902824160"
+      ],
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-cuban-hermes-location/",
+        "https://game8.co/games/GTA-6/archives/651206",
+        "https://www.gtabase.com/gta-6/vehicles/cuban-hermes",
+        "https://www.keengamer.com/articles/guides/gta-6-standout-vehicles-how-to-find-register-and-respawn-rare-cars/",
+        "https://gta.guide/gta-6/guides/all-vehicles-by-class",
+        "https://game-checklists.com/gta6/standout-vehicles-checklist/",
+        "https://gta6sec.com/vehicles/standout-vehicles.html"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 3",
+      "mission": "Meet the Heders",
+      "unlock_note": "Cut-Off Tool for the SCOOP container comes from 'Meet the Heders'.",
+      "requirement_sources": [
+        "https://gtascoop.com/guides/gta-6-cuban-hermes-location/",
+        "https://www.gtaboom.com/gta-6-scoop-container-locations-all-17-free-vehicles-b7c6"
+      ],
+      "requirement_confidence": "high",
+      "requirement_dispute": "Minor: one X post places it at 'bays 25–26 on the south side' of the port; GTA Scoop says the telehandler/container cluster by the railway. Tracker.gg labels it Muscle Cars; Game-Checklists/Sec call the set Throwback.",
+      "notes": "An X post calls it a return of the classic Vice City Cuban-gang flame muscle car.",
+      "embed_video_id": "aAlhUVFv_XQ"
+    },
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "applesauce-bobcat",
+      "name": "Declasse Applesauce Bobcat",
+      "category": "muscle-cars",
+      "base_model": "'55 Declasse Bobcat 500 pickup (Retro set; Chevrolet 3100-inspired)",
+      "why_rare": "Red-and-white restored '55 pickup locked in a barn garage at Farmer Scrumpy's Red Apple Orchard; opened with a code hidden in a collectible magazine.",
+      "region": "Port Gellhorn (Kelly County) – Manifest Canyon",
+      "location": "Barn garage at Farmer Scrumpy's Red Apple Orchard, west Manifest Canyon, north of Port Gellhorn.",
+      "steps": [
+        "Go to Farmer Scrumpy's Red Apple Orchard in Manifest Canyon (west side, near a rural house).",
+        "Climb to the second floor of the barn and find the collectible magazine – the date on its cover is the keypad code (GTABase says 360782, Shacknews/Game8 confirm).",
+        "Return to the barn door keypad, enter 360782 and the garage opens.",
+        "Take the Bobcat (standard tracker – cannot be modified until registered) and register it at a Pay 'n' Spray for $14,750; storage 6."
+      ],
+      "keep_info": "Standard tracker; registration $14,750 (Shacknews, GTABase); sells for $2,350–$4,000.",
+      "map_ref": {
+        "region": "Port Gellhorn – Manifest Canyon",
+        "landmark": "Red Apple Orchard barn garage",
+        "coordinates": null,
+        "links": [
+          "https://maps.gta6.rarethief.com/m/76kz3n/declasse-applesauce-bobcat-red-apple-orchard-garage",
+          "https://www.gtabase.com/gta-6/vehicles/applesauce-bobcat"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=_eE4C75oVW4",
+        "https://www.youtube.com/watch?v=nFxaLkpZv0o",
+        "https://www.youtube.com/watch?v=5Q99v2x0xXY"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2129987214520287437",
+        "https://x.com/i/status/2130918933616316825"
+      ],
+      "sources": [
+        "https://www.gtabase.com/gta-6/vehicles/applesauce-bobcat",
+        "https://www.shacknews.com/article/151576/red-apple-orchard-garage-code-gta6",
+        "https://game8.co/games/GTA-6/archives/651205",
+        "https://game-checklists.com/gta6/standout-vehicles-checklist/",
+        "https://gta6sec.com/vehicles/standout-vehicles.html",
+        "https://gta6.wiki.fextralife.com/All_Unique_Vehicle_Locations_in_GTA_6"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "free-roam",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "No chapter or mission gate stated by GTABase, Shacknews or Game8 – a keypad puzzle only. Registration needs Moses (Chapter 2) or a Pay 'n' Spray (Chapter 3).",
+      "requirement_sources": [
+        "https://www.shacknews.com/article/151576/red-apple-orchard-garage-code-gta6",
+        "https://game8.co/games/GTA-6/archives/651205"
+      ],
+      "requirement_confidence": "low",
+      "requirement_dispute": "GTABase calls the barn door code a date on a magazine on the second floor; Shacknews says to solve a puzzle but gives the same code 360782.",
+      "notes": "Tracker.gg lists it under Muscle Cars; gta.guide lists the base Bobcat 500 as a Retro muscle car with Pickup type.",
+      "embed_video_id": "_eE4C75oVW4"
+    },
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "kinetic-dominator",
+      "name": "Vapid Kinetic Dominator",
+      "category": "muscle-cars",
+      "base_model": "Vapid Dominator ASP (2000 Dominator body, Street Racer set)",
+      "why_rare": "Race-spec Street Racer Dominator kept in a Rockridge parking garage; Polygon reports it only spawned at night.",
+      "region": "Vice City – Rockridge",
+      "location": "Synergy Plaza parking garage on Rialto Causeway, Rockridge.",
+      "steps": [
+        "Go to the Synergy Plaza parking garage on Rialto Causeway in Rockridge, preferably at night (Polygon saw it only spawn at night).",
+        "Scan the Dominator with WAiNK; modern security may require the Key Cloner (Game-Checklists, Leonida Motor Club say 'may').",
+        "Drive it out and register at a Pay 'n' Spray."
+      ],
+      "keep_info": "Not documented by the sources opened; check the WAiNK scan in your own game.",
+      "map_ref": {
+        "region": "Vice City – Rockridge",
+        "landmark": "Synergy Plaza parking garage, Rialto Causeway",
+        "coordinates": null,
+        "links": [
+          "https://gtatown.com/garage/vehicles/kinetic-dominator",
+          "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=iTp-61BWIa4"
+      ],
+      "x_urls": [],
+      "sources": [
+        "https://leonidamotorclub.com/gta-6/cars/kinetic-dominator/",
+        "https://www.polygon.com/gta-6-standout-vehicles-vice-city-north-locations-list-grand-theft-auto/",
+        "https://game8.co/games/GTA-6/archives/640386",
+        "https://game-checklists.com/gta6/standout-vehicles-checklist/",
+        "https://gta6sec.com/vehicles/standout-vehicles.html"
+      ],
+      "verification": "community-reported",
+      "requirement_type": "unknown",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "Sources do not state a chapter; security 'modern' and Key Cloner (Chapter 3) may be required.",
+      "requirement_sources": [
+        "https://www.polygon.com/gta-6-standout-vehicles-vice-city-north-locations-list-grand-theft-auto/",
+        "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      ],
+      "requirement_confidence": "low",
+      "requirement_dispute": "Tracker.gg lists it under Muscle Cars; Polygon/Game-Checklists classify it as Street Racer set, Dominator ASP base.",
+      "notes": "Thin documentation – location agreed by Polygon + Game-Checklists + Leonida Motor Club, but no step guide. No X post found.",
+      "embed_video_id": "iTp-61BWIa4"
+    },
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "black-moth-kamacho",
+      "name": "Canis Black Moth Kamacho",
+      "category": "suvs-off-road",
+      "base_model": "Canis Kamacho (All-Terrain set; Off-road 8.3 handling)",
+      "why_rare": "Gang-customised Kamacho (ranks No. 2 among SUVs on VICE's tier list for off-road handling) parked in La Polilla Negra's guarded mansion compound; no tracker.",
+      "region": "Grassrivers – Watson Bay (Mariana County)",
+      "location": "West side of the La Polilla Negra mansion / safehouse at the north end of Watson Bay; in the garage under the housing unit.",
+      "steps": [
+        "Head to the La Polilla Negra safehouse (Waterfront) at the north end of Watson Bay – a guarded Illegal Operation; you can't grab it while a mission is active.",
+        "Enter quietly (Game8 suggests climbing the tarp-covered fence at the back) and deal with the mercenaries.",
+        "Go along the west wall of the mansion; the truck is in the downstairs garage under the housing unit. No lock, no Advanced Tracker.",
+        "Drive out the compound gate (ignore the shooting) to the nearest Pay 'n' Spray and select Register ($6,700 per KeenGamer)."
+      ],
+      "keep_info": "No tracker; $6,700 to register (KeenGamer).",
+      "map_ref": {
+        "region": "Grassrivers – Watson Bay",
+        "landmark": "La Polilla Negra safehouse, north Watson Bay",
+        "coordinates": null,
+        "links": [
+          "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=PMjDN7LeF2Q",
+        "https://www.youtube.com/watch?v=kbnrIKE_zqQ"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2129787237781102832"
+      ],
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-black-moth-kamacho-location/",
+        "https://gta6wiki.eu/vehicles/black-moth-kamacho/",
+        "https://game8.co/games/GTA-6/archives/638760",
+        "https://www.keengamer.com/articles/guides/gta-6-standout-vehicles-how-to-find-register-and-respawn-rare-cars/",
+        "https://gtadojo.com/guides/best-free-cars",
+        "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "free-roam",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "No chapter or mission gate stated by VICE, Game8 or GTA6Wiki.eu (only 'not while a mission is active'). Registration needs Moses (Chapter 2) or a Pay 'n' Spray (Chapter 3).",
+      "requirement_sources": [
+        "https://www.vice.com/en/article/gta-6-black-moth-kamacho-location/",
+        "https://gta6wiki.eu/vehicles/black-moth-kamacho/"
+      ],
+      "requirement_confidence": "low",
+      "requirement_dispute": "Dojo says 'a remote property in Watson Bay'; Game-Checklists says 'north of Watson Bay'; KeenGamer says 'La Polilla Negra safehouse in Watson Bay' – same site.",
+      "notes": "Tracker.gg classes it under SUVs.",
+      "embed_video_id": "PMjDN7LeF2Q"
+    },
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "gunrunner-kamacho",
+      "name": "Canis Gunrunner Kamacho",
+      "category": "suvs-off-road",
+      "base_model": "Canis Kamacho (camouflaged, All-Terrain set)",
+      "why_rare": "Camo off-roader kept in the garage of the Leonida Carrier Warehouse arms-dealer hideout; no tracker, cheap registration.",
+      "region": "Vice City – Balsero (Vice-Dale County)",
+      "location": "Garage of the Leonida Carrier Warehouse, east side of Balsero.",
+      "steps": [
+        "Go to the Leonida Carrier Warehouse in Balsero and climb the ladder on the back wall of the compound to the roof.",
+        "Drop through the open hatch, clear the guards inside; take the dark door with the glass panel into the office rooms.",
+        "Open the safe with code 9256 (the code is also in an email on the office laptop); grab the watch beside the laptop; clear the weapons room (red door) for the GRX 556 rifle.",
+        "Return through the offices into the garage, open the garage door, get in the Kamacho and drive out; register for $6,700."
+      ],
+      "keep_info": "No tracker; registration $6,700 (games.gg).",
+      "map_ref": {
+        "region": "Vice City – Balsero",
+        "landmark": "Leonida Carrier Warehouse, east Balsero",
+        "coordinates": null,
+        "links": [
+          "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=HVF0m_yVlPs",
+        "https://www.youtube.com/watch?v=rgecDBdCqsM"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2130886475445154019"
+      ],
+      "sources": [
+        "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-gunrunner-kamacho-location-how-to-get/",
+        "https://insider-gaming.com/gta-6-leonida-carrier-warehouse-all-key-valuables/",
+        "https://game8.co/games/GTA-6/archives/639343",
+        "https://gtadojo.com/guides/best-free-cars",
+        "https://game-checklists.com/gta6/standout-vehicles-checklist/",
+        "https://gta6sec.com/vehicles/standout-vehicles.html"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "free-roam",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "No chapter or mission gate stated by games.gg or Insider Gaming (a robbery you can start when you reach Balsero).",
+      "requirement_sources": [
+        "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-gunrunner-kamacho-location-how-to-get/",
+        "https://insider-gaming.com/gta-6-leonida-carrier-warehouse-all-key-valuables/"
+      ],
+      "requirement_confidence": "low",
+      "requirement_dispute": null,
+      "notes": "X roundups (RoundtableSpace) list it among 17 free gang-hideout cars; one X post (TheScorelineHQ) claims it is bulletproof – unverified.",
+      "embed_video_id": "HVF0m_yVlPs"
+    },
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "charred-toros",
+      "name": "Pegassi Charred Toros",
+      "category": "suvs-off-road",
+      "base_model": "Pegassi Toros (Lamborghini Urus-inspired), donk conversion",
+      "why_rare": "Donk-converted Toros kept at San4San's trap house in La Perle; Speed 6.8 / Accel 7.9, unlocked with no Key Cloner.",
+      "region": "Vice City – La Perle",
+      "location": "San4San's house / trap house in La Perle, a short walk from the La Perle Fire Station (it is a stash house).",
+      "steps": [
+        "Go to La Perle's trap house (San4San's house) near the La Perle Fire Station.",
+        "Clear or sneak past the gang members; the Toros spawns unlocked with its alarm deactivated – no Key Cloner needed.",
+        "Drive out and register at a Pay 'n' Spray for $8,950 (stolen sale value ~$20,950–$22,835)."
+      ],
+      "keep_info": "Registration $8,950 (GTA Boss, GTABase, Heistbook). Moses only buys tracked cars after Chapter 3 tracked-car sales unlock.",
+      "map_ref": {
+        "region": "Vice City – La Perle",
+        "landmark": "San4San's trap house near La Perle Fire Station",
+        "coordinates": null,
+        "links": [
+          "https://www.gtabase.com/gta-6/vehicles/charred-toros"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=FkSEWIHlyrI",
+        "https://www.youtube.com/watch?v=Z9DYHHLiM4M"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2130337749458878858",
+        "https://x.com/i/status/2126390607480537190"
+      ],
+      "sources": [
+        "https://game8.co/games/GTA-6/archives/639341",
+        "https://www.gtaboss.gg/gta-6/vehicles/pegassi-charred-toros",
+        "https://www.gtabase.com/gta-6/vehicles/charred-toros",
+        "https://heistbook.com/guides/gta-6-free-early-supercars/",
+        "https://game-checklists.com/gta6/standout-vehicles-checklist/",
+        "https://gta6sec.com/vehicles/standout-vehicles.html"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "free-roam",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "Keyed car, no Key Cloner needed (GTABase, GTA Boss); no chapter gate stated. Selling to Moses requires Chapter 3.",
+      "requirement_sources": [
+        "https://www.gtabase.com/gta-6/vehicles/charred-toros",
+        "https://www.gtaboss.gg/gta-6/vehicles/pegassi-charred-toros"
+      ],
+      "requirement_confidence": "low",
+      "requirement_dispute": "Tracker disputed: GTABase and GTA Boss say Standard Tracker; Heistbook and an X post say no tracker; GTABase commenters report it spawns randomly with or without one.",
+      "notes": "Listed in the 'free cars before Chapter 3' X roundup (low-quality source).",
+      "embed_video_id": "FkSEWIHlyrI"
+    },
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "lustrous-toros",
+      "name": "Pegassi Lustrous Toros",
+      "category": "suvs-off-road",
+      "base_model": "Pegassi Toros (Lamborghini Urus-inspired), solid-gold Blinged Up",
+      "why_rare": "Solid-gold Toros in a Casanova Island mansion garage; alarm + Advanced Tracker, needs the Key Cloner.",
+      "region": "Vice City – Casanova Island (Rialto Islands)",
+      "location": "Mansion garage near the middle of Casanova Island's southern road (south loop).",
+      "steps": [
+        "Unlock the Key Cloner (Chapter 3).",
+        "Cross east from Vespucci Island to Casanova Island and go to the south-road mansion.",
+        "Walk from the driveway to the garage door, scan the gold SUV with WAiNK (alarm + Advanced Tracker), and use the Key Cloner when prompted.",
+        "To keep it, register at a Pay 'n' Spray once Randy's jobs unlock Advanced-Tracker registration (Insider Gaming says register via Randy's garage)."
+      ],
+      "keep_info": "Advanced tracker – registration only after Randy's Mamba GT unlocks the service (LeoniHub, Keen). Fee shown as 'Pay 'n' Spray fee'.",
+      "map_ref": {
+        "region": "Vice City – Casanova Island",
+        "landmark": "South-road mansion garage, Casanova Island",
+        "coordinates": null,
+        "links": [
+          "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+        ]
+      },
+      "video_urls": [],
+      "x_urls": [
+        "https://x.com/i/status/2131199792093315405"
+      ],
+      "sources": [
+        "https://insider-gaming.com/where-to-find-the-gold-pegassi-lustrous-toros-in-gta-6/",
+        "https://game8.co/games/GTA-6/archives/639798",
+        "https://gta6-japan.com/en/guides/lustrous-toros-casanova-island/",
+        "https://heistbook.com/guides/gta-6-free-early-supercars/",
+        "https://gtadojo.com/guides/best-free-cars",
+        "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 3",
+      "mission": "Clonin' Keys, Makin' Gs",
+      "unlock_note": "Key Cloner required; GTA6-Japan says Randy gives it in 'Clonin' Keys, Makin' GS'; Game8 says it comes with Chapter 3 progress.",
+      "requirement_sources": [
+        "https://game8.co/games/GTA-6/archives/639798",
+        "https://gta6-japan.com/en/guides/lustrous-toros-casanova-island/",
+        "https://heistbook.com/guides/gta-6-free-early-supercars/"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": "Key Cloner mission disputed: Heistbook says 'Steal the Zorrusso for Randy'; GTA6-Japan/Zero1/Magic Game World say 'Clonin' Keys, Makin' Gs'. Dojo/Game-Checklists place it on the Rialto Islands.",
+      "notes": "No title-verified YouTube video found.",
+      "embed_video_id": null
+    },
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "beer-monster-marshall",
+      "name": "Vapid Beer Monster Marshall",
+      "category": "suvs-off-road",
+      "base_model": "Vapid Marshall monster truck (Patriot set)",
+      "why_rare": "Patriot Beer–branded monster truck parked on the roof of the Thrillbilly Mud Club bar; no tracker but cannot be registered (GTABase).",
+      "region": "Kelly County – North Kelly / Frogswater",
+      "location": "Roof of the Thrillbilly Mud Club bar near Frogswater, North Kelly County.",
+      "steps": [
+        "Use the Thrillbilly Mud Club marker near Frogswater to reach the clubhouse and bar.",
+        "Find the rust-red shipping container pressed against the side of the bar; climb onto its corrugated top.",
+        "Step across to the wooden platform on the roof where the truck is parked.",
+        "Scan the truck with WAiNK, get in and drive off the edge of the roof (no tracker; cannot be registered)."
+      ],
+      "keep_info": "GTABase: no tracker but cannot be registered/kept.",
+      "map_ref": {
+        "region": "Kelly County – North Kelly",
+        "landmark": "Thrillbilly Mud Club roof, near Frogswater",
+        "coordinates": null,
+        "links": [
+          "https://www.gtabase.com/gta-6/vehicles/beer-monster-marshall"
+        ]
+      },
+      "video_urls": [],
+      "x_urls": [
+        "https://x.com/i/status/2132510124522529108"
+      ],
+      "sources": [
+        "https://getvicekeys.com/guides/gta-6-mud-club-beer-monster-marshall-and-sludge-wraith",
+        "https://www.gtabase.com/gta-6/vehicles/beer-monster-marshall",
+        "https://game8.co/games/GTA-6/archives/649947",
+        "https://gtadojo.com/guides/best-free-cars",
+        "https://game-checklists.com/gta6/standout-vehicles-checklist/",
+        "https://gta6sec.com/vehicles/standout-vehicles.html"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "unknown",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "No source states a chapter or mission requirement.",
+      "requirement_sources": [
+        "https://getvicekeys.com/guides/gta-6-mud-club-beer-monster-marshall-and-sludge-wraith",
+        "https://www.gtabase.com/gta-6/vehicles/beer-monster-marshall"
+      ],
+      "requirement_confidence": "low",
+      "requirement_dispute": "Location described as 'North Kelly County' (Game-Checklists) and 'Kelly County' (Dojo); Vice Keys uses Frogswater.",
+      "notes": "Registration claim rests on GTABase's vehicle page; verify in your own scan. No title-verified video found.",
+      "embed_video_id": null
+    },
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "pixel-elegy",
+      "name": "Annis Pixel Elegy",
+      "category": "coupes",
+      "base_model": "'90 Annis Elegy (Nissan Skyline GT-R-inspired; Street Racer set)",
+      "why_rare": "Pixel-art wrapped '90 Elegy with giant wing and blue underglow locked in a yellow SCOOP container at a Capri construction site behind a portable toilet and cement pallet.",
+      "region": "Leonida Keys – Capri (Mariana County)",
+      "location": "Yellow container at the back of the construction site / yard on the south Capri waterfront, near the long pier.",
+      "steps": [
+        "Finish 'Meet the Heders' in Chapter 3 to receive the Cut-Off Tool.",
+        "Drive to the construction site in south Capri and get past the fence.",
+        "Use the site bulldozer/excavator to push away the portable toilet and the cement pallet blocking the yellow container's doors.",
+        "Cut the lock with the Cut-Off Tool, get in and drive out – no tracker (GTA Boom registered it at Pay 'n' Spray for about $4,250)."
+      ],
+      "keep_info": "No tracker per GTA Hub (GTA Boom registered it at a Pay 'n' Spray for about $4,250); modern security so check the WAiNK scan.",
+      "map_ref": {
+        "region": "Leonida Keys – Capri",
+        "landmark": "Capri construction yard, south Capri waterfront",
+        "coordinates": "-6963, -122",
+        "links": [
+          "https://gta6one.com/en/map/capri-construction-yard-pixel-elegy/",
+          "https://gtatown.com/locations/annis-pixel-elegy"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=usrP1bsFQ_U",
+        "https://www.youtube.com/watch?v=-yc3MdLMPRU"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2131696667669749844"
+      ],
+      "sources": [
+        "https://gtatown.com/locations/annis-pixel-elegy",
+        "https://game8.co/games/GTA-6/archives/640377",
+        "https://gta-hub.eu/en/gta6/news/gta-6-pixel-elegy-free-car-capri-container",
+        "https://game-checklists.com/gta6/standout-vehicles-checklist/",
+        "https://gtascoop.com/guides/gta-6-skyline-location/",
+        "https://www.gtaboom.com/gta-6-scoop-container-locations-all-17-free-vehicles-b7c6"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 3",
+      "mission": "Meet the Heders",
+      "unlock_note": "Cut-Off Tool from 'Meet the Heders' is required to open the container.",
+      "requirement_sources": [
+        "https://game8.co/games/GTA-6/archives/640377",
+        "https://gta-hub.eu/en/gta6/news/gta-6-pixel-elegy-free-car-capri-container",
+        "https://gtascoop.com/guides/gta-6-skyline-location/"
+      ],
+      "requirement_confidence": "high",
+      "requirement_dispute": "Coordinates (-6963, -122) come from an aggregator map entry only; the rest of the facts agree.",
+      "notes": "One of five 'Skyline' Elegy Standouts (Drifter, Chameleon, Pixel, Yago's, Venturas BLVD).",
+      "embed_video_id": "usrP1bsFQ_U"
+    },
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "venturas-blvd-elegy",
+      "name": "Annis Venturas BLVD Elegy",
+      "category": "coupes",
+      "base_model": "'90 Annis Elegy (tuned widebody; GTA+ reward)",
+      "why_rare": "GTA+ members-only widebody Elegy (speed 7.6 vs base 5.5) kept in a Crosstown garage you get as part of the reward; access is lost if the membership lapses.",
+      "region": "Vice City – Crosstown",
+      "location": "GTA+ Crosstown Garage, Crosstown (allthings.how names Caledonia Blvd).",
+      "steps": [
+        "Have an active GTA+ membership on console, online, with GTA+ Boosts on in Settings → Account.",
+        "Reach Chapter 3 and wait for the GTA+ notice with a map blip.",
+        "Set a destination to the Crosstown garage marker and open the garage; the Elegy is yours free (no registration fee).",
+        "Keep the membership active – access is lost if GTA+ lapses (Game-Checklists)."
+      ],
+      "keep_info": "Reward car + one-car garage; access tied to an active GTA+ subscription.",
+      "map_ref": {
+        "region": "Vice City – Crosstown",
+        "landmark": "GTA+ Crosstown Garage",
+        "coordinates": null,
+        "links": [
+          "https://gtatown.com/garage/vehicles/venturas-blvd-elegy"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=2bh7pK5GKUY",
+        "https://www.youtube.com/watch?v=NyLJ4xRrX8Y"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2131373443971211749"
+      ],
+      "sources": [
+        "https://gtatown.com/garage/vehicles/venturas-blvd-elegy",
+        "https://allthings.how/gta-6-venturas-blvd-elegy/",
+        "https://gta6safehouse.com/e/vehi--90-annis-venturas-blvd-elegy",
+        "https://www.keengamer.com/articles/guides/gta-6-standout-vehicles-how-to-find-register-and-respawn-rare-cars/",
+        "https://game-checklists.com/gta6/standout-vehicles-checklist/",
+        "https://gta6sec.com/vehicles/standout-vehicles.html"
+      ],
+      "verification": "community-reported",
+      "requirement_type": "chapter",
+      "chapter": "Chapter 3",
+      "mission": null,
+      "unlock_note": "GTA+ reward claimed in Chapter 3 via a notification (GTA Town, AllThings.how, Game-Checklists, X). Requires a GTA+ subscription.",
+      "requirement_sources": [
+        "https://gtatown.com/garage/vehicles/venturas-blvd-elegy",
+        "https://allthings.how/gta-6-venturas-blvd-elegy/",
+        "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": "Trigger disputed: GTA Town says visit Brian's apartment → 'Hidden' → finish Raul's mission; GameSpot (via GTA Town) says after completing Chapter 3; AllThings says a notice appears during Chapter 3. Garage street disputed (Caledonia Blvd vs unspecified Crosstown).",
+      "notes": "Subscription-gated; not obtainable otherwise. KeenGamer counts it as the single GTA+ Standout.",
+      "embed_video_id": "2bh7pK5GKUY"
+    },
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "yagos-elegy",
+      "name": "Annis Yago's Elegy",
+      "category": "coupes",
+      "base_model": "'90 Annis Elegy (anime Skyline; Street Racer set)",
+      "why_rare": "Anime-liveried, racing-tuned Elegy earned by finishing Yago Jiménez's four-mission street-racing strand as Jason; missable and lost if destroyed while unregistered.",
+      "region": "Vice City – Little Cuba / Euroform Automotive",
+      "location": "Starts as a battered Elegy behind Yago's family restaurant in Little Cuba (during 'Bumper to Bumper'), then repaired at Euroform Automotive; delivered by the final mission.",
+      "steps": [
+        "In Chapter 3 complete Yago's strand in order: 'Join a Street Race', 'Bumper to Bumper', 'Race Against Yago' (timed event – prioritise it) and 'Brother to Brother' (Jason only for missions 2–4).",
+        "In 'Bumper to Bumper' you drive the battered Elegy to Euroform Automotive, where it is repaired and tuned for free and gains its anime look.",
+        "After the final mission 'Brother to Brother' the car is yours whichever ending choice you make; drive it away and register it at a Pay 'n' Spray immediately.",
+        "Make a manual save before 'Brother to Brother' if you want a second try."
+      ],
+      "keep_info": "Register right after the finale – if it is wrecked before registering, Scooter Bros can't bring it back and it can be lost on save/reload (GTABase comment).",
+      "map_ref": {
+        "region": "Vice City – Little Cuba",
+        "landmark": "Euroform Automotive / Yago's restaurant",
+        "coordinates": null,
+        "links": [
+          "https://www.gtabase.com/gta-6/vehicles/yagos-elegy"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=j_Y--uUuQgM"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2126390607480537190"
+      ],
+      "sources": [
+        "https://thegameswiki.com/gta6/wiki/yagos-elegy",
+        "https://www.gtabase.com/gta-6/vehicles/yagos-elegy",
+        "https://www.gtaboss.gg/gta-6/guides/gta-6-yagos-elegy",
+        "https://game-checklists.com/gta6/standout-vehicles-checklist/",
+        "https://gtascoop.com/guides/gta-6-skyline-location/",
+        "https://leonihub.com/en/free-cars/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 3",
+      "mission": "Brother to Brother",
+      "unlock_note": "Reward for finishing Yago Jiménez's Street Racer strand; the car becomes yours after the final mission 'Brother to Brother' (The Games Wiki, GTA Boss, GTA Scoop). 'Race Against Yago' is a timed event.",
+      "requirement_sources": [
+        "https://thegameswiki.com/gta6/wiki/yagos-elegy",
+        "https://www.gtaboss.gg/gta-6/guides/gta-6-yagos-elegy",
+        "https://gtascoop.com/guides/gta-6-skyline-location/"
+      ],
+      "requirement_confidence": "high",
+      "requirement_dispute": "Keyed vs modern security: GTABase says no Key Cloner needed; The Games Wiki says 'Modern; you may need the Key Cloner'.",
+      "notes": "Missable: finish the strand before the Chapter 3 cartel heist (X roundups).",
+      "embed_video_id": "j_Y--uUuQgM"
+    },
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "penumbra-ff",
+      "name": "Maibatsu '97 Penumbra FF",
+      "category": "coupes",
+      "base_model": "'97 Maibatsu Penumbra (1995 Mitsubishi Eclipse – Paul Walker / Fast & Furious tribute)",
+      "why_rare": "Green Easter-egg tribute to Brian O'Conner's Eclipse locked in a mansion garage on Vespucci Island; not in the Standout menu but a named, hidden one-off.",
+      "region": "Vice City – Rialto Islands (Vespucci Island)",
+      "location": "Garage of a villa on Neptune Circle, Vespucci Island, just north of the causeway (a few houses from the Royal Ruby Emerus mansion).",
+      "steps": [
+        "Go to Vespucci Island and the mansion on Neptune Circle just north of the causeway.",
+        "Enter through the locked glass side door to the right of the garage – breaking it sets off the alarm, so be quick; disable the security panel inside, then open the garage door.",
+        "Open the car with a Slim Jim (after meeting Moses in Chapter 2) or break the window (alarm).",
+        "Drive out: left out of the driveway, right onto the bridge back to Vice City. Register for $6,750 at a Pay 'n' Spray (or free first registration at Moses)."
+      ],
+      "keep_info": "No tracker; registration $6,750 (Polygon, Heistbook) or $0 via Moses' free first registration; sells for only $1,100–$1,850.",
+      "map_ref": {
+        "region": "Vice City – Rialto Islands",
+        "landmark": "Neptune Circle villa garage, Vespucci Island",
+        "coordinates": null,
+        "links": [
+          "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=UAmlJ_J5Nps",
+        "https://www.youtube.com/watch?v=dueMHOIxqg0"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2131479130004996316"
+      ],
+      "sources": [
+        "https://www.polygon.com/gta-6-mitsubishi-eclipse-fast-and-furious-brian-oconner-car/",
+        "https://www.thegamer.com/grand-theft-auto-6-paul-walker-fast-and-furious-car-location/",
+        "https://gta6ops.com/database/paul-walker-car/",
+        "https://heistbook.com/guides/gta-6-free-early-supercars/",
+        "https://leonihub.com/en/free-cars/",
+        "https://gta.guide/gta-6/guides/all-vehicles-by-class",
+        "https://www.keengamer.com/articles/guides/gta-6-royal-ruby-emerus-location-and-vespucci-mansion-loot/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "free-roam",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "TheGamer: 'can be found as early as Chapter 1' but registration only opens in Chapter 2 (Moses); Slim Jim from Chapter 2.",
+      "requirement_sources": [
+        "https://www.thegamer.com/grand-theft-auto-6-paul-walker-fast-and-furious-car-location/",
+        "https://www.polygon.com/gta-6-mitsubishi-eclipse-fast-and-furious-brian-oconner-car/"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": null,
+      "notes": "Not listed in tracker.gg's Standout menu; treated as a secret one-off. gta.guide files it under Coupes (Sports car type).",
+      "embed_video_id": "UAmlJ_J5Nps"
+    },
+    {
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "drifter-elegy",
+      "name": "Annis Drifter Elegy",
+      "category": "coupes",
+      "base_model": "'90 Annis Elegy (Nissan Skyline GT-R-inspired; drift build)",
+      "why_rare": "Factory drift-spec Elegy stored in a garage at Gellhorn International Raceway; no tracker/alarm reported, first drift car.",
+      "region": "Port Gellhorn (Kelly County)",
+      "location": "Yellow-shuttered garage/workshop behind the drag strip at Gellhorn International Raceway, south of Port Gellhorn.",
+      "steps": [
+        "Go to Gellhorn International Raceway and head behind the drag strip to the workshop with yellow shutters.",
+        "Enter the unlocked side door, turn left through the office; the Elegy is in the garage bay on the right.",
+        "Open the car (Slim Jim, Chapter 2 – or smash the window), hotwire it, lift the bay shutter and drive out.",
+        "Register for about $14,250 at Moses (if no tracker) or a Pay 'n' Spray."
+      ],
+      "keep_info": "Registration about $14,250; unregistered it only sells for ~$4,235 (GTA Scoop).",
+      "map_ref": {
+        "region": "Port Gellhorn (Kelly County)",
+        "landmark": "Gellhorn International Raceway garage behind the drag strip",
+        "coordinates": null,
+        "links": [
+          "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+        ]
+      },
+      "video_urls": [
+        "https://www.youtube.com/watch?v=CNV4v03FgmY",
+        "https://www.youtube.com/watch?v=WK8x0J2NVrs"
+      ],
+      "x_urls": [
+        "https://x.com/i/status/2126584411420271035"
+      ],
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-skyline-location/",
+        "https://www.gtaboss.gg/gta-6/vehicles/annis-drifter-elegy",
+        "https://game8.co/games/GTA-6/archives/648589",
+        "https://heistbook.com/guides/gta-6-free-early-supercars/",
+        "https://game-checklists.com/gta6/standout-vehicles-checklist/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "free-roam",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "GTA Scoop: guides list no chapter, character or time requirement; Slim Jim and Moses come with Chapter 2.",
+      "requirement_sources": [
+        "https://gtascoop.com/guides/gta-6-skyline-location/"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": "Tracker: one X post says remove the tracker at a Pay 'n' Spray; another says no Key Cloner/alarm needed; Heistbook lists it as 'unlocked'. Game8/Fextralife call it 'Gellhorn International Raceway' garage consistently.",
+      "notes": "Heistbook lists it as 'Annis '90 Elegy' at Gellhorn Raceway (~$14,000).",
+      "embed_video_id": "CNV4v03FgmY"
+    }
+  ]
+}

@@ -38,9 +38,20 @@ Update runs happen on **Monday, Wednesday, and Friday**, America/New_York. Skip 
 
    Badge text, copied from the ledger and not invented: `free-roam` is always the muted label `Free roam` (do not print the chapter on that badge; the legend already says free roam opens after the Chapter 1 mission Gone Fishing). Any other type is the prominent badge. Join a chapter and a mission with ` · `. Drop a trailing ` (disputed)` from the chapter on the badge only; the JSON keeps it, and the disputed marker carries `requirement_dispute`. Two badges are fixed display text and must not be rewritten to the raw chapter: `low-point-nipper-38` is `Chapter 2+ (Lucia)`, and `internal-affairs-ff-sr` is `After the UFO sniper easter egg (Chapter 1)`.
 7. Add new news to `data/news.json` and `news.html`, newest first, each with source links. Official items go under "Official and platform news", community finds under "Community discoveries". Update the "Right now" box on `index.html` and the release status on `news.html` if the patch or platform status changed.
-8. On every run, even when nothing else changed, set `data/meta.json` `last_updated` to the run time in ISO 8601 with an Eastern offset, for example `2026-12-17T08:05:00-05:00`. Write the same moment into every page as plain text: `Last updated: Wednesday, Dec 17, 2026, 8:05 AM ET` (the hero pill and the footer on all three pages, plus `README.md`).
+8. On every run, even when nothing else changed, set `data/meta.json` `last_updated` to the run time in ISO 8601 with an Eastern offset, for example `2026-12-17T08:05:00-05:00`. Write the same moment into every page as plain text: `Last updated: Wednesday, Dec 17, 2026, 8:05 AM ET` (the hero pill and the footer on every page, plus `README.md`).
 9. Check before committing: every internal link is relative, every `<iframe>` is `youtube-nocookie.com/embed/<ID>` with an ID that passed the oEmbed check, and the JSON files parse.
 10. Commit with a short message that names the date and the change, for example `2026-12-17: added 3 weapons (Shotguns), patch 1.004 notes`. For runs with no content change: `2026-12-17: Refresh timestamp, no new findings`.
+
+## Cars
+
+Standout vehicles live in `data/cars.json` and `rare-cars.html`. `data/cars-backlog.json` holds named cars that are not written up yet. Follow the same accuracy rules as weapons: do not invent a car, location, step, video ID, mission name, or X post URL.
+
+1. Read `data/cars.json` and `data/cars-backlog.json` before adding anything. Never change an existing car `id`. Found-progress for cars is `localStorage` key `leonida-files.cars.found.v1`. Guns stay on `leonida-files.found.v1`. Renaming an id wipes that car's checkmark and must not reuse another car's id.
+2. A new car needs every field the current entries have: `id`, `name`, `category`, `base_model`, `why_rare`, `region`, `location`, `steps`, `keep_info`, `map_ref`, `video_urls`, `x_urls`, `sources`, `verification`, `requirement_type`, `chapter`, `mission`, `unlock_note`, `requirement_sources`, `requirement_confidence`, `requirement_dispute`, `notes`, `embed_video_id`, `first_documented`, `last_verified`. `requirement_type` is `free-roam`, `chapter`, `mission`, `chapter+mission`, or `unknown`. Use `null` when a chapter or mission is not named.
+3. Mirror the car into `rare-cars.html` inside its category section. Copy an existing `<article class="weapon" id="<id>">` block, including the checkbox. `data-weapon-id` is the car id. The page script is `<script src="assets/tracker.js" data-store="cars"></script>`. Do not hardcode found counts.
+4. Badge text comes from the ledger. `free-roam` is the muted label `Free roam`. `unknown` is the muted label `Requirement unknown`. Any other type is the prominent badge: chapter and mission joined with ` · ` when both exist. If `requirement_dispute` is set, add the disputed marker and put `<p class="dispute-pop">` as the last child of the card `<header>`.
+5. Flag a card only when the write-up says so: `Missable` when the text says missable, `Can't register` when it says the car cannot be registered, and `GTA+ only` for the Venturas BLVD Elegy (the GTA+ membership car). Do not add those flags from a guess.
+6. Embed only `embed_video_id` on `youtube-nocookie.com`. Link any other given video URLs and X posts. Do not make up titles for them.
 
 ## Notify the owner
 
@@ -52,11 +63,14 @@ Tell the owner about significant new findings: a new official patch, a PC announ
 | --- | --- |
 | `index.html` | Home page: hero, release status, latest news, links. |
 | `rare-guns.html` | The weapon guide, one section per category. Each card's checkbox `data-weapon-id` is the ledger id. |
+| `rare-cars.html` | The standout-vehicle guide, same card pattern as the guns page. Checkbox `data-weapon-id` is the car id. |
 | `news.html` | Dated news and community discoveries. |
-| `assets/style.css` | Shared dark theme, including the found-state and progress-bar styles. |
-| `assets/tracker.js` | Rare-guns progress. Reads and writes `localStorage` key `leonida-files.found.v1` (object of ledger id → `true`). Totals come from the cards on the page. |
+| `assets/style.css` | Shared dark theme, including the found-state, progress-bar, and requirement-badge styles. |
+| `assets/tracker.js` | Found-progress for guns and cars. Guns use `leonida-files.found.v1`. Cars use `leonida-files.cars.found.v1` because `rare-cars.html` sets `data-store="cars"`. Totals come from the cards on the page. |
 | `assets/hero.svg`, `assets/favicon.svg` | Self-made art. |
 | `data/weapons.json` | Ledger, the dedupe memory, including each weapon's requirement fields. |
+| `data/cars.json` | Standout-vehicle ledger. Same role as `weapons.json`. |
+| `data/cars-backlog.json` | Named but not yet documented cars. |
 | `data/news.json` | News items. |
 | `data/backlog.json` | Named but not yet documented weapons. |
 | `data/meta.json` | Timestamp and release/patch status. |
