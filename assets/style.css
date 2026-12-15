@@ -47,5 +47,34 @@ details.src{margin-top:12px;font-size:.88rem;color:var(--muted)}details.src summ
 .legend{display:grid;gap:8px}.legend p{margin:0}
 .tracked{columns:2 220px;font-size:.95rem;color:#e3d8f7}
 footer.site{border-top:1px solid var(--line);background:rgba(7,4,15,.95);padding:22px 0;color:var(--muted);font-size:.85rem}
-@media(max-width:640px){.facts div{grid-template-columns:1fr;gap:2px}nav a{margin-left:12px}.hero{padding:56px 0 44px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile{transition:none}}
+.tracker{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:16px 18px;margin:4px 0 18px;box-shadow:0 0 0 1px rgba(138,63,252,.15)}
+.tracker-count{margin:0 0 10px;font:800 1.35rem/1.2 system-ui,sans-serif;letter-spacing:.04em}
+.tracker-note{margin:10px 0 0;color:var(--warn);font-size:.9rem}
+.tracker-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+.meter{display:block;height:12px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid var(--line);overflow:hidden}
+.meter-fill{display:block;height:100%;width:0;border-radius:inherit;background:linear-gradient(90deg,var(--orange),var(--pink),var(--purple));transition:width .2s ease}
+.section-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 18px;margin:36px 0 14px}
+.section-head h2{margin:0;flex:1 1 auto}
+.cat-progress{display:flex;align-items:center;gap:10px;margin:0;flex:1 1 240px;justify-content:flex-end;color:var(--muted);font-weight:700;font-size:.92rem}
+.cat-progress .count{white-space:nowrap}
+.cat-progress .meter{flex:1 1 120px;max-width:220px;height:8px}
+.weapon{position:relative}
+.weapon-title{display:flex;flex-wrap:wrap;gap:10px;align-items:center;flex:1;min-width:0}
+.weapon>header{position:relative;z-index:2}
+.found-toggle,.hide-found,#reset-progress{min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;font:800 .85rem/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.found-toggle{padding:8px 14px;border:1px solid var(--cyan);color:var(--cyan);background:rgba(7,4,15,.55);user-select:none}
+.found-toggle input,.hide-found input{width:22px;height:22px;margin:0;accent-color:var(--pink);flex:0 0 auto}
+.found-toggle:focus-within,.hide-found:focus-within,#reset-progress:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.found-on{display:none}
+.hide-found{padding:8px 14px;border:1px solid var(--line);color:var(--text);background:rgba(7,4,15,.45);user-select:none}
+#reset-progress{padding:8px 16px;border:1px solid var(--bad);color:var(--bad);background:transparent}
+#reset-progress:hover{background:rgba(255,93,115,.12)}
+.weapon.is-found,.weapon:has(.found-check:checked){border-color:rgba(59,227,154,.55);box-shadow:inset 0 0 0 1px rgba(59,227,154,.28),0 10px 30px rgba(0,0,0,.45)}
+.weapon.is-found .weapon-title,.weapon:has(.found-check:checked) .weapon-title,.weapon.is-found>:not(header),.weapon:has(.found-check:checked)>:not(header){opacity:.45}
+.weapon.is-found .found-toggle,.weapon:has(.found-check:checked) .found-toggle{border-color:var(--ok);color:var(--ok);background:rgba(59,227,154,.12);opacity:1}
+.weapon.is-found .found-off,.weapon:has(.found-check:checked) .found-off{display:none}
+.weapon.is-found .found-on,.weapon:has(.found-check:checked) .found-on{display:inline}
+.weapon.is-found::after,.weapon:has(.found-check:checked)::after{content:"FOUND";position:absolute;top:58%;left:50%;transform:translate(-50%,-50%) rotate(-8deg);z-index:1;pointer-events:none;font:900 clamp(2rem,8vw,3.2rem)/1 Impact,"Arial Black",system-ui,sans-serif;letter-spacing:.18em;color:var(--ok);border:4px solid var(--ok);border-radius:10px;padding:.12em .28em;text-shadow:0 0 16px rgba(59,227,154,.55);background:rgba(7,4,15,.28)}
+body:has(#hide-found:checked) .weapon.is-found,body:has(#hide-found:checked) .weapon:has(.found-check:checked){display:none}
+@media(max-width:640px){.facts div{grid-template-columns:1fr;gap:2px}nav a{margin-left:12px}.hero{padding:56px 0 44px}.found-toggle{width:100%}.cat-progress{justify-content:flex-start}.section-head h2{flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile{transition:none}.meter-fill{transition:none}}
