@@ -1,0 +1,1497 @@
+{
+  "schema": "gta6-loot-ledger/1",
+  "generated": "2026-12-15",
+  "generated_for": "rare-loot.html – top 5 per category; research only",
+  "term_note": "Community terms: Luxury Watches (34), Key Valuables / fenceable jewelry, Collectible Cards (480), hidden stashes & safes, Big Bank vaults (8).",
+  "verification_values": {
+    "confirmed": "2+ independent sources agree on location/method",
+    "community_reported": "single source, or sources materially disagree",
+    "unverified": "named only"
+  },
+  "requirement_scheme": {
+    "free-roam": "no chapter/mission gate stated by sources",
+    "chapter": "gated to a chapter only",
+    "chapter+mission": "gated by a named mission and chapter",
+    "unknown": "sources do not say"
+  },
+  "video_note": "All video IDs returned HTTP 200 from YouTube oEmbed (embeddable) with titles naming the item (vault roundups are noted); content not watched. X posts were all confirmed to exist via getPostsByIds. Items with no video/X post have empty arrays.",
+  "roundup_videos": {
+    "watches": [
+      "https://www.youtube.com/watch?v=sA206xi6EoA",
+      "https://www.youtube.com/watch?v=jFBYIzSsMU8"
+    ]
+  },
+  "values_note": "Watches cannot be sold. Vault values are per-run ranges of marked bills, which need a fence (Yasmani) to cash in.",
+  "categories": [
+    {
+      "id": "watches",
+      "name": "Luxury Watches",
+      "blurb": "34 wearable luxury watches – cannot be sold, so 'rare' means hardest, most hidden or missable (KeenGamer/OutputLag/GTA Guide).",
+      "total_in_game": 34,
+      "count_documented": 5
+    },
+    {
+      "id": "jewelry",
+      "name": "Jewelry & Fenceable Valuables",
+      "blurb": "Jewelry/watch pieces sold to Yasmani (Yasmani's jobs); prices from vice.city.",
+      "total_in_game": null,
+      "count_documented": 5
+    },
+    {
+      "id": "cards",
+      "name": "Collectible Cards",
+      "blurb": "480 cards in 18 decks; gold cards are the valuable ones, sold at pawn shops (Chapter 2+).",
+      "total_in_game": 480,
+      "count_documented": 5
+    },
+    {
+      "id": "cash",
+      "name": "Cash Stashes & Safes",
+      "blurb": "Hidden cash/marked-bills stashes and safes in the open world.",
+      "total_in_game": null,
+      "count_documented": 5
+    },
+    {
+      "id": "vaults",
+      "name": "Vault & Heist Scores",
+      "blurb": "The 8 big-bank vaults – highest payouts in the game (Chapter 4 end).",
+      "total_in_game": 8,
+      "count_documented": 5
+    }
+  ],
+  "items": [
+    {
+      "id": "crowex-octane-kaleidoscope",
+      "name": "Crowex Octane 'Kaleidoscope' (Gold & Sapphire)",
+      "category": "watches",
+      "why_rare": "Jason's rainbow-bezel showpiece – the 'Rolex Daytona Rainbow' of Leonida, sitting freely in a mansion bedroom; community's most-shared watch.",
+      "region": "Vice City – Casanova Island",
+      "location": "Waterfront mansion on Casanova Island near the Rialto Causeway; upstairs bedroom, on the round table by the red chair / balcony.",
+      "steps": [
+        "Head to the waterfront mansion on Casanova Island, next to the Rialto Causeway.",
+        "Get inside and go upstairs to the bedroom.",
+        "Pick up the watch from the round table beside the red chair / balcony doors.",
+        "Wear it from the wardrobe (Jason)."
+      ],
+      "value": {
+        "amount": null,
+        "text": "No sale value: luxury watches are wearable collectibles and cannot be sold (OutputLag, KeenGamer, GTA Guide). Collecting all 34 unlocks accessories, two time-control cheats and 100% progress.",
+        "source": [
+          "https://outputlag.com/guides/gta-6-luxury-watches/",
+          "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/"
+        ]
+      },
+      "sell_info": "Cannot be sold – wearable collectible only.",
+      "map_ref": {
+        "region": "Vice City – Casanova Island",
+        "landmark": "Waterfront mansion beside the Rialto Causeway",
+        "coordinates": null,
+        "links": [
+          "https://www.gtabase.com/gta-6/map/?feature=luxury-watch"
+        ]
+      },
+      "sources": [
+        "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/",
+        "https://thegameswiki.com/gta6/wiki/luxury-watches",
+        "https://gta.guide/gta-6/guides/luxury-watches",
+        "https://outputlag.com/guides/gta-6-luxury-watches/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "free-roam",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "No chapter or mission gate in KeenGamer, The Games Wiki or GTA Guide; it is a Jason watch.",
+      "requirement_sources": [
+        "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/",
+        "https://thegameswiki.com/gta6/wiki/luxury-watches"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": null,
+      "notes": "Possible to miss if you die on the way out of a hideout (KeenGamer). Several X posts quote 'real-life' values of $400K–$500K for the Daytona it is modelled on – that is a real-world figure, not an in-game price.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [
+        "https://www.youtube.com/watch?v=aJiFBf3-AEI",
+        "https://www.youtube.com/watch?v=62ORzda7Yh0"
+      ],
+      "embed_video_id": "aJiFBf3-AEI",
+      "x_urls": [
+        "https://x.com/i/status/2127404406685487165",
+        "https://x.com/i/status/2130248796428763185"
+      ]
+    },
+    {
+      "id": "ark-royal-belpoint-yacht",
+      "name": "B&G Ark Royal Ashore (Steel Blue / Navy) – the 'yacht watch'",
+      "category": "watches",
+      "why_rare": "Hidden in a capsized yacht that needs a boat or jet ski; community calls it the '$2 million yacht watch' (but it cannot be sold).",
+      "region": "Leonida Keys / west of Capri – Belpoint Island",
+      "location": "Capsized Belpoint Yacht on the southern hooked peninsula of Belpoint Island; flooded cabin safe beside the painting.",
+      "steps": [
+        "Take a boat or jet ski to Belpoint Island and find the capsized yacht on the southern hooked peninsula.",
+        "Enter from the rear and make your way into the flooded cabin.",
+        "Move to the safe beside the painting; the code is written behind the painting: 731997.",
+        "Open the safe and take the B&G Ark Royal Ashore (plus cash reported by X posts)."
+      ],
+      "value": {
+        "amount": null,
+        "text": "Cannot be sold. KeenGamer says it is nicknamed the '$2 million yacht watch' but cannot be sold for that; some X posts claim it is worth $2,000,000.",
+        "source": [
+          "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/"
+        ]
+      },
+      "sell_info": "Cannot be sold – wearable collectible only.",
+      "map_ref": {
+        "region": "Leonida Keys – Belpoint Island",
+        "landmark": "Capsized Belpoint Yacht",
+        "coordinates": null,
+        "links": [
+          "https://www.gtabase.com/gta-6/map/?feature=luxury-watch"
+        ]
+      },
+      "sources": [
+        "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/",
+        "https://gta.guide/gta-6/guides/luxury-watches",
+        "https://thegameswiki.com/gta6/wiki/luxury-watches"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "free-roam",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "Only needs a boat or jet ski; no chapter or mission gate stated.",
+      "requirement_sources": [
+        "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/",
+        "https://gta.guide/gta-6/guides/luxury-watches"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": "Value: X posts say '$2,000,000 watch'; KeenGamer says it cannot be sold for that.",
+      "notes": "Safe code 731997 reported by KeenGamer, GTA Guide and X posts.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [
+        "https://www.youtube.com/watch?v=ZKByQhpIFxQ"
+      ],
+      "embed_video_id": "ZKByQhpIFxQ",
+      "x_urls": [
+        "https://x.com/i/status/2130561836386746727",
+        "https://x.com/i/status/2130735480010412120"
+      ]
+    },
+    {
+      "id": "novak-laurent-millport-container",
+      "name": "Novak Laurent Haute Grandeur (Platinum & Lacquered Blue)",
+      "category": "watches",
+      "why_rare": "Locked inside a stacked yellow SCOOP container – needs a Cut-Off Tool and a vehicle-stacking puzzle.",
+      "region": "Lummox County – Millport",
+      "location": "Container yard north-east of Millport near Tallaloko Lake Road / US-28; elevated yellow SCOOP container.",
+      "steps": [
+        "Complete Chapter 3's 'Meet the Heders' to get the Cut-Off Tool.",
+        "Go to the container yard north-east of Millport (near Tallaloko Lake Road / US-28).",
+        "Use the HVY Telehandler to lift a vehicle onto the brown container.",
+        "Detach the trailer from the Cartright Hauler and park the truck to use as a climbing platform.",
+        "Climb to the blue container, then onto the yellow SCOOP container.",
+        "Cut the lock off with the Cut-Off Tool and take the watch (Jason's wardrobe)."
+      ],
+      "value": {
+        "amount": null,
+        "text": "No sale value: luxury watches are wearable collectibles and cannot be sold (OutputLag, KeenGamer, GTA Guide). Collecting all 34 unlocks accessories, two time-control cheats and 100% progress.",
+        "source": [
+          "https://outputlag.com/guides/gta-6-luxury-watches/",
+          "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/"
+        ]
+      },
+      "sell_info": "Cannot be sold.",
+      "map_ref": {
+        "region": "Lummox County – Millport",
+        "landmark": "Container yard by Tallaloko Lake Road / US-28",
+        "coordinates": null,
+        "links": [
+          "https://www.gtabase.com/gta-6/map/?feature=luxury-watch"
+        ]
+      },
+      "sources": [
+        "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/",
+        "https://gta.guide/gta-6/guides/luxury-watches",
+        "https://thegameswiki.com/gta6/wiki/luxury-watches"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 3",
+      "mission": "Meet the Heders (Cut-Off Tool)",
+      "unlock_note": "The Cut-Off Tool is unlocked in 'Meet the Heders' (KeenGamer).",
+      "requirement_sources": [
+        "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": null,
+      "notes": "X posts show other yellow containers in the same yard with different rewards (e.g. a Dodge Challenger-style car).",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [],
+      "embed_video_id": null,
+      "x_urls": [
+        "https://x.com/i/status/2127978841268482393",
+        "https://x.com/i/status/2131541289862848676"
+      ]
+    },
+    {
+      "id": "ark-royal-quantum-vr-gamer",
+      "name": "B&G Ark Royal Quantum (Titanium & Gray) – VR gamer's safe",
+      "category": "watches",
+      "why_rare": "Only exists when the VR gamer NPC is home; the house is random and players report he often doesn't appear (last watch for 34/34).",
+      "region": "Leonida Keys / Ambrosia / Capri (houses vary by source)",
+      "location": "Small safe in the VR gamer's house near the bathroom, in the adjoining hallway. Sources list houses at Key Lento Marina / north-west of Manatee's Rest, Reservoir St in east Ambrosia, and Capri.",
+      "steps": [
+        "Find a house where the VR gamer is home (the safe and watch only exist when he is).",
+        "If other occupants (e.g. an elderly couple) are there, leave the area or sleep, then return.",
+        "Enter the adjoining hallway and find the small safe near the bathroom.",
+        "Crack the safe and take the Quantum (Lucia's watch)."
+      ],
+      "value": {
+        "amount": null,
+        "text": "No sale value: luxury watches are wearable collectibles and cannot be sold (OutputLag, KeenGamer, GTA Guide). Collecting all 34 unlocks accessories, two time-control cheats and 100% progress.",
+        "source": [
+          "https://outputlag.com/guides/gta-6-luxury-watches/",
+          "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/"
+        ]
+      },
+      "sell_info": "Cannot be sold.",
+      "map_ref": {
+        "region": "Leonida Keys / Ambrosia / Capri",
+        "landmark": "VR gamer's house (location varies per source)",
+        "coordinates": null,
+        "links": [
+          "https://www.gtabase.com/gta-6/map/?feature=luxury-watch"
+        ]
+      },
+      "sources": [
+        "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/",
+        "https://outputlag.com/guides/gta-6-luxury-watches/",
+        "https://gta.guide/gta-6/guides/luxury-watches"
+      ],
+      "verification": "community-reported",
+      "requirement_type": "unknown",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "Sources do not state a chapter; Lucia's watches show in the wardrobe only once she is playable (Chapter 2).",
+      "requirement_sources": [
+        "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/",
+        "https://outputlag.com/guides/gta-6-luxury-watches/"
+      ],
+      "requirement_confidence": "low",
+      "requirement_dispute": "House location: KeenGamer lists Key Lento / Ambrosia / Capri addresses, OutputLag says Capri, the Keys and Ambrosia – sources do not agree on a single house.",
+      "notes": "Reported as hard to trigger: players on X say the elderly couple appears instead of the VR gamer. Save before sleeping/returning.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [],
+      "embed_video_id": null,
+      "x_urls": [
+        "https://x.com/i/status/2127435107925479856"
+      ]
+    },
+    {
+      "id": "novak-laurent-gene",
+      "name": "Novak Laurent Haute Grandeur (Platinum & Lacquered Red) – 'Naked Gene'",
+      "category": "watches",
+      "why_rare": "Locked behind a random night-time encounter; you must pick the right dialogue ('Cover for Gene') or you miss it.",
+      "region": "Vice City – Ocean Beach",
+      "location": "Gene's house in Ocean Beach (watch on a round table on the back balcony per OutputLag).",
+      "steps": [
+        "Make a manual save first.",
+        "Explore Ocean Beach in the evening / after midnight until you find the naked man, Gene.",
+        "Agree to drive him home and escape the hostile pursuing vehicle.",
+        "When his wife questions him, choose the 'Cover for Gene' dialogue.",
+        "Grab the watch from the round table on the back balcony (OutputLag)."
+      ],
+      "value": {
+        "amount": null,
+        "text": "No sale value: luxury watches are wearable collectibles and cannot be sold (OutputLag, KeenGamer, GTA Guide). Collecting all 34 unlocks accessories, two time-control cheats and 100% progress.",
+        "source": [
+          "https://outputlag.com/guides/gta-6-luxury-watches/",
+          "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/"
+        ]
+      },
+      "sell_info": "Cannot be sold.",
+      "map_ref": {
+        "region": "Vice City – Ocean Beach",
+        "landmark": "Gene's house (random encounter)",
+        "coordinates": null,
+        "links": [
+          "https://www.gtabase.com/gta-6/map/?feature=luxury-watch"
+        ]
+      },
+      "sources": [
+        "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/",
+        "https://outputlag.com/guides/gta-6-luxury-watches/",
+        "https://gta.guide/gta-6/guides/luxury-watches"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "unknown",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "Random encounter; sources do not state a chapter or mission.",
+      "requirement_sources": [
+        "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/",
+        "https://outputlag.com/guides/gta-6-luxury-watches/"
+      ],
+      "requirement_confidence": "low",
+      "requirement_dispute": null,
+      "notes": "Lucia's watch (wearable once she is playable in Chapter 2).",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [],
+      "embed_video_id": null,
+      "x_urls": []
+    },
+    {
+      "id": "fuego-necklace",
+      "name": "Fuego Necklace",
+      "category": "jewelry",
+      "why_rare": "Top-priced jewelry piece Yasmani buys (up to $35,000); lives in the ICEGEM back safe, only available on a Lucia job.",
+      "region": "Vice City – Downtown / East Royale",
+      "location": "ICEGEM Diamonds & Watches, East Royale (G. Gemstone Plaza), Downtown Vice City – back-room safe (some maps place it in Shoreline).",
+      "steps": [
+        "Buy the matching tip from Yasmani (Vape & Smoke Shop, Little Cuba).",
+        "Play as Lucia and head to ICEGEM Diamonds & Watches on East Royale.",
+        "Enter the back office and open the safe; reported code 2532 (from an in-game text: 'Lucky number 2532').",
+        "Take the Fuego Necklace; other valuables in the store can also be grabbed.",
+        "Sell it to Yasmani in person."
+      ],
+      "value": {
+        "amount": 35000,
+        "text": "vice.city lists $10,000–$35,000; Victory GTA 6 Wiki says the job pays $35,000.",
+        "source": [
+          "https://vice.city/items/valuable/",
+          "https://gta.mtwildwood.net/items/fuego-necklace/"
+        ]
+      },
+      "sell_info": "Fence: Yasmani only (in person, instant BuckMe payment).",
+      "map_ref": {
+        "region": "Vice City – Downtown / East Royale",
+        "landmark": "ICEGEM Diamonds & Watches",
+        "coordinates": null,
+        "links": [
+          "https://leonidahub.org/en/guides/heists/list/jewelry-store-icegem-diamonds-watches"
+        ]
+      },
+      "sources": [
+        "https://vice.city/items/valuable/",
+        "https://gta.mtwildwood.net/items/fuego-necklace/",
+        "https://leonidahub.org/en/guides/heists/list/jewelry-store-icegem-diamonds-watches",
+        "https://www.vicecityhustle.com/guides/gta-6-yasmanis-jewelry-jobs"
+      ],
+      "verification": "community-reported",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 4",
+      "mission": "Yasmani's Fuego Necklace tip (after 'Boobie Time' and the Jewelry Jobs)",
+      "unlock_note": "Reported as a Chapter 4 Lucia job after the Yasmani tip is bought (MetaForge-based reports).",
+      "requirement_sources": [
+        "https://gta.mtwildwood.net/items/fuego-necklace/",
+        "https://leonidahub.org/en/guides/heists/list/jewelry-store-icegem-diamonds-watches"
+      ],
+      "requirement_confidence": "low",
+      "requirement_dispute": "Leonida Hub says the store becomes available 'halfway through Chapter 3' and calls the safe code 'still unconfirmed'; other sources say Chapter 4 and code 2532.",
+      "notes": "Value range and chapter vary by source.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [],
+      "embed_video_id": null,
+      "x_urls": []
+    },
+    {
+      "id": "crowex-watch-yasmani",
+      "name": "Crowex Watch (Yasmani's Watch Job)",
+      "category": "jewelry",
+      "why_rare": "One of the best-paying Yasmani pieces ($28,000), hidden in a random jewelry store safe.",
+      "region": "Vice City – Decor District",
+      "location": "One of three Decor District jewelers: Blanc & Giroux (safe 1632), Covgari (0502) or Roval Jewelry (7256). Which store has the watch is random and can change on reload.",
+      "steps": [
+        "Buy Yasmani's tip for the watch job.",
+        "Visit the Decor District jewelers and open each safe (codes: Blanc & Giroux 1632, Covgari 0502, Roval 7256).",
+        "Find the Crowex Watch in the store that has it (random).",
+        "Bring it to Yasmani in person and sell it to him (he is the only buyer)."
+      ],
+      "value": {
+        "amount": 28000,
+        "text": "$28,000 (vice.city); watch-job sale only through Yasmani.",
+        "source": [
+          "https://vice.city/items/valuable/",
+          "https://gamerant.com/gta-6-crowex-watch-yasmani-how-steal-blanc-giroux-roval-jewelry-covgari/"
+        ]
+      },
+      "sell_info": "Fence: Yasmani only (in person).",
+      "map_ref": {
+        "region": "Vice City – Decor District",
+        "landmark": "Blanc & Giroux / Covgari / Roval Jewelry",
+        "coordinates": null,
+        "links": []
+      },
+      "sources": [
+        "https://gamerant.com/gta-6-crowex-watch-yasmani-how-steal-blanc-giroux-roval-jewelry-covgari/",
+        "https://www.gtaboom.com/gta-6-steal-the-crowex-watch-yasmani-robbery-acd4",
+        "https://gta6.house/library/activities/yasmanis-watch-job",
+        "https://vice.city/items/valuable/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 3+ (exact chapter not stated)",
+      "mission": "Yasmani's Watch Job (after 'Boobie Time' / Jewelry Jobs)",
+      "unlock_note": "Yasmani is unlocked by 'Boobie Time' (Chapter 3); the watch job comes later in his storyline.",
+      "requirement_sources": [
+        "https://thegameswiki.com/gta6/wiki/yasmanis-jewelry-jobs",
+        "https://gamerant.com/gta-6-crowex-watch-yasmani-how-steal-blanc-giroux-roval-jewelry-covgari/"
+      ],
+      "requirement_confidence": "low",
+      "requirement_dispute": "Sources say it comes after the Jewelry Jobs but give no exact chapter.",
+      "notes": "Tip: you need the Snap Gun from the Jewelry Jobs for some safes (Rococo Rich door). Safe codes are reported as fixed for the three stores, but the watch store is random.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [],
+      "embed_video_id": null,
+      "x_urls": []
+    },
+    {
+      "id": "novak-watch-rococo-rich",
+      "name": "Novak Watch (Rococo Rich)",
+      "category": "jewelry",
+      "why_rare": "Yasmani's second watch job, $23,500, locked in a back-room safe.",
+      "region": "Vice City – Ocean Beach",
+      "location": "Rococo Rich jewelry store, Ocean Beach – back-room safe, code 5853; a Snap Gun opens the 'Staff Only' door.",
+      "steps": [
+        "Buy Yasmani's tip for the watch job.",
+        "Go to Rococo Rich in Ocean Beach.",
+        "Use the Snap Gun on the 'Staff Only' door to reach the back room.",
+        "Open the safe with 5853 and take the Novak Watch.",
+        "Sell it to Yasmani in person."
+      ],
+      "value": {
+        "amount": 23500,
+        "text": "$23,500 (vice.city; OutputLag: 'around $23,500').",
+        "source": [
+          "https://vice.city/items/valuable/",
+          "https://outputlag.com/guides/gta-6-luxury-watches/"
+        ]
+      },
+      "sell_info": "Fence: Yasmani only.",
+      "map_ref": {
+        "region": "Vice City – Ocean Beach",
+        "landmark": "Rococo Rich",
+        "coordinates": null,
+        "links": [
+          "https://vicecitypedia.com/en/cheats/safe-codes/rococo/"
+        ]
+      },
+      "sources": [
+        "https://outputlag.com/guides/gta-6-luxury-watches/",
+        "https://gta6.house/library/activities/yasmanis-watch-job",
+        "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/",
+        "https://vicecitypedia.com/en/cheats/safe-codes/rococo/",
+        "https://vice.city/items/valuable/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 4",
+      "mission": "Yasmani's Watch Job (after the Chapter 3 Jewelry Jobs)",
+      "unlock_note": "vicecitypedia: unlocks in Chapter 4 after completing Yasmani's Chapter 3 Jewelry Jobs.",
+      "requirement_sources": [
+        "https://vicecitypedia.com/en/cheats/safe-codes/rococo/",
+        "https://thegameswiki.com/gta6/wiki/yasmanis-jewelry-jobs"
+      ],
+      "requirement_confidence": "low",
+      "requirement_dispute": "Only one source gives an explicit chapter.",
+      "notes": "Snap Gun is the reward for the Jewelry Jobs.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [
+        "https://www.youtube.com/watch?v=C71GuboZ3RA"
+      ],
+      "embed_video_id": "C71GuboZ3RA",
+      "x_urls": [
+        "https://x.com/i/status/2130762722119750139"
+      ]
+    },
+    {
+      "id": "covgari-plate-chain",
+      "name": "Covgari Plate Chain",
+      "category": "jewelry",
+      "why_rare": "Yasmani's Chapter 3 stolen-jewelry job; $20,000 for a single chain.",
+      "region": "Vice City – Shoreline Market",
+      "location": "Randomly in the safe of either All That Glitters or Peacock jewelry store in the Shoreline Market area.",
+      "steps": [
+        "Unlock Yasmani via 'Boobie Time' and buy the chain tip at his Vape & Smoke Shop in Little Cuba.",
+        "Visit All That Glitters and Peacock in Shoreline Market and open the safes.",
+        "Take the Covgari Plate Chain from whichever store has it.",
+        "Deliver it to Yasmani in person."
+      ],
+      "value": {
+        "amount": 20000,
+        "text": "$20,000 (vice.city, wikily).",
+        "source": [
+          "https://vice.city/items/valuable/",
+          "https://wikily.gg/gta-6/where-to-sell"
+        ]
+      },
+      "sell_info": "Fence: Yasmani only (in person at his smoke shop).",
+      "map_ref": {
+        "region": "Vice City – Shoreline Market",
+        "landmark": "All That Glitters / Peacock",
+        "coordinates": null,
+        "links": []
+      },
+      "sources": [
+        "https://gta.mtwildwood.net/robberies/steal-the-covgari-plate-chain/",
+        "https://gamerant.com/gta-6-crowex-watch-yasmani-how-steal-blanc-giroux-roval-jewelry-covgari/",
+        "https://vice.city/items/valuable/",
+        "https://wikily.gg/gta-6/where-to-sell",
+        "https://lootmapped.com/gta-6/story/characters/yasmani/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 3",
+      "mission": "Boobie Time (unlocks Yasmani) → Yasmani's Jewelry Jobs",
+      "unlock_note": "Four sources place Yasmani's Jewelry Jobs in Chapter 3 after 'Boobie Time'.",
+      "requirement_sources": [
+        "https://thegameswiki.com/gta6/wiki/yasmanis-jewelry-jobs",
+        "https://www.vicecityhustle.com/guides/gta-6-yasmanis-jewelry-jobs",
+        "https://lootmapped.com/gta-6/story/characters/yasmani/"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": null,
+      "notes": "Reward for the three requested pieces: Snap Gun + $20,000 (separate from the sale price).",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [
+        "https://www.youtube.com/watch?v=0Jit_oqp66A"
+      ],
+      "embed_video_id": "0Jit_oqp66A",
+      "x_urls": []
+    },
+    {
+      "id": "vangelico-ring",
+      "name": "Vangelico Ring",
+      "category": "jewelry",
+      "why_rare": "Later Yasmani tip job; ring is always in the second store checked.",
+      "region": "Vice City – Waning Sands (Evergreen Mall)",
+      "location": "Skala Diamonds safe (code 2407), Evergreen Mall; the other store, Kowalski (safe 1282), is the decoy.",
+      "steps": [
+        "Buy Yasmani's Vangelico Ring tip after finishing the Jewelry Jobs.",
+        "Go to Evergreen Mall, Waning Sands.",
+        "Open the safe at Skala Diamonds with 2407 and Kowalski with 1282; the ring is in the second store searched.",
+        "Sell it to Yasmani."
+      ],
+      "value": {
+        "amount": 18500,
+        "text": "$18,500 (vice.city).",
+        "source": [
+          "https://vice.city/items/valuable/",
+          "https://gamerant.com/gta-6-how-steal-vangelico-ring-steal-kowalski-skala-diamonds/"
+        ]
+      },
+      "sell_info": "Fence: Yasmani only.",
+      "map_ref": {
+        "region": "Vice City – Waning Sands",
+        "landmark": "Evergreen Mall – Skala Diamonds / Kowalski",
+        "coordinates": null,
+        "links": []
+      },
+      "sources": [
+        "https://gamerant.com/gta-6-how-steal-vangelico-ring-steal-kowalski-skala-diamonds/",
+        "https://gta6.house/guides/gta-6-vangelico-ring-yasmani",
+        "https://www.vicecityhustle.com/guides/gta-6-yasmanis-jewelry-jobs",
+        "https://vice.city/items/valuable/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 3+",
+      "mission": "After Yasmani's Jewelry Jobs",
+      "unlock_note": "Becomes available after the Jewelry Jobs; no source gives a more specific trigger.",
+      "requirement_sources": [
+        "https://www.vicecityhustle.com/guides/gta-6-yasmanis-jewelry-jobs",
+        "https://thegameswiki.com/gta6/wiki/yasmanis-jewelry-jobs"
+      ],
+      "requirement_confidence": "low",
+      "requirement_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [
+        "https://www.youtube.com/watch?v=KEprRKmteuQ",
+        "https://www.youtube.com/watch?v=0Jit_oqp66A"
+      ],
+      "embed_video_id": "KEprRKmteuQ",
+      "x_urls": []
+    },
+    {
+      "id": "leroy-rook-gold-card",
+      "name": "Leroy Rook (Gold) – Vice City Narcos",
+      "category": "cards",
+      "why_rare": "Top-tier gold card in a house safe, worth $8,500 at a pawn shop.",
+      "region": "Leonard County – Belville",
+      "location": "Cream house on Harmony Drive, southern Belville (south-east of the Cellerica campus); safe in the bedroom closet. Community coordinates X -1193, Y 2635.",
+      "steps": [
+        "Drive to Harmony Drive in southern Belville.",
+        "Enter the cream house and go to the bedroom closet.",
+        "Open the safe and take the Gold Leroy Rook card.",
+        "Sell at a pawn shop (open from Chapter 2) or keep it for deck completion."
+      ],
+      "value": {
+        "amount": 8500,
+        "text": "$8,500 (Screenrant).",
+        "source": [
+          "https://screenrant.com/gta-6-most-valuable-trading-card-locations/"
+        ]
+      },
+      "sell_info": "Pawn shop (opens Chapter 2). Selling does not remove the card from your collection (Screenrant).",
+      "map_ref": {
+        "region": "Leonard County – Belville",
+        "landmark": "Harmony Drive house",
+        "coordinates": "X -1193, Y 2635 (community dataset)",
+        "links": [
+          "https://gtatown.com/locations/vice-city-narcos-card-leroy-rook-gold"
+        ]
+      },
+      "sources": [
+        "https://screenrant.com/gta-6-most-valuable-trading-card-locations/",
+        "https://gtatown.com/locations/vice-city-narcos-card-leroy-rook-gold",
+        "https://gtaplaybook.com/gta6/answers/collectible-cards/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "free-roam",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "No gate stated for pickup; cards sell only at pawn shops, which open in Chapter 2.",
+      "requirement_sources": [
+        "https://screenrant.com/gta-6-most-valuable-trading-card-locations/",
+        "https://gtaplaybook.com/gta6/answers/collectible-cards/"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": "Card values: Screenrant lists $8,500 for gold; gtaplaybook says coloured cards sell for 'about $100 to a couple of thousand dollars'.",
+      "notes": "A Pink Sunset Baller is in the garage. Collecting all three Leroy Rook variants nets a reported $19,300.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [],
+      "embed_video_id": null,
+      "x_urls": []
+    },
+    {
+      "id": "maleek-rivers-gold-card",
+      "name": "Maleek Rivers (Gold) – Vice City Manatees",
+      "category": "cards",
+      "why_rare": "Gold card in a hidden storage unit; $8,500 at pawn shops.",
+      "region": "Vice City – Ocean Beach (southernmost shoreline)",
+      "location": "Southernmost storage unit on the shoreline at the bottom of Ocean Beach; move the pallets with the forklift on the north-west side; safe on a filing cabinet, code 02605.",
+      "steps": [
+        "Go to the storage-unit row at the southern tip of Ocean Beach.",
+        "Use the forklift on the north-west side to move the pallets blocking the unit.",
+        "Enter the unit and open the safe on the filing cabinet with 02605.",
+        "Take the Gold card; sell at a pawn shop (Chapter 2+)."
+      ],
+      "value": {
+        "amount": 8500,
+        "text": "$8,500 (Screenrant).",
+        "source": [
+          "https://screenrant.com/gta-6-most-valuable-trading-card-locations/"
+        ]
+      },
+      "sell_info": "Pawn shop.",
+      "map_ref": {
+        "region": "Vice City – Ocean Beach",
+        "landmark": "Southern storage-unit row",
+        "coordinates": null,
+        "links": []
+      },
+      "sources": [
+        "https://screenrant.com/gta-6-most-valuable-trading-card-locations/",
+        "https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/",
+        "https://gtaplaybook.com/gta6/answers/collectible-cards/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "free-roam",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "No gate stated for pickup; selling needs a pawn shop (Chapter 2).",
+      "requirement_sources": [
+        "https://screenrant.com/gta-6-most-valuable-trading-card-locations/",
+        "https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [],
+      "embed_video_id": null,
+      "x_urls": []
+    },
+    {
+      "id": "quinton-allen-gold-card",
+      "name": "Quinton Allen (Gold) – Los Santos Panic",
+      "category": "cards",
+      "why_rare": "Gold card in an abandoned house; the safe code is painted on the outhouse roof.",
+      "region": "Kelly County – Emerald Springs",
+      "location": "Deserted Home safe, Emerald Springs; climb onto the roof and drop through the hole; code 23554 is on the outhouse roof.",
+      "steps": [
+        "Travel to the deserted home in Emerald Springs, Kelly County.",
+        "Read the code 23554 painted on the outhouse roof.",
+        "Climb on the roof and drop through the hole.",
+        "Open the safe: Gold Quinton Allen card, $541 cash, and a nearby meteorite fragment."
+      ],
+      "value": {
+        "amount": 8500,
+        "text": "$8,500 (Screenrant); safe also holds $541 cash.",
+        "source": [
+          "https://screenrant.com/gta-6-most-valuable-trading-card-locations/",
+          "https://game8.co/games/GTA-6/archives/640588"
+        ]
+      },
+      "sell_info": "Pawn shop.",
+      "map_ref": {
+        "region": "Kelly County – Emerald Springs",
+        "landmark": "Deserted Home",
+        "coordinates": null,
+        "links": [
+          "https://map.informant.gg/places/los-santos-panic-card-quinton-allen-gold"
+        ]
+      },
+      "sources": [
+        "https://game8.co/games/GTA-6/archives/640588",
+        "https://screenrant.com/gta-6-most-valuable-trading-card-locations/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "free-roam",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "No gate stated; pawn shops from Chapter 2.",
+      "requirement_sources": [
+        "https://game8.co/games/GTA-6/archives/640588",
+        "https://screenrant.com/gta-6-most-valuable-trading-card-locations/"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [],
+      "embed_video_id": null,
+      "x_urls": [
+        "https://x.com/i/status/2132902061436199066"
+      ]
+    },
+    {
+      "id": "dominic-brizzolato-gold-card",
+      "name": "Dominic Brizzolato (Gold) – Vice City Manatees",
+      "category": "cards",
+      "why_rare": "Gold card in a public attraction; $8,000.",
+      "region": "Vice City – Catalan Key",
+      "location": "Vice City Oceanarium, Catalan Key: in the shark-mouth display beneath the turtle sign.",
+      "steps": [
+        "Go to the Vice City Oceanarium on Catalan Key.",
+        "Find the shark-mouth display beneath the turtle sign.",
+        "Take the Gold card (Rosebud's 'Sisters of the Sea' visit also ends here)."
+      ],
+      "value": {
+        "amount": 8000,
+        "text": "$8,000 (Screenrant).",
+        "source": [
+          "https://screenrant.com/gta-6-most-valuable-trading-card-locations/"
+        ]
+      },
+      "sell_info": "Pawn shop.",
+      "map_ref": {
+        "region": "Vice City – Catalan Key",
+        "landmark": "Vice City Oceanarium",
+        "coordinates": null,
+        "links": [
+          "https://mappulse.gg/gta-6/collectible-cards/vice-city-manatees-card-dominic-brizzolato-gold"
+        ]
+      },
+      "sources": [
+        "https://screenrant.com/gta-6-most-valuable-trading-card-locations/",
+        "https://mappulse.gg/gta-6/collectible-cards/vice-city-manatees-card-dominic-brizzolato-gold",
+        "https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "free-roam",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "No gate stated.",
+      "requirement_sources": [
+        "https://screenrant.com/gta-6-most-valuable-trading-card-locations/",
+        "https://mappulse.gg/gta-6/collectible-cards/vice-city-manatees-card-dominic-brizzolato-gold"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [],
+      "embed_video_id": null,
+      "x_urls": []
+    },
+    {
+      "id": "quinton-allen-silver-card",
+      "name": "Quinton Allen (Silver) – Los Santos Panic",
+      "category": "cards",
+      "why_rare": "Silver card in a motel room safe; $6,000.",
+      "region": "Leonida – Northern Ambrosia",
+      "location": "Big Day Motel Room 115, northern Ambrosia (off US-35); safe code 4242, given by the man in the bathroom (Focus).",
+      "steps": [
+        "Drive to Big Day Motel in northern Ambrosia.",
+        "Go to Room 115; use Focus on the man in the bathroom to get the code.",
+        "Open the safe with 4242 and take the Silver Quinton Allen card (a Stoner K17 MCD pistol is also there)."
+      ],
+      "value": {
+        "amount": 6000,
+        "text": "$6,000 (Screenrant).",
+        "source": [
+          "https://screenrant.com/gta-6-most-valuable-trading-card-locations/"
+        ]
+      },
+      "sell_info": "Pawn shop.",
+      "map_ref": {
+        "region": "Leonida – Ambrosia",
+        "landmark": "Big Day Motel, Room 115",
+        "coordinates": null,
+        "links": []
+      },
+      "sources": [
+        "https://screenrant.com/gta-6-most-valuable-trading-card-locations/"
+      ],
+      "verification": "community-reported",
+      "requirement_type": "free-roam",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "No gate stated.",
+      "requirement_sources": [
+        "https://screenrant.com/gta-6-most-valuable-trading-card-locations/"
+      ],
+      "requirement_confidence": "low",
+      "requirement_dispute": null,
+      "notes": "Single written source; one X map post also places a Silver Quinton Allen in Ambrosia.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [],
+      "embed_video_id": null,
+      "x_urls": [
+        "https://x.com/i/status/2130356898704814186"
+      ]
+    },
+    {
+      "id": "apollo-aggregates-warehouse",
+      "name": "Apollo Aggregates 'Teddy Bear' Warehouse",
+      "category": "cash",
+      "why_rare": "Biggest early-game stash: marked bills, cocaine, a safe and a $6,000 Silver Leroy Rook card, with no one alive inside.",
+      "region": "Vice-Dale County – south of Hamlet",
+      "location": "Red warehouse east/south-east of Hamlet, South Vice-Dale County, beside three rectangular pools; the van is painted with teddy bears.",
+      "steps": [
+        "Go to the red warehouse east of Hamlet with three pools beside it.",
+        "Use Break Open on the grey door by the Apollo trailer; everyone inside is already dead.",
+        "Take the marked-bills bag from the centre table, the cocaine in the vans and offices, and open the office safe in the second office (no code; Break Open).",
+        "Take the Silver Leroy Rook card; bring your own car – the loot won't fit in one bag.",
+        "Sell goods to a fence (Donnie $14,400 / Brian $12,720 in a test) and the card at a pawn shop."
+      ],
+      "value": {
+        "amount": 20000,
+        "text": "About $13,000–$14,000 from sales, plus the $6,000 card; a documented first visit ~ $20,000 (LibertyCity test, theclick.gg).",
+        "source": [
+          "https://www.theclick.gg/gta-6-teddy-bear-factory/",
+          "https://gta6choices.com/locations/stashes-and-collectibles/apollo-aggregates-warehouse",
+          "https://gta6basecamp.com/guides/gta-6-hidden-money/"
+        ]
+      },
+      "sell_info": "Fences Donnie/Brian (Chapter 1) or later fences; marked bills need a fence; card at a pawn shop.",
+      "map_ref": {
+        "region": "Vice-Dale County",
+        "landmark": "Apollo Aggregates warehouse east of Hamlet",
+        "coordinates": null,
+        "links": [
+          "https://gta6zero.com/en/map/armazem-apollo-aggregates"
+        ]
+      },
+      "sources": [
+        "https://www.theclick.gg/gta-6-teddy-bear-factory/",
+        "https://gta6choices.com/locations/stashes-and-collectibles/apollo-aggregates-warehouse",
+        "https://digitalnexus.pl/en/gta-6/stash-locations-loot/",
+        "https://gta6basecamp.com/guides/gta-6-hidden-money/",
+        "https://outputlag.com/guides/gta-6-luxury-watches/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "free-roam",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "Available in Chapter 1; cash carried at the end of Chapter 1 is wiped, so sell and spend, or wait until Chapter 2.",
+      "requirement_sources": [
+        "https://www.theclick.gg/gta-6-teddy-bear-factory/",
+        "https://gta6basecamp.com/guides/gta-6-hidden-money/"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": "An X post (4 Dec) says the 'Apollo Aggregates money loop is patched' after a retest.",
+      "notes": "Partially respawns.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [
+        "https://www.youtube.com/watch?v=V_sZP8Yns-g",
+        "https://www.youtube.com/watch?v=RialYpCYqKc"
+      ],
+      "embed_video_id": "V_sZP8Yns-g",
+      "x_urls": [
+        "https://x.com/i/status/2129703730358710736",
+        "https://x.com/i/status/2128778334892949971"
+      ]
+    },
+    {
+      "id": "crab-research-outpost",
+      "name": "Crab Research Outpost (Pelican Valley)",
+      "category": "cash",
+      "why_rare": "Early-game stash of marked bills plus the unique Crabshack VF5 SMG, guarded by a giant crab.",
+      "region": "Grassrivers – Gullet Marsh (south-west Pelican Valley)",
+      "location": "Pelican Valley Outpost in Gullet Marsh; reach by boat or jet ski.",
+      "steps": [
+        "Boat or jet ski to the outpost.",
+        "Turn on the power at the electrical box on the outside wall of the middle house.",
+        "Read CLEAVES on the bedroom floorboards, log into the PC (a giant crab attacks afterwards).",
+        "Open the safe with 0072 (about $1,000 and a note with 0212).",
+        "Use 0212 on the dock shack door and take the Crabshack VF5 and the stash bag of marked bills."
+      ],
+      "value": {
+        "amount": 10000,
+        "text": "About $8,000–$10,000 in marked bills plus about $1,000 in the safe and the VF5.",
+        "source": [
+          "https://www.gtalab.gg/en/guides/crabshack-vf5",
+          "https://glorydays.gg/wiki/pelican-valley-outpost",
+          "https://gta6basecamp.com/guides/gta-6-hidden-money/",
+          "https://digitalnexus.pl/en/gta-6/stash-locations-loot/"
+        ]
+      },
+      "sell_info": "Marked bills need a fence.",
+      "map_ref": {
+        "region": "Grassrivers – Pelican Valley",
+        "landmark": "Pelican Valley Outpost, Gullet Marsh",
+        "coordinates": null,
+        "links": [
+          "https://glorydays.gg/wiki/pelican-valley-outpost"
+        ]
+      },
+      "sources": [
+        "https://www.gtalab.gg/en/guides/crabshack-vf5",
+        "https://glorydays.gg/wiki/pelican-valley-outpost",
+        "https://gta6basecamp.com/guides/gta-6-hidden-money/",
+        "https://digitalnexus.pl/en/gta-6/stash-locations-loot/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "free-roam",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "Doable early in Chapter 1 with a boat.",
+      "requirement_sources": [
+        "https://www.gtalab.gg/en/guides/crabshack-vf5",
+        "https://gta6basecamp.com/guides/gta-6-hidden-money/"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": null,
+      "notes": "Cash wiped at end of Chapter 1 – sell marked bills before the chapter ends.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [
+        "https://www.youtube.com/watch?v=gcEeJaT-ibU",
+        "https://www.youtube.com/watch?v=tpzRycaw4Js",
+        "https://www.youtube.com/watch?v=YzYKPthUYNI"
+      ],
+      "embed_video_id": "gcEeJaT-ibU",
+      "x_urls": [
+        "https://x.com/i/status/2128521429935091926",
+        "https://x.com/i/status/2128646961301528578"
+      ]
+    },
+    {
+      "id": "rainy-day-fund",
+      "name": "Jason's Rainy Day Fund",
+      "category": "cash",
+      "why_rare": "One-time $5,000 recovery from Jason's burned house.",
+      "region": "Leonida Keys – Key Lento",
+      "location": "Jason's burned stilt house on Peach Palm Drive, Key Lento; upstairs bedroom loose floorboards beside the bed.",
+      "steps": [
+        "After the Chapter 1 escape, go to Jason's burned house on Peach Palm Drive.",
+        "Walk through the gardens to the house north across the canal and swim toward the boat ramp by the basketball hoop.",
+        "Go upstairs to the bedroom and open the loose floorboards next to the bed.",
+        "Take the $5,000 envelope and the photos from the metal box."
+      ],
+      "value": {
+        "amount": 5000,
+        "text": "$5,000 (theclick.gg).",
+        "source": [
+          "https://www.theclick.gg/gta-6-rainy-day-fund/",
+          "https://gta6vcity.com/en/guides/gta6-jason-burned-house/"
+        ]
+      },
+      "sell_info": "Direct cash.",
+      "map_ref": {
+        "region": "Leonida Keys – Key Lento",
+        "landmark": "Peach Palm Drive burned house",
+        "coordinates": null,
+        "links": []
+      },
+      "sources": [
+        "https://www.theclick.gg/gta-6-rainy-day-fund/",
+        "https://gta6vcity.com/en/guides/gta6-jason-burned-house/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "chapter",
+      "chapter": "Chapter 2",
+      "mission": null,
+      "unlock_note": "Available after the Chapter 1 escape; cash stashed earlier is gone. One X post says Lucia recovers it in Chapter 2.",
+      "requirement_sources": [
+        "https://www.theclick.gg/gta-6-rainy-day-fund/"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": null,
+      "notes": "Either Jason or Lucia can collect it. A snake guards a nest under the stairs.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [
+        "https://www.youtube.com/watch?v=HXP-vSvHGQc",
+        "https://www.youtube.com/watch?v=JFZNXrPzWmw"
+      ],
+      "embed_video_id": "HXP-vSvHGQc",
+      "x_urls": [
+        "https://x.com/i/status/2132551201212535095",
+        "https://x.com/i/status/2130407130901414083"
+      ]
+    },
+    {
+      "id": "donnies-sbw-stash",
+      "name": "Donnie's SBW Hangar Stash",
+      "category": "cash",
+      "why_rare": "Hidden after Donnie's death; flagged by the 'SBW stash' photo in his trailer.",
+      "region": "Leonida Keys – Southwind",
+      "location": "SBW hangar near Mile Zero Air Station; the bag is on the loft/office roof beside an old mattress, reached via the rear stairs and crates by the US flag.",
+      "steps": [
+        "In the Chapter 1 mission 'Don Gone', flip the flight schedule in Donnie's trailer to get the 'SBW stash' photo.",
+        "Go to the SBW hangar near Mile Zero Air Station in Southwind.",
+        "Climb the rear stairs and the wooden crates to the loft.",
+        "Take the bag next to the old mattress and sell at Brian's Lockup or a fence."
+      ],
+      "value": {
+        "amount": 2590,
+        "text": "$2,590–$4,290 (disputed).",
+        "source": [
+          "https://digitalnexus.pl/en/gta-6/stash-locations-loot/",
+          "https://gta6-japan.com/en/discoveries/donnies-sbw-hangar-stash/"
+        ]
+      },
+      "sell_info": "Brian's Lockup or another fence.",
+      "map_ref": {
+        "region": "Leonida Keys – Southwind",
+        "landmark": "SBW hangar, Mile Zero Air Station",
+        "coordinates": null,
+        "links": [
+          "https://map.informant.gg/places/mile-zero-air-station-sbw-hangar-stash"
+        ]
+      },
+      "sources": [
+        "https://digitalnexus.pl/en/gta-6/stash-locations-loot/",
+        "https://gta6-japan.com/en/discoveries/donnies-sbw-hangar-stash/"
+      ],
+      "verification": "community-reported",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 1",
+      "mission": "Don Gone",
+      "unlock_note": "The clue is found in Don Gone.",
+      "requirement_sources": [
+        "https://digitalnexus.pl/en/gta-6/stash-locations-loot/",
+        "https://gta6-japan.com/en/discoveries/donnies-sbw-hangar-stash/"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": "DigitalNexus calls it a bag of cash; gta6-japan calls it a bag of drugs. Value $2,590 vs $4,290.",
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [],
+      "embed_video_id": null,
+      "x_urls": [
+        "https://x.com/i/status/2124530152835055859"
+      ]
+    },
+    {
+      "id": "parrot-stash",
+      "name": "Exotic Animals Front Parrot Stash",
+      "category": "cash",
+      "why_rare": "Quirky puzzle: ask the talking parrot and it gives up the stash.",
+      "region": "Leonida Keys – Key Lento",
+      "location": "Backyard of Three Sheets Liquor, just north of the Pay 'n' Spray in Key Lento.",
+      "steps": [
+        "Climb the left chain-link fence into the yard and knock out the guards.",
+        "Talk to the parrot: ask 'Cash?' then 'Where's the cash?' until it says 'generator'.",
+        "Open the small white vent beside the yellow generator: about $1,263–$1,300.",
+        "Open the back-room safe for about $900 more."
+      ],
+      "value": {
+        "amount": 2200,
+        "text": "About $1,263–$1,300 in the vent plus about $900 in the safe.",
+        "source": [
+          "https://gta6basecamp.com/guides/gta-6-hidden-money/",
+          "https://digitalnexus.pl/en/gta-6/stash-locations-loot/"
+        ]
+      },
+      "sell_info": "Direct cash.",
+      "map_ref": {
+        "region": "Leonida Keys – Key Lento",
+        "landmark": "Three Sheets Liquor backyard",
+        "coordinates": null,
+        "links": []
+      },
+      "sources": [
+        "https://gta6basecamp.com/guides/gta-6-hidden-money/",
+        "https://digitalnexus.pl/en/gta-6/stash-locations-loot/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "free-roam",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "Available in Chapter 1.",
+      "requirement_sources": [
+        "https://digitalnexus.pl/en/gta-6/stash-locations-loot/",
+        "https://gta6basecamp.com/guides/gta-6-hidden-money/"
+      ],
+      "requirement_confidence": "medium",
+      "requirement_dispute": null,
+      "notes": "If police are alerted the stash is cleared.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [
+        "https://www.youtube.com/watch?v=_u_G6W0Z1Fk",
+        "https://www.youtube.com/watch?v=6ISK5jDI4Ig",
+        "https://www.youtube.com/watch?v=b6dRs1Ey9p8"
+      ],
+      "embed_video_id": "_u_G6W0Z1Fk",
+      "x_urls": [
+        "https://x.com/i/status/2128841878414225559",
+        "https://x.com/i/status/2129269319024418936"
+      ]
+    },
+    {
+      "id": "lombank-downtown-vault",
+      "name": "Lombank Downtown Vault",
+      "category": "vaults",
+      "why_rare": "Highest-paying big bank vault.",
+      "region": "Vice City – Downtown",
+      "location": "Lombank Downtown, van icon by the park on the Downtown waterfront; enter through the rear loading shutter / alley.",
+      "steps": [
+        "Reach end of Chapter 4 and do 'That's Where the Money Is…'.",
+        "Buy Yasmani's $10,000 security-van tip.",
+        "Tail the green-and-white Gruppe Sechs van to Lombank Downtown.",
+        "Enter via the rear shutter; the vault only opens while the guard unloads the van.",
+        "Take vault, drawers and office safe (code 8256 reported from Elaine Fink's email). Bring Jason and Lucia.",
+        "Escape the instant 4-star wanted level and sell marked bills to Yasmani."
+      ],
+      "value": {
+        "amount": 205000,
+        "text": "$135,000–$205,000 (GTAtown, Vicenox, The Click, SunsetCodex). MetaForge run: $180,360.",
+        "source": [
+          "https://gtatown.com/robberies/best-loot",
+          "https://vicenox.com/gta-6/robberies/",
+          "https://www.theclick.gg/gta-6-bank-vault-locations/",
+          "https://metaforge.app/gta-6/gta-6-lombank-downtown-bank-job"
+        ]
+      },
+      "sell_info": "Marked bills sold to Yasmani (needs Dye Pack Jammer).",
+      "map_ref": {
+        "region": "Vice City – Downtown",
+        "landmark": "Lombank Downtown",
+        "coordinates": null,
+        "links": [
+          "https://togame.io/b/gta-6-lombank-downtown-guide/"
+        ]
+      },
+      "sources": [
+        "https://gtatown.com/robberies/best-loot",
+        "https://vicenox.com/gta-6/robberies/",
+        "https://www.theclick.gg/gta-6-bank-vault-locations/",
+        "https://metaforge.app/gta-6/gta-6-lombank-downtown-bank-job",
+        "https://togame.io/b/gta-6-lombank-downtown-guide/",
+        "https://www.vice.com/en/article/when-can-you-rob-vaults-in-gta-6/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 4 (end)",
+      "mission": "That's Where the Money Is… (Yasmani, optional; after main mission VCIA Takedown)",
+      "unlock_note": "The eight big-bank vaults open near the end of Chapter 4: finish VCIA Takedown, then Yasmani's optional 'That's Where the Money Is…' (starts at Cafe Orquidea, Ocean Beach). Marked bills also need the Dye Pack Jammer from Chapter 3's 'Credit Check' and a fence (Yasmani) to sell.",
+      "requirement_sources": [
+        "https://www.vice.com/en/article/when-can-you-rob-vaults-in-gta-6/",
+        "https://www.theclick.gg/gta-6-bank-vault-locations/",
+        "https://sunsetcodex.com/en/bank-vaults/lombank-ocean-beach/",
+        "https://metaforge.app/gta-6/gta-6-lombank-downtown-bank-job"
+      ],
+      "requirement_confidence": "high",
+      "requirement_dispute": null,
+      "notes": "Office-safe codes may vary by save.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [
+        "https://www.youtube.com/watch?v=vRGpEHxdB9E",
+        "https://www.youtube.com/watch?v=L0KDySDtj7E",
+        "https://www.youtube.com/watch?v=cXu5mCJnpeo"
+      ],
+      "embed_video_id": "vRGpEHxdB9E",
+      "x_urls": [
+        "https://x.com/i/status/2127340341279785400",
+        "https://x.com/i/status/2130299697227354383",
+        "https://x.com/i/status/2127058753023565908"
+      ]
+    },
+    {
+      "id": "lombank-ocean-beach-vault",
+      "name": "Lombank Ocean Beach Vault (main branch, high security)",
+      "category": "vaults",
+      "why_rare": "Tied for highest vault payout.",
+      "region": "Vice City – Ocean Beach",
+      "location": "South Ocean Beach near the Fleeca; van parks in the alley behind the bank; enter via the loading bay.",
+      "steps": [
+        "Do 'That's Where the Money Is…'.",
+        "Buy the van tip and wait for the security van.",
+        "Enter via the loading bay while the guard unloads.",
+        "Plant a sticky bomb on the van's rear for an extra $4,400.",
+        "Take vault + drawers + safe; escape and sell to Yasmani."
+      ],
+      "value": {
+        "amount": 205000,
+        "text": "Up to $205,000 ($135,000–$205,000).",
+        "source": [
+          "https://gtatown.com/robberies/best-loot",
+          "https://vicenox.com/gta-6/robberies/",
+          "https://sunsetcodex.com/en/bank-vaults/lombank-ocean-beach/"
+        ]
+      },
+      "sell_info": "Marked bills sold to Yasmani.",
+      "map_ref": {
+        "region": "Vice City – Ocean Beach",
+        "landmark": "Lombank Ocean Beach main branch",
+        "coordinates": null,
+        "links": [
+          "https://sunsetcodex.com/en/bank-vaults/lombank-ocean-beach/"
+        ]
+      },
+      "sources": [
+        "https://sunsetcodex.com/en/bank-vaults/lombank-ocean-beach/",
+        "https://gtatown.com/robberies/best-loot",
+        "https://vicenox.com/gta-6/robberies/",
+        "https://www.theclick.gg/gta-6-bank-vault-locations/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 4 (end)",
+      "mission": "That's Where the Money Is… (Yasmani, optional; after main mission VCIA Takedown)",
+      "unlock_note": "The eight big-bank vaults open near the end of Chapter 4: finish VCIA Takedown, then Yasmani's optional 'That's Where the Money Is…' (starts at Cafe Orquidea, Ocean Beach). Marked bills also need the Dye Pack Jammer from Chapter 3's 'Credit Check' and a fence (Yasmani) to sell.",
+      "requirement_sources": [
+        "https://www.vice.com/en/article/when-can-you-rob-vaults-in-gta-6/",
+        "https://www.theclick.gg/gta-6-bank-vault-locations/",
+        "https://sunsetcodex.com/en/bank-vaults/lombank-ocean-beach/",
+        "https://metaforge.app/gta-6/gta-6-lombank-downtown-bank-job"
+      ],
+      "requirement_confidence": "high",
+      "requirement_dispute": "Labels: Vicenox calls this 'Ocean Beach Lombank Big Bank 2'; a second, medium-security Ocean Beach Lombank ($75K–$135K) exists.",
+      "notes": "Don't confuse with the medium-security Lombank in the same area.",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [
+        "https://www.youtube.com/watch?v=L0KDySDtj7E",
+        "https://www.youtube.com/watch?v=cXu5mCJnpeo",
+        "https://www.youtube.com/watch?v=5zThThEO1JY"
+      ],
+      "embed_video_id": "L0KDySDtj7E",
+      "x_urls": [
+        "https://x.com/i/status/2126383050951110812",
+        "https://x.com/i/status/2127058753023565908"
+      ]
+    },
+    {
+      "id": "fleeca-downtown-vault",
+      "name": "Fleeca Downtown Vault",
+      "category": "vaults",
+      "why_rare": "$100K–$150K vault right next to Lombank.",
+      "region": "Vice City – Downtown",
+      "location": "Downtown Vice City near Lombank Downtown; van runs a Downtown route and an Ocean Beach route.",
+      "steps": [
+        "Do 'That's Where the Money Is…'.",
+        "Buy the van tip and tail the van to Fleeca Downtown.",
+        "Enter while the vault is open during unloading.",
+        "Take vault + drawers + safe; escape; sell bills to Yasmani."
+      ],
+      "value": {
+        "amount": 150000,
+        "text": "$100,000–$150,000.",
+        "source": [
+          "https://gtatown.com/robberies/best-loot",
+          "https://vicenox.com/gta-6/robberies/",
+          "https://sunsetcodex.com/en/bank-vaults/fleeca-downtown/"
+        ]
+      },
+      "sell_info": "Yasmani.",
+      "map_ref": {
+        "region": "Vice City – Downtown",
+        "landmark": "Fleeca Downtown",
+        "coordinates": null,
+        "links": [
+          "https://sunsetcodex.com/en/bank-vaults/fleeca-downtown/"
+        ]
+      },
+      "sources": [
+        "https://sunsetcodex.com/en/bank-vaults/fleeca-downtown/",
+        "https://gtatown.com/robberies/best-loot",
+        "https://vicenox.com/gta-6/robberies/",
+        "https://www.theclick.gg/gta-6-bank-vault-locations/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 4 (end)",
+      "mission": "That's Where the Money Is… (Yasmani, optional; after main mission VCIA Takedown)",
+      "unlock_note": "The eight big-bank vaults open near the end of Chapter 4: finish VCIA Takedown, then Yasmani's optional 'That's Where the Money Is…' (starts at Cafe Orquidea, Ocean Beach). Marked bills also need the Dye Pack Jammer from Chapter 3's 'Credit Check' and a fence (Yasmani) to sell.",
+      "requirement_sources": [
+        "https://www.vice.com/en/article/when-can-you-rob-vaults-in-gta-6/",
+        "https://www.theclick.gg/gta-6-bank-vault-locations/",
+        "https://sunsetcodex.com/en/bank-vaults/lombank-ocean-beach/",
+        "https://metaforge.app/gta-6/gta-6-lombank-downtown-bank-job"
+      ],
+      "requirement_confidence": "high",
+      "requirement_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [
+        "https://www.youtube.com/watch?v=pV6kFGKCDcg",
+        "https://www.youtube.com/watch?v=L0KDySDtj7E",
+        "https://www.youtube.com/watch?v=5zThThEO1JY"
+      ],
+      "embed_video_id": "pV6kFGKCDcg",
+      "x_urls": [
+        "https://x.com/i/status/2130540124161089544"
+      ]
+    },
+    {
+      "id": "fleeca-vcia-vault",
+      "name": "Fleeca VCIA (Airport) Vault",
+      "category": "vaults",
+      "why_rare": "$100K–$150K vault; MetaForge run paid $143,600 + $7,600 from the van.",
+      "region": "Vice City – VCIA / Airport area",
+      "location": "Beside the X Hotel: white office block with the green Fleeca sign; the van parks under the canopy.",
+      "steps": [
+        "Do 'That's Where the Money Is…'.",
+        "Buy the van tip.",
+        "Enter through the grey Staff Access door; escape via the exit-sign door.",
+        "Open the office safe by PIN or sticky bomb.",
+        "Sell bills to Yasmani."
+      ],
+      "value": {
+        "amount": 150000,
+        "text": "$100,000–$150,000; MetaForge run $143,600 + $7,600 van.",
+        "source": [
+          "https://gtatown.com/robberies/best-loot",
+          "https://metaforge.app/gta-6/gta-6-fleeca-vcia-airport-bank-job"
+        ]
+      },
+      "sell_info": "Yasmani.",
+      "map_ref": {
+        "region": "Vice City – VCIA",
+        "landmark": "Fleeca near X Hotel",
+        "coordinates": null,
+        "links": [
+          "https://sunsetcodex.com/en/bank-vaults/fleeca-vcia/"
+        ]
+      },
+      "sources": [
+        "https://metaforge.app/gta-6/gta-6-fleeca-vcia-airport-bank-job",
+        "https://gtatown.com/robberies/best-loot",
+        "https://vicenox.com/gta-6/robberies/",
+        "https://www.theclick.gg/gta-6-bank-vault-locations/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 4 (end)",
+      "mission": "That's Where the Money Is… (Yasmani, optional; after main mission VCIA Takedown)",
+      "unlock_note": "The eight big-bank vaults open near the end of Chapter 4: finish VCIA Takedown, then Yasmani's optional 'That's Where the Money Is…' (starts at Cafe Orquidea, Ocean Beach). Marked bills also need the Dye Pack Jammer from Chapter 3's 'Credit Check' and a fence (Yasmani) to sell.",
+      "requirement_sources": [
+        "https://www.vice.com/en/article/when-can-you-rob-vaults-in-gta-6/",
+        "https://www.theclick.gg/gta-6-bank-vault-locations/",
+        "https://sunsetcodex.com/en/bank-vaults/lombank-ocean-beach/",
+        "https://metaforge.app/gta-6/gta-6-lombank-downtown-bank-job"
+      ],
+      "requirement_confidence": "high",
+      "requirement_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [
+        "https://www.youtube.com/watch?v=L0KDySDtj7E",
+        "https://www.youtube.com/watch?v=cXu5mCJnpeo",
+        "https://www.youtube.com/watch?v=5zThThEO1JY"
+      ],
+      "embed_video_id": "L0KDySDtj7E",
+      "x_urls": [
+        "https://x.com/i/status/2126383050951110812"
+      ]
+    },
+    {
+      "id": "shorefront-ocean-beach-vault",
+      "name": "Shorefront Ocean Beach Vault",
+      "category": "vaults",
+      "why_rare": "The only Shorefront branch with a vault ($95K–$140K).",
+      "region": "Vice City – north Ocean Beach",
+      "location": "North Ocean Beach near Alpha Sports; enter by the back door.",
+      "steps": [
+        "Do 'That's Where the Money Is…'.",
+        "Buy the tip and tail the van.",
+        "Enter by the back door; a parking garage is adjacent.",
+        "Office safe code is randomized (one run showed 4300 for about $10,400).",
+        "Escape by car swap or fast boat; sell bills to Yasmani."
+      ],
+      "value": {
+        "amount": 140000,
+        "text": "$95,000–$140,000.",
+        "source": [
+          "https://gtatown.com/robberies/best-loot",
+          "https://vicenox.com/gta-6/robberies/",
+          "https://sunsetcodex.com/en/bank-vaults/shorefront-ocean-beach/"
+        ]
+      },
+      "sell_info": "Yasmani.",
+      "map_ref": {
+        "region": "Vice City – Ocean Beach",
+        "landmark": "Shorefront, north Ocean Beach near Alpha Sports",
+        "coordinates": null,
+        "links": [
+          "https://sunsetcodex.com/en/bank-vaults/shorefront-ocean-beach/"
+        ]
+      },
+      "sources": [
+        "https://sunsetcodex.com/en/bank-vaults/shorefront-ocean-beach/",
+        "https://www.keengamer.com/articles/guides/gta-6-best-way-to-rob-shorefront-bank-in-ocean-beach/",
+        "https://gtatown.com/robberies/best-loot",
+        "https://vicenox.com/gta-6/robberies/"
+      ],
+      "verification": "confirmed",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 4 (end)",
+      "mission": "That's Where the Money Is… (Yasmani, optional; after main mission VCIA Takedown)",
+      "unlock_note": "The eight big-bank vaults open near the end of Chapter 4: finish VCIA Takedown, then Yasmani's optional 'That's Where the Money Is…' (starts at Cafe Orquidea, Ocean Beach). Marked bills also need the Dye Pack Jammer from Chapter 3's 'Credit Check' and a fence (Yasmani) to sell.",
+      "requirement_sources": [
+        "https://www.vice.com/en/article/when-can-you-rob-vaults-in-gta-6/",
+        "https://www.theclick.gg/gta-6-bank-vault-locations/",
+        "https://sunsetcodex.com/en/bank-vaults/lombank-ocean-beach/",
+        "https://metaforge.app/gta-6/gta-6-lombank-downtown-bank-job"
+      ],
+      "requirement_confidence": "high",
+      "requirement_dispute": null,
+      "notes": "",
+      "first_documented": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "video_urls": [
+        "https://www.youtube.com/watch?v=L0KDySDtj7E",
+        "https://www.youtube.com/watch?v=5zThThEO1JY"
+      ],
+      "embed_video_id": "L0KDySDtj7E",
+      "x_urls": [
+        "https://x.com/i/status/2131111973542600720"
+      ]
+    }
+  ]
+}

@@ -2,9 +2,15 @@
 (function () {
   var script = document.currentScript;
   var store = (script && script.getAttribute("data-store")) || "guns";
-  var FOUND_KEY = store === "cars" ? "leonida-files.cars.found.v1" : "leonida-files.found.v1";
-  var HIDE_KEY = store === "cars" ? "leonida-files.cars.hide-found.v1" : "leonida-files.hide-found.v1";
-  var noun = store === "cars" ? "vehicle" : "weapon";
+  var stores = {
+    guns: ["leonida-files.found.v1", "leonida-files.hide-found.v1", "weapon"],
+    cars: ["leonida-files.cars.found.v1", "leonida-files.cars.hide-found.v1", "vehicle"],
+    loot: ["leonida-files.loot.found.v1", "leonida-files.loot.hide-found.v1", "item"]
+  };
+  var chosen = stores[store] || stores.guns;
+  var FOUND_KEY = chosen[0];
+  var HIDE_KEY = chosen[1];
+  var noun = chosen[2];
   var found = {};
   var canStore = true;
 
@@ -137,6 +143,42 @@
       sync();
       persist();
       render();
+    });
+  }
+
+  var sortBtn = document.getElementById("sort-value");
+  if (sortBtn) {
+    var groups = Array.prototype.map.call(document.querySelectorAll("section"), function (section) {
+      return {
+        section: section,
+        pending: section.querySelector(":scope > .pending"),
+        cards: Array.prototype.slice.call(section.querySelectorAll(":scope > article.weapon"))
+      };
+    }).filter(function (group) { return group.cards.length; });
+    var sorted = false;
+    sortBtn.addEventListener("click", function () {
+      sorted = !sorted;
+      groups.forEach(function (group) {
+        var cards = group.cards.slice();
+        if (sorted) {
+          cards.sort(function (a, b) {
+            var av = parseFloat(a.getAttribute("data-value"));
+            var bv = parseFloat(b.getAttribute("data-value"));
+            var aOk = !isNaN(av);
+            var bOk = !isNaN(bv);
+            if (aOk && bOk && av !== bv) return bv - av;
+            if (aOk && !bOk) return -1;
+            if (!aOk && bOk) return 1;
+            return group.cards.indexOf(a) - group.cards.indexOf(b);
+          });
+        }
+        cards.forEach(function (card) {
+          if (group.pending) group.section.insertBefore(card, group.pending);
+          else group.section.appendChild(card);
+        });
+      });
+      sortBtn.setAttribute("aria-pressed", sorted ? "true" : "false");
+      sortBtn.textContent = sorted ? "Original order" : "Sort by value";
     });
   }
 
