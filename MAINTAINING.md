@@ -53,6 +53,16 @@ Standout vehicles live in `data/cars.json` and `rare-cars.html`. `data/cars-back
 5. Flag a card only when the write-up says so: `Missable` when the text says missable, `Can't register` when it says the car cannot be registered, and `GTA+ only` for the Venturas BLVD Elegy (the GTA+ membership car). Do not add those flags from a guess.
 6. Embed only `embed_video_id` on `youtube-nocookie.com`. Link any other given video URLs and X posts. Do not make up titles for them.
 
+## Loot
+
+High-value finds live in `data/loot.json` and `rare-loot.html`. `data/loot-backlog.json` holds named finds that are not written up yet. Follow the same accuracy rules as weapons: do not invent an item, price, location, step, video ID, mission name, or X post URL.
+
+1. Read `data/loot.json` and `data/loot-backlog.json` before adding anything. Never change an existing item `id`. Found-progress for loot is `localStorage` key `leonida-files.loot.found.v1`. Guns stay on `leonida-files.found.v1` and cars on `leonida-files.cars.found.v1`. Renaming an id wipes that item's checkmark.
+2. A new item needs every field the current entries have, including `value` (`amount`, `text`, `source`), `sell_info`, `why_rare`, `requirement_type`, `chapter`, `mission`, `unlock_note`, `requirement_dispute`, `video_urls`, `embed_video_id`, and `x_urls`. `requirement_type` is `free-roam`, `chapter`, `mission`, `chapter+mission`, or `unknown`.
+3. Mirror the item into `rare-loot.html`. Copy an existing card. `data-weapon-id` and `data-value` (the numeric `value.amount`, or empty when there is no amount) stay on the article. The page script is `<script src="assets/tracker.js" data-store="loot"></script>`. Do not hardcode found counts. The Sort by value button reorders cards inside each category from `data-value`.
+4. Badge text: `free-roam` is `Free roam`. `unknown` is `Requirement unknown`. Otherwise join chapter and mission with ` · `. A watch with no sale value gets the pill `Can't be sold`. Any other item's pill is the `value.amount` formatted as dollars. Put `value.text` in the Value row. If `requirement_dispute` is set, add the disputed marker and the header `dispute-pop`.
+5. Embed only `embed_video_id` on `youtube-nocookie.com`. If that id, or another given video URL, is shared by more than one item, label it Roundup. Category roundup links from `roundup_videos` stay in that category's intro. Do not make up video titles.
+
 ## Notify the owner
 
 Tell the owner about significant new findings: a new official patch, a PC announcement, a new weapon in any category, or a correction to an existing location. Routine timestamp-only runs do not need a message.
@@ -64,13 +74,16 @@ Tell the owner about significant new findings: a new official patch, a PC announ
 | `index.html` | Home page: hero, release status, latest news, links. |
 | `rare-guns.html` | The weapon guide, one section per category. Each card's checkbox `data-weapon-id` is the ledger id. |
 | `rare-cars.html` | The standout-vehicle guide, same card pattern as the guns page. Checkbox `data-weapon-id` is the car id. |
+| `rare-loot.html` | The high-value loot guide, same card pattern. Checkbox `data-weapon-id` is the item id. |
 | `news.html` | Dated news and community discoveries. |
 | `assets/style.css` | Shared dark theme, including the found-state, progress-bar, and requirement-badge styles. |
-| `assets/tracker.js` | Found-progress for guns and cars. Guns use `leonida-files.found.v1`. Cars use `leonida-files.cars.found.v1` because `rare-cars.html` sets `data-store="cars"`. Totals come from the cards on the page. |
+| `assets/tracker.js` | Found-progress. Guns use `leonida-files.found.v1`. Cars use `leonida-files.cars.found.v1` (`data-store="cars"`). Loot uses `leonida-files.loot.found.v1` (`data-store="loot"`). Totals come from the cards on that page. |
 | `assets/hero.svg`, `assets/favicon.svg` | Self-made art. |
 | `data/weapons.json` | Ledger, the dedupe memory, including each weapon's requirement fields. |
 | `data/cars.json` | Standout-vehicle ledger. Same role as `weapons.json`. |
 | `data/cars-backlog.json` | Named but not yet documented cars. |
+| `data/loot.json` | High-value loot ledger, including each item's `value`. |
+| `data/loot-backlog.json` | Named but not yet documented loot. |
 | `data/news.json` | News items. |
 | `data/backlog.json` | Named but not yet documented weapons. |
 | `data/meta.json` | Timestamp and release/patch status. |

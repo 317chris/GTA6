@@ -1,0 +1,168 @@
+{
+  "note": "Named in community sources but not yet written up in loot.json. Each item keeps its own source.",
+  "retrieved": "2026-12-15",
+  "items": [
+    {
+      "name": "Crowex Octane 'Orca' watch",
+      "category": "watches",
+      "note": "Kingpin Bowling, Port Gellhorn; Chapter 2 Kolt hideout key valuable (safe code 0300).",
+      "source": "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/"
+    },
+    {
+      "name": "Halifax's watch (Dubious Provenance, Capri)",
+      "category": "watches",
+      "note": "Identity disputed: OutputLag says Halifax's 1972 Crowex Chronograph; KeenGamer lists Quantum Titanium & Black or Crowex Octane 'Elite' as alternatives. Chapter 3.",
+      "source": "https://outputlag.com/guides/gta-6-luxury-watches/"
+    },
+    {
+      "name": "B&G Ark Royal Ashore 'Charlie'",
+      "category": "watches",
+      "note": "Dog on the beach.",
+      "source": "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/"
+    },
+    {
+      "name": "Crowex Submerge 'Ratface'",
+      "category": "watches",
+      "note": "Luxx Artemis Heights top floor, Ocean Beach.",
+      "source": "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/"
+    },
+    {
+      "name": "Crowex Octane 'Elite'",
+      "category": "watches",
+      "note": "Palmer Fishing Warehouse safe, code 1886.",
+      "source": "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/"
+    },
+    {
+      "name": "Quantum (Watson Bay Safehouse)",
+      "category": "watches",
+      "note": "Safe code 1819.",
+      "source": "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/"
+    },
+    {
+      "name": "Novak Laurent Haute Grandeur (Green)",
+      "category": "watches",
+      "note": "Condatis building roof, Ocean Beach.",
+      "source": "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/"
+    },
+    {
+      "name": "Crowex Ambassador",
+      "category": "watches",
+      "note": "Casa Guardia third floor (Lucia).",
+      "source": "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/"
+    },
+    {
+      "name": "Novak Alcázar",
+      "category": "watches",
+      "note": "Dolphin Dr, Key Lento.",
+      "source": "https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/"
+    },
+    {
+      "name": "Gold Blammer",
+      "category": "jewelry",
+      "note": "$15,000; Vice City Gun & Pawn, Rockridge back-office locked box; offered after a Payday Loan robbery.",
+      "source": "https://thegameswiki.com/gta6/wiki/steal-the-gold-blammer"
+    },
+    {
+      "name": "Diamond Ring",
+      "category": "jewelry",
+      "note": "$9,000; Richardson Jewelry, safe 6815.",
+      "source": "https://vice.city/items/valuable/"
+    },
+    {
+      "name": "Buffalo Skull Chain",
+      "category": "jewelry",
+      "note": "$6,300; Casa de Empeño, Ocean Beach, safe 1680.",
+      "source": "https://vice.city/items/valuable/"
+    },
+    {
+      "name": "Amethyst Necklace",
+      "category": "jewelry",
+      "note": "$4,700; Donovan Banks & Co., Peacock Bay, safe 0104.",
+      "source": "https://vice.city/items/valuable/"
+    },
+    {
+      "name": "Miss Mojo's Diamond Dog Collar",
+      "category": "jewelry",
+      "note": "$2,000; location unknown.",
+      "source": "https://vice.city/items/valuable/"
+    },
+    {
+      "name": "Jewelry smash-and-grabs",
+      "category": "jewelry",
+      "note": "Up to $25,000 per store (GTAtown).",
+      "source": "https://gtatown.com/robberies/best-loot"
+    },
+    {
+      "name": "Silver Maleek Rivers card",
+      "category": "cards",
+      "note": "$6,000; radio tower, northern Ambrosia.",
+      "source": "https://screenrant.com/gta-6-most-valuable-trading-card-locations/"
+    },
+    {
+      "name": "Silver Dominic Brizzolato card",
+      "category": "cards",
+      "note": "$5,600; construction site near the Nehrling River.",
+      "source": "https://screenrant.com/gta-6-most-valuable-trading-card-locations/"
+    },
+    {
+      "name": "Bronze Maleek Rivers / Bronze Leroy Rook cards",
+      "category": "cards",
+      "note": "$4,800 each.",
+      "source": "https://screenrant.com/gta-6-most-valuable-trading-card-locations/"
+    },
+    {
+      "name": "Hog Stars Garage office safe",
+      "category": "cash",
+      "note": "About $4,600; no code (single source).",
+      "source": "https://gta6basecamp.com/guides/gta-6-hidden-money/"
+    },
+    {
+      "name": "M7 Weed Grow safes",
+      "category": "cash",
+      "note": "About $3,500 reported vs $5,000 claimed; no code.",
+      "source": "https://gta6basecamp.com/guides/gta-6-hidden-money/"
+    },
+    {
+      "name": "Kenton's shipwreck treasures",
+      "category": "cash",
+      "note": "41 treasures at about $200 each.",
+      "source": "https://gta6basecamp.com/guides/gta-6-hidden-money/"
+    },
+    {
+      "name": "Other fixed-code safes",
+      "category": "cash",
+      "note": "Kingpin Bowling 0300, Brooks Boatworks 6823, La Cascara Motel 6969, Nova Auto Junkyard 7777, Fam Fix meth lab 2121, Sunrise RV Park 6769.",
+      "source": "https://digitalnexus.pl/en/gta-6/stash-locations-loot/"
+    },
+    {
+      "name": "Fleeca Ocean Beach / Lombank Ocean Beach (medium) / Fleeca Tequesta vaults",
+      "category": "vaults",
+      "note": "$75K–$135K, $75K–$135K and $65K–$110K respectively.",
+      "source": "https://gtatown.com/robberies/best-loot"
+    },
+    {
+      "name": "Payday Loans Store Little Cuba / Druthers State Bank / Lombank Bayside",
+      "category": "vaults",
+      "note": "Up to $25,000 / $15K–$45K / $15K–$45K.",
+      "source": "https://vicenox.com/gta-6/robberies/"
+    },
+    {
+      "name": "Fam Fix Meth Lab ($32,000) / Hog Stars Garage ($35,000) key-valuable operations",
+      "category": "vaults",
+      "note": "Gang key-valuable jobs.",
+      "source": "https://vicenox.com/gta-6/robberies/"
+    },
+    {
+      "name": "Evergreen Cabin jewelry (Lake Tallaloko)",
+      "category": "jewelry",
+      "note": "X post claims Tallaloko Knife + ~$67K jewelry, code 7304 – unverified.",
+      "source": "https://x.com/i/status/2130735480010412120"
+    },
+    {
+      "name": "Bronze Venus statue",
+      "category": "art",
+      "note": "Mission item (Dubious Provenance); art is not sellable.",
+      "source": "https://outputlag.com/guides/gta-6-luxury-watches/"
+    }
+  ]
+}
