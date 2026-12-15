@@ -1,7 +1,10 @@
-/* Leonida Files — rare-gun progress, saved per ledger id in this browser. */
+/* Leonida Files — found-progress, saved per ledger id in this browser. */
 (function () {
-  var FOUND_KEY = "leonida-files.found.v1";
-  var HIDE_KEY = "leonida-files.hide-found.v1";
+  var script = document.currentScript;
+  var store = (script && script.getAttribute("data-store")) || "guns";
+  var FOUND_KEY = store === "cars" ? "leonida-files.cars.found.v1" : "leonida-files.found.v1";
+  var HIDE_KEY = store === "cars" ? "leonida-files.cars.hide-found.v1" : "leonida-files.hide-found.v1";
+  var noun = store === "cars" ? "vehicle" : "weapon";
   var found = {};
   var canStore = true;
 
@@ -128,7 +131,7 @@
   var reset = document.getElementById("reset-progress");
   if (reset) {
     reset.addEventListener("click", function () {
-      var ok = window.confirm("Reset progress? This clears every weapon you marked as found in this browser.");
+      var ok = window.confirm("Reset progress? This clears every " + noun + " you marked as found in this browser.");
       if (!ok) return;
       Object.keys(found).forEach(function (id) { delete found[id]; });
       sync();

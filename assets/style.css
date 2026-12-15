@@ -62,7 +62,11 @@ footer.site{border-top:1px solid var(--line);background:rgba(7,4,15,.95);padding
 .weapon-title{display:flex;flex-wrap:wrap;gap:10px;align-items:center;flex:1;min-width:0}
 .weapon>header{position:relative;z-index:2}
 .req-badge{display:inline-flex;align-items:center;flex-wrap:wrap;gap:8px;max-width:100%;padding:4px 10px;border-radius:999px;font:700 .78rem/1.35 system-ui,sans-serif;letter-spacing:.02em}
-.req-free{color:var(--muted);border:1px solid rgba(179,165,207,.4);background:rgba(7,4,15,.4)}
+.req-free,.req-unknown{color:var(--muted);border:1px solid rgba(179,165,207,.4);background:rgba(7,4,15,.4)}
+.flag{display:inline-flex;align-items:center;min-height:28px;padding:2px 10px;border-radius:999px;border:1px solid;font:800 .72rem/1.2 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.flag-miss{color:var(--warn);border-color:var(--warn);background:rgba(255,193,90,.08)}
+.flag-noreg{color:var(--bad);border-color:var(--bad);background:rgba(255,93,115,.08)}
+.flag-plus{color:#cdb6ff;border-color:var(--purple);background:rgba(138,63,252,.15)}
 .req-story{color:#fff;border:1px solid var(--pink);background:linear-gradient(90deg,rgba(255,61,154,.22),rgba(138,63,252,.28));box-shadow:0 0 14px rgba(255,61,154,.22)}
 .dispute{position:static}
 .dispute summary,.dispute-key{display:inline-flex;align-items:center;min-height:28px;padding:0 8px;border:1px solid var(--warn);border-radius:999px;color:var(--warn);background:rgba(255,193,90,.08);font:800 .68rem/1 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
