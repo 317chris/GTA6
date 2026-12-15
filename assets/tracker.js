@@ -6,7 +6,8 @@
     guns: ["leonida-files.found.v1", "leonida-files.hide-found.v1", "weapon"],
     cars: ["leonida-files.cars.found.v1", "leonida-files.cars.hide-found.v1", "vehicle"],
     loot: ["leonida-files.loot.found.v1", "leonida-files.loot.hide-found.v1", "item"],
-    controls: ["leonida-files.controls.found.v1", "leonida-files.controls.hide-found.v1", "technique"]
+    controls: ["leonida-files.controls.found.v1", "leonida-files.controls.hide-found.v1", "technique"],
+    secrets: ["leonida-files.secrets.found.v1", "leonida-files.secrets.hide-found.v1", "secret"]
   };
   var countWord = (script && script.getAttribute("data-count-word")) || "found";
   var chosen = stores[store] || stores.guns;
