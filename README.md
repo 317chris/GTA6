@@ -21,7 +21,7 @@ That line is the refresh time. It is stored in `data/meta.json` as `last_updated
 
 ## Conventions
 
-- Plain static HTML and one shared stylesheet (`assets/style.css`). No build step and no JavaScript.
+- Plain static HTML and one shared stylesheet (`assets/style.css`). No build step. `rare-guns.html` loads `assets/tracker.js` for the found-weapon checklist; the rest of the site is unchanged if that script does not run.
 - Relative links only for internal pages, so the site works under the `/GTA6/` path.
 - `.nojekyll` is present, so GitHub Pages serves the files as they are. Markdown files are not rendered as pages.
 - The background art (`assets/hero.svg`) is self-made. No Rockstar artwork is used or hotlinked.
