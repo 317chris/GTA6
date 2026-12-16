@@ -1,4 +1,4 @@
-/* Leonida Files — found-progress, saved per ledger id in this browser. */
+/* No Ads. No BS. Just GTA. — found-progress, saved per ledger id in this browser. */
 (function () {
   var script = document.currentScript;
   var store = (script && script.getAttribute("data-store")) || "guns";

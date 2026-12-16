@@ -1,4 +1,4 @@
-# Leonida Files — unofficial GTA VI fan site
+# No Ads. No BS. Just GTA. — unofficial GTA VI fan site
 
 Static fan site for Grand Theft Auto VI: unique weapon locations, standout vehicles, high-value loot, hidden controller techniques, and secrets across Leonida, plus news and patch notes. Intended to be published at https://317chris.github.io/GTA6/ (repo `317chris/GTA6`), alongside the `Yankees` and `Games` Pages repos.
 
