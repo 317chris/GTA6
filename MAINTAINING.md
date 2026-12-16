@@ -87,6 +87,19 @@ Easter eggs, secret encounters, and mysteries live in `data/secrets.json` and `s
 3. Mirror it into `secrets.html`. The checkbox `data-weapon-id` is the egg id. The scripts are `assets/tracker.js` with `data-store="secrets"` and `assets/secrets.js`. Badge text: `free-roam` is `Free roam`; `unknown` is `Requirement unknown`; otherwise join the chapter and mission with ` · ` when both are set. A `mission` type still shows the chapter when the ledger names one. Show `Missable` only when `missable` is true, and `One-time` only when `one_time` is true.
 4. Debunked claims stay in `hoaxes_excluded` and on the page under "Debunked hoaxes — not real". Do not promote a hoax into the ledger.
 
+## Home page ticker
+
+`index.html` loads `assets/ticker.js` with `defer`. The hero shows Take-Two Interactive (TTWO), the publisher of GTA. The script runs once, when the page loads, and does not poll or refresh on a timer.
+
+It tries these no-key sources in order and stops at the first quote. Each attempt aborts after about 5 seconds.
+
+1. Yahoo Finance chart API, direct: `https://query1.finance.yahoo.com/v8/finance/chart/TTWO?interval=1d&range=1d`, then the same path on `query2`. Price is `meta.regularMarketPrice`. Day change uses `meta.chartPreviousClose`, or `meta.previousClose` when that is missing. The time is `meta.regularMarketTime`, shown in the visitor's local zone. A browser on another origin cannot read these responses: they send no `Access-Control-Allow-Origin` header (checked 2026-12-16 from a page on `http://127.0.0.1`).
+2. That Yahoo URL via `https://proxy.cors.dev/?url=` (no key), query1 then query2. This returned the quote from that browser test, including when the request `Origin` was `https://317chris.github.io`. Trade-off: a third-party proxy sees the chart URL.
+3. `https://r.jina.ai/` plus the Yahoo URL, with `Accept: application/json`. The quote JSON is in `data.content`. Same trade-off, different operator. This also succeeded in the browser test.
+4. `https://api.allorigins.win/get?url=` wrapping the Yahoo URL. The quote is in `contents`. This succeeded on some tries and timed out on others, so it is last. `corsproxy.io` without a key returned 403 and is not used.
+
+If every source fails, the hero says "TTWO price unavailable". The name links to the Yahoo Finance quote page.
+
 ## Notify the owner
 
 Tell the owner about significant new findings: a new official patch, a PC announcement, a new weapon in any category, or a correction to an existing location. Routine timestamp-only runs do not need a message.
@@ -95,7 +108,7 @@ Tell the owner about significant new findings: a new official patch, a PC announ
 
 | File | What it holds |
 | --- | --- |
-| `index.html` | Home page: hero, release status, latest news, links. |
+| `index.html` | Home page: hero, TTWO quote, release status, latest news, links. |
 | `guns.html` | The weapon guide, one section per category. Each card's checkbox `data-weapon-id` is the ledger id. |
 | `cars.html` | The standout-vehicle guide, same card pattern as the guns page. Checkbox `data-weapon-id` is the car id. |
 | `loot.html` | The high-value loot guide, same card pattern. Checkbox `data-weapon-id` is the item id. |
@@ -104,6 +117,7 @@ Tell the owner about significant new findings: a new official patch, a PC announ
 | `rare-guns.html`, `rare-cars.html`, `rare-loot.html` | Redirects to `guns.html`, `cars.html`, and `loot.html`. They keep the `#hash`. Do not put content here. |
 | `news.html` | Dated news and community discoveries. |
 | `assets/style.css` | Shared dark theme, including the found-state, progress-bar, and requirement-badge styles. |
+| `assets/ticker.js` | TTWO quote on the home page only. One fetch chain on load. No other page loads it. |
 | `assets/tracker.js` | Checklist progress for guns, cars, loot, and secrets, and the collapse-when-found row. Guns use `leonida-files.found.v1`. Cars use `leonida-files.cars.found.v1` (`data-store="cars"`). Loot uses `leonida-files.loot.found.v1` (`data-store="loot"`). Secrets use `leonida-files.secrets.found.v1` (`data-store="secrets"`). Totals come from the cards on that page. Controls does not load this script. |
 | `assets/controls.js` | Platform switch and search on the controls page. |
 | `assets/secrets.js` | Search on the secrets page. |
