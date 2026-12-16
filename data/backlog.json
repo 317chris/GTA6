@@ -1,7 +1,7 @@
 {
   "note": "Named in community maps (GTA Forever) but not yet in weapons.json. Promote to weapons.json once steps, a map reference and two sources are confirmed.",
   "source": "https://gtaforever.com/gta-6/map/unique-weapon/",
-  "retrieved": "2026-12-15",
+  "retrieved": "2026-12-16",
   "items": [
     {
       "name": "Martha's 1922 Pistol",
@@ -18,10 +18,6 @@
     {
       "name": "Money Bag 1922",
       "hint": "Same trailer as the Deadringer 1922"
-    },
-    {
-      "name": "Donnie's H&L .38",
-      "hint": "Boot of Donnie's red Blista during the Chapter 1 mission Don Gone (missable)"
     },
     {
       "name": "Stoner K17 MCD",

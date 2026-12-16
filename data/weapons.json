@@ -302,6 +302,50 @@
       "embed_video_id": "bNqea0o7q5Q"
     },
     {
+      "id": "donnies-hl-38",
+      "name": "Donnie's H&L .38",
+      "requirement_type": "mission",
+      "chapter": "Chapter 1",
+      "mission": "Don Gone",
+      "unlock_note": "Only during the Chapter 1 mission Don Gone, after Swamped. Missable if Donnie's car is destroyed before you take the gun.",
+      "requirement_sources": [
+        "https://everyeasteregg.com/guides/week-2026-49"
+      ],
+      "requirement_confidence": "community-reported",
+      "requirement_dispute": null,
+      "category": "Handguns",
+      "base_weapon": "H&L .38 revolver",
+      "region": "Leonida Keys – Key Lento",
+      "location": "Boot of Donnie's red Blista, described as a red '85 Dinka Blista, parked outside his trailer in Key Lento.",
+      "steps": [
+        "Finish Swamped in Chapter 1 so Don Gone shows on the Story map, with the objective to head to Donnie's trailer.",
+        "At the trailer, Jason packs Donnie's things. The revolver is not inside the trailer.",
+        "Go outside to the red Blista and open the boot before the mission has you destroy the car.",
+        "Take the revolver. The roundup says that once collected it is shared between Jason and Lucia."
+      ],
+      "map_ref": {
+        "region": "Leonida Keys – Key Lento",
+        "landmark": "Boot of Donnie's red Blista outside his trailer",
+        "coordinates": null,
+        "links": [
+          "https://everyeasteregg.com/guides/week-2026-49"
+        ]
+      },
+      "video_urls": [],
+      "x_urls": [],
+      "sources": [
+        "https://everyeasteregg.com/guides/week-2026-49"
+      ],
+      "first_documented": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "verification": "community-reported",
+      "notes": [
+        "Missable. The roundup says Output Lag and Game8 both say destroying the car before you take the gun loses it, and that GTA 6 has no mission replay. It says GTA6Locations calls an earlier manual save the only way back.",
+        "This card follows Every Easter Egg's week-of-30-November roundup, which says nine sources agree on the boot of the red Blista during Don Gone. This site opened that roundup on Dec 16, not each underlying guide, so the gun stays community-reported."
+      ],
+      "embed_video_id": null
+    },
+    {
       "id": "crabshack-vf5",
       "name": "Crabshack VF5",
       "requirement_type": "free-roam",

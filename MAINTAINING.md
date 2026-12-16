@@ -67,16 +67,22 @@ High-value finds live in `data/loot.json` and `loot.html`. `data/loot-backlog.js
 
 Hidden controller techniques live in `data/controls.json` and `controls.html`. `data/controls-backlog.json` holds named inputs that are not written up. Do not invent a button, stick direction, or combination. Copy inputs from a source you opened.
 
-1. Never change an existing technique `id`. Tried-it progress is `localStorage` key `leonida-files.controls.found.v1`. Guns, cars, and loot keep their own keys. The platform choice is `leonida-files.controls.platform` and is not progress.
-2. A new technique needs the same fields as the current entries, including `xbox_input`, `playstation_input`, `mapped_from`, `context`, `control_scheme_note`, `tips`, `input_dispute`, `youtube_ids`, and `x_posts`. All inputs are for the Default scheme unless `control_scheme_note` gives a Classic difference.
-3. Mirror it into `controls.html` inside its category. The checkbox `data-weapon-id` is the technique id. The scripts are `assets/tracker.js` with `data-store="controls"` and `assets/controls.js`. Show Xbox and PlayStation on separate labeled rows. Chip only the button names that are already in the input string.
-4. Set `mapped_from` to `playstation` or `xbox` only when the source gave one platform and the other row was filled with the mapping in `button_mapping`. Show that note on the card. Put input disagreements in `input_dispute`, which the page shows on the disputed marker.
+Controls has no tracker. Do not add checkboxes, progress counters, Reset, or Hide, and do not load `assets/tracker.js` on this page. The old key `leonida-files.controls.found.v1` is unused and must not be reused. The platform choice is `leonida-files.controls.platform` and is not progress. The page script is `assets/controls.js` only.
+
+1. Never change an existing technique `id`.
+2. A new technique needs the same fields as the current entries, including `xbox_input`, `playstation_input`, `mapped_from`, `context`, `control_scheme_note`, `tips`, `input_dispute`, `youtube_ids`, and `x_posts`. All inputs are for the Default scheme unless `control_scheme_note` gives a Classic difference. A new card gets a stable `id` and no checkbox.
+3. Mirror it into `controls.html` inside its category. The visible card is the name, a one-line "what it does", and the Xbox and PlayStation inputs as key-cap chips. Tips, sources, videos, scheme notes, and the dispute write-up go inside that card's More info `<details>`. Keep the disputed marker on the card. Show Xbox and PlayStation on separate labeled rows. Chip only the button names that are already in the input string.
+4. Set `mapped_from` to `playstation` or `xbox` only when the source gave one platform and the other row was filled with the mapping in `button_mapping`. Show that note in More info. Put input disagreements in `input_dispute`. The page shows them on the disputed marker and inside More info.
+
+## Found cards
+
+On `guns.html`, `cars.html`, `loot.html`, and `secrets.html`, checking an item collapses that card to one row: the name, the chapter or mission badge when it fits, the checked box, and a green Found or Done label, on a green-tinted row. Clicking the row, or the header button (`aria-expanded`), opens the full card again. Clicking the header again collapses it. Unchecking restores the normal full card. Already-found items render collapsed because the collapse follows the saved checkbox. Hide found/done still hides those cards, and the counters still count them. The behavior lives in `assets/tracker.js` and `assets/style.css`. Do not change the storage keys or the item ids.
 
 ## Secrets
 
 Easter eggs, secret encounters, and mysteries live in `data/secrets.json` and `secrets.html`. `data/secrets-backlog.json` holds names that are not written up. Do not invent a location, step, trigger, reward, video ID, or post URL.
 
-1. Never change an existing `egg-` id. Done-it progress is `localStorage` key `leonida-files.secrets.found.v1`. Guns, cars, loot, and controls keep their own keys.
+1. Never change an existing `egg-` id. Done-it progress is `localStorage` key `leonida-files.secrets.found.v1`. Guns, cars, and loot keep their own keys. Controls is not a checklist.
 2. A new entry needs the same fields as the current ones, including `requirement_type` (`free-roam`, `chapter`, `mission`, `chapter+mission`, or `unknown`), `chapter`, `mission`, `requirement_dispute`, `trigger`, `missable`, `one_time`, `what_it_is`, `reward`, `steps`, `embed_video_id`, `video_urls`, and `x_posts`.
 3. Mirror it into `secrets.html`. The checkbox `data-weapon-id` is the egg id. The scripts are `assets/tracker.js` with `data-store="secrets"` and `assets/secrets.js`. Badge text: `free-roam` is `Free roam`; `unknown` is `Requirement unknown`; otherwise join the chapter and mission with ` · ` when both are set. A `mission` type still shows the chapter when the ledger names one. Show `Missable` only when `missable` is true, and `One-time` only when `one_time` is true.
 4. Debunked claims stay in `hoaxes_excluded` and on the page under "Debunked hoaxes — not real". Do not promote a hoax into the ledger.
@@ -93,12 +99,12 @@ Tell the owner about significant new findings: a new official patch, a PC announ
 | `guns.html` | The weapon guide, one section per category. Each card's checkbox `data-weapon-id` is the ledger id. |
 | `cars.html` | The standout-vehicle guide, same card pattern as the guns page. Checkbox `data-weapon-id` is the car id. |
 | `loot.html` | The high-value loot guide, same card pattern. Checkbox `data-weapon-id` is the item id. |
-| `controls.html` | Hidden controller techniques. Xbox and PlayStation rows. Checkbox `data-weapon-id` is the technique id. |
+| `controls.html` | Hidden controller techniques. Xbox and PlayStation rows. No tracker and no checkbox. Each card's `id` is the technique id. |
 | `secrets.html` | Easter eggs, encounters, and mysteries. Checkbox `data-weapon-id` is the `egg-` id. |
 | `rare-guns.html`, `rare-cars.html`, `rare-loot.html` | Redirects to `guns.html`, `cars.html`, and `loot.html`. They keep the `#hash`. Do not put content here. |
 | `news.html` | Dated news and community discoveries. |
 | `assets/style.css` | Shared dark theme, including the found-state, progress-bar, and requirement-badge styles. |
-| `assets/tracker.js` | Checklist progress. Guns use `leonida-files.found.v1`. Cars use `leonida-files.cars.found.v1` (`data-store="cars"`). Loot uses `leonida-files.loot.found.v1` (`data-store="loot"`). Controls use `leonida-files.controls.found.v1` (`data-store="controls"`). Secrets use `leonida-files.secrets.found.v1` (`data-store="secrets"`). Totals come from the cards on that page. |
+| `assets/tracker.js` | Checklist progress for guns, cars, loot, and secrets, and the collapse-when-found row. Guns use `leonida-files.found.v1`. Cars use `leonida-files.cars.found.v1` (`data-store="cars"`). Loot uses `leonida-files.loot.found.v1` (`data-store="loot"`). Secrets use `leonida-files.secrets.found.v1` (`data-store="secrets"`). Totals come from the cards on that page. Controls does not load this script. |
 | `assets/controls.js` | Platform switch and search on the controls page. |
 | `assets/secrets.js` | Search on the secrets page. |
 | `assets/hero.svg`, `assets/favicon.svg` | Self-made art. |

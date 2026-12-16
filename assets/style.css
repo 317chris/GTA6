@@ -129,5 +129,34 @@ body.page-secrets .weapon.is-found::after,body.page-secrets .weapon:has(.found-c
 .weapon.is-found .found-on,.weapon:has(.found-check:checked) .found-on{display:inline}
 .weapon.is-found::after,.weapon:has(.found-check:checked)::after{content:"FOUND";position:absolute;top:58%;left:50%;transform:translate(-50%,-50%) rotate(-8deg);z-index:1;pointer-events:none;font:900 clamp(2rem,8vw,3.2rem)/1 Impact,"Arial Black",system-ui,sans-serif;letter-spacing:.18em;color:var(--ok);border:4px solid var(--ok);border-radius:10px;padding:.12em .28em;text-shadow:0 0 16px rgba(59,227,154,.55);background:rgba(7,4,15,.28)}
 body:has(#hide-found:checked) .weapon.is-found,body:has(#hide-found:checked) .weapon:has(.found-check:checked){display:none}
-@media(max-width:760px){.facts div{grid-template-columns:1fr;gap:2px}.bar{flex-wrap:wrap;align-items:stretch;padding-top:12px;padding-bottom:12px}nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;gap:8px;flex:1 0 100%}nav a{width:100%;padding:0 8px}html{scroll-padding-top:248px}.hero{padding:56px 0 44px}.found-toggle{width:100%}.cat-progress{justify-content:flex-start}.section-head h2{flex-basis:100%}.weapon-title h3{flex-basis:100%}.dispute summary{min-height:44px;padding:0 12px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile{transition:none}.meter-fill{transition:none}}
+.weapon{transition:padding .18s ease,margin .18s ease,background .18s ease,border-color .18s ease,box-shadow .18s ease}
+.card-body{display:grid;grid-template-rows:1fr;transition:grid-template-rows .18s ease}
+.card-body-inner{overflow:hidden;min-height:0}
+.weapon.is-collapsed .card-body{grid-template-rows:0fr}
+.collapse-toggle{flex:0 0 auto;width:44px;height:44px;min-height:44px;padding:0;border-radius:999px;border:1px solid var(--ok);background:rgba(59,227,154,.14);color:var(--ok);cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.collapse-toggle[hidden]{display:none}
+.collapse-toggle .chev{width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);margin-left:-2px}
+.weapon.is-found:not(.is-collapsed) .collapse-toggle .chev{transform:rotate(45deg);margin:0 0 2px}
+.collapse-toggle:focus-visible{outline:2px solid var(--ok);outline-offset:2px}
+.weapon.is-found>header{cursor:pointer}
+.weapon.is-found.is-collapsed,.weapon.is-collapsed:has(.found-check:checked){padding:8px 12px;margin:8px 0;border-color:rgba(59,227,154,.85);background:linear-gradient(90deg,rgba(59,227,154,.22),rgba(18,8,32,.94) 58%);box-shadow:inset 0 0 0 1px rgba(59,227,154,.5),0 6px 18px rgba(0,0,0,.35)}
+.weapon.is-collapsed>header{flex-wrap:nowrap;align-items:center;gap:8px;border-bottom:0;margin:0;padding:0}
+.weapon.is-found.is-collapsed .weapon-title,.weapon.is-collapsed:has(.found-check:checked) .weapon-title{flex-wrap:nowrap;gap:8px;min-width:0;opacity:1}
+.weapon.is-found.is-collapsed>header,.weapon.is-collapsed:has(.found-check:checked)>header{opacity:1}
+.weapon.is-collapsed .weapon-title h3{flex:1 1 auto;flex-basis:auto;min-width:0;margin:0;font-size:1rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.weapon.is-collapsed .req-badge{flex:0 1 auto;min-width:0;max-width:42%}
+.weapon.is-collapsed .req-label{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.weapon.is-collapsed .badge,.weapon.is-collapsed .flag,.weapon.is-collapsed .value-pill,.weapon.is-collapsed .dispute,.weapon.is-collapsed .dispute-pop{display:none}
+.weapon.is-collapsed .found-toggle{width:auto;flex:0 0 auto;opacity:1}
+.weapon.is-collapsed .found-on{display:inline-flex;align-items:center;gap:6px}
+.weapon.is-collapsed .found-on::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 8px var(--ok)}
+.weapon.is-found.is-collapsed::after,.weapon.is-collapsed:has(.found-check:checked)::after,body.page-secrets .weapon.is-found.is-collapsed::after,body.page-secrets .weapon.is-collapsed:has(.found-check:checked)::after{content:none}
+body.page-controls .weapon{padding:14px 16px;margin:12px 0}
+body.page-controls .weapon>header{border-bottom:0;margin-bottom:4px;padding-bottom:0}
+body.page-controls .control-blurb{margin:0 0 8px;color:#e7dff8}
+body.page-controls .input-row{margin:0 0 6px;padding:8px 10px}
+details.more-info{margin-top:6px;border-top:1px dashed var(--line);padding-top:4px}
+details.more-info>summary{cursor:pointer;color:var(--cyan);font-weight:800;letter-spacing:.04em;min-height:44px;display:inline-flex;align-items:center}
+details.more-info .dispute-pop{display:block;position:static;flex:none;margin:8px 0}
+@media(max-width:760px){.facts div{grid-template-columns:1fr;gap:2px}.bar{flex-wrap:wrap;align-items:stretch;padding-top:12px;padding-bottom:12px}nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;gap:8px;flex:1 0 100%}nav a{width:100%;padding:0 8px}html{scroll-padding-top:248px}.hero{padding:56px 0 44px}.found-toggle{width:100%}.cat-progress{justify-content:flex-start}.section-head h2{flex-basis:100%}.weapon-title h3{flex-basis:100%}.dispute summary{min-height:44px;padding:0 12px}.weapon.is-collapsed .found-toggle{width:auto}.weapon.is-collapsed .weapon-title h3{flex-basis:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile,.card-body,.weapon{transition:none}.meter-fill{transition:none}}

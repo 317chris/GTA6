@@ -100,12 +100,78 @@
     if (note) note.hidden = canStore;
   }
 
+  function itemName(card) {
+    var heading = card.querySelector("h3");
+    return heading ? heading.textContent.replace(/\s+/g, " ").trim() : "this item";
+  }
+
+  function applyCollapse(card) {
+    var on = card.classList.contains("is-found");
+    if (!on) card.classList.remove("is-open");
+    var collapsed = on && !card.classList.contains("is-open");
+    card.classList.toggle("is-collapsed", collapsed);
+    var btn = card.querySelector(".collapse-toggle");
+    if (!btn) return;
+    btn.hidden = !on;
+    btn.setAttribute("aria-expanded", collapsed ? "false" : "true");
+    btn.setAttribute("aria-label", (collapsed ? "Show details for " : "Hide details for ") + itemName(card));
+  }
+
+  function toggleOpen(card) {
+    if (!card.classList.contains("is-found")) return;
+    card.classList.toggle("is-open");
+    applyCollapse(card);
+  }
+
+  function setupCollapse(card) {
+    if (card.querySelector(".collapse-toggle")) return;
+    var header = card.querySelector(":scope > header");
+    if (!header) return;
+    var body = document.createElement("div");
+    body.className = "card-body";
+    var inner = document.createElement("div");
+    inner.className = "card-body-inner";
+    var node = header.nextSibling;
+    while (node) {
+      var next = node.nextSibling;
+      inner.appendChild(node);
+      node = next;
+    }
+    body.appendChild(inner);
+    card.appendChild(body);
+    var cid = cardId(card) || "item";
+    body.id = "details-" + cid;
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "collapse-toggle";
+    btn.hidden = true;
+    btn.setAttribute("aria-expanded", "true");
+    btn.setAttribute("aria-controls", body.id);
+    btn.innerHTML = '<span class="chev" aria-hidden="true"></span>';
+    header.insertBefore(btn, header.firstChild);
+    btn.addEventListener("click", function (ev) {
+      ev.preventDefault();
+      ev.stopPropagation();
+      toggleOpen(card);
+    });
+    header.addEventListener("click", function (ev) {
+      if (!card.classList.contains("is-found")) return;
+      if (ev.target.closest(".found-toggle, a, summary, button, input, label")) return;
+      toggleOpen(card);
+    });
+    card.addEventListener("click", function (ev) {
+      if (ev.target !== card || !card.classList.contains("is-collapsed")) return;
+      toggleOpen(card);
+    });
+  }
+
   function sync() {
     trackedCards().forEach(function (card) {
       var input = card.querySelector("input.found-check");
       var on = !!found[cardId(card)];
       input.checked = on;
       card.classList.toggle("is-found", on);
+      applyCollapse(card);
     });
   }
 
@@ -114,6 +180,7 @@
   }
 
   loadFound();
+  trackedCards().forEach(setupCollapse);
   sync();
 
   trackedCards().forEach(function (card) {

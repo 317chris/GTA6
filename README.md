@@ -2,18 +2,18 @@
 
 Static fan site for Grand Theft Auto VI: unique weapon locations, standout vehicles, high-value loot, hidden controller techniques, and secrets across Leonida, plus news and patch notes. Intended to be published at https://317chris.github.io/GTA6/ (repo `317chris/GTA6`), alongside the `Yankees` and `Games` Pages repos.
 
-**Last updated:** Tuesday, Dec 15, 2026, 2:43 PM ET
+**Last updated:** Wednesday, Dec 16, 2026, 9:14 AM ET
 
 That line is the refresh time. It is stored in `data/meta.json` as `last_updated` (ISO 8601 with an Eastern offset) and written into the HTML as plain text, the same way the Yankees site does it, so visitors see it even if JavaScript does not run.
 
 ## Pages
 
 - [index.html](index.html): home page, release status, latest news, links.
-- [guns.html](guns.html): 25 unique weapons, five per category (Handguns, Submachine Guns, Shotguns, Rifles, Sniper Rifles). Each has exact location, steps, map reference, sources, and a YouTube embed or X post links where found. `rare-guns.html` redirects here and keeps any `#hash`.
+- [guns.html](guns.html): 26 unique weapons (six handguns; five each of Submachine Guns, Shotguns, Rifles, and Sniper Rifles). Each has exact location, steps, map reference, sources, and a YouTube embed or X post links where found. Checked cards collapse to a green row until opened again. `rare-guns.html` redirects here and keeps any `#hash`.
 - [cars.html](cars.html): 25 standout vehicles, five per category (Super Cars, Sports Cars, Muscle Cars, SUVs & Off-Road, Coupes). Same card pattern as the guns page, including the found checklist. `rare-cars.html` redirects here.
 - [loot.html](loot.html): 25 high-value finds, five per category (Luxury Watches, Jewelry & Fenceable Valuables, Collectible Cards, Cash Stashes & Safes, Vault & Heist Scores). Same card pattern, with a value pill and its own found checklist. `rare-loot.html` redirects here.
-- [controls.html](controls.html): 93 non-obvious controller techniques in ten categories, with Xbox and PlayStation inputs. The platform choice is saved in this browser. Tried-it progress uses its own storage key.
-- [secrets.html](secrets.html): 70 Easter eggs, secret encounters, and mysteries in eight categories. Done-it progress uses its own storage key, `leonida-files.secrets.found.v1`.
+- [controls.html](controls.html): 93 non-obvious controller techniques in ten categories, with Xbox and PlayStation inputs. The platform choice is saved in this browser. The page is a quick reference and does not track progress.
+- [secrets.html](secrets.html): 73 Easter eggs, secret encounters, and mysteries in eight categories. Done-it progress uses its own storage key, `leonida-files.secrets.found.v1`. Checked cards collapse to a green row until opened again.
 - [news.html](news.html): dated official news, patches, and notable community finds, each with a source link.
 
 ## Data
@@ -33,7 +33,7 @@ That line is the refresh time. It is stored in `data/meta.json` as `last_updated
 
 ## Conventions
 
-- Plain static HTML and one shared stylesheet (`assets/style.css`). No build step. `guns.html`, `cars.html`, `loot.html`, `controls.html`, and `secrets.html` load `assets/tracker.js` for the checklist. Each page saves progress separately. `controls.html` also loads `assets/controls.js` for the platform switch and search. `secrets.html` loads `assets/secrets.js` for search. The old `rare-guns.html`, `rare-cars.html`, and `rare-loot.html` addresses redirect to the new pages. The rest of the site is unchanged if that script does not run.
+- Plain static HTML and one shared stylesheet (`assets/style.css`). No build step. `guns.html`, `cars.html`, `loot.html`, and `secrets.html` load `assets/tracker.js` for the checklist. Each of those pages saves progress separately. A checked card collapses to one green row until it is opened or unchecked. `controls.html` does not load the tracker. It loads `assets/controls.js` for the platform switch and search. `secrets.html` also loads `assets/secrets.js` for search. The old `rare-guns.html`, `rare-cars.html`, and `rare-loot.html` addresses redirect to the new pages. The rest of the site is unchanged if that script does not run.
 - Relative links only for internal pages, so the site works under the `/GTA6/` path.
 - `.nojekyll` is present, so GitHub Pages serves the files as they are. Markdown files are not rendered as pages.
 - The background art (`assets/hero.svg`) is self-made. No Rockstar artwork is used or hotlinked.

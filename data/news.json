@@ -1,6 +1,46 @@
 {
-  "generated": "2026-12-15T12:48:00-05:00",
+  "generated": "2026-12-16T09:14:24-05:00",
   "items": [
+    {
+      "date": "2026-12-16",
+      "kind": "Platform status",
+      "title": "No patch newer than 1.003.001 found",
+      "summary": "6guides, updated the morning of Dec 15, still lists the current patch as 01.003.001 on PS5 and 1.0.3.1 on Xbox, released Dec 8, and says Rockstar has not announced 01.004.000 or given it a date. A search on Dec 16 did not turn up Rockstar Support or Newswire notes for a later patch. The name 01.004.000 is unofficial.",
+      "sources": [
+        {
+          "label": "6guides: next patch check",
+          "url": "https://6guides.com/news/gta-6-next-patch-01-004-000/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "Community",
+      "title": "Radio riddle, an Undead Nightmare painting, and an Electric Fang arcade machine",
+      "summary": "Dexerto, Polygon, and Games.gg describe a spoken riddle under Michael Bibi's Rhythm of the Night on CircoLoco Records Radio. They do not agree on every word, and none has a confirmed place or reward. FanboyDestroy describes a garage painting on the northernmost building of the Rialto Islands that shows Ayauhtéotl and the Undead Nightmare jade mask; GTA6 University lists the painting on those islands. ps5.news describes an arcade machine at Electric Fang Tattoo in Stockyard that changes the shop's lighting and leads to a tattoo and a T-shirt. That shop write-up is a single source and says the Ultimate Edition is required.",
+      "sources": [
+        {
+          "label": "Dexerto: Rhythm of the Night",
+          "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/hidden-radio-message-rhythm-of-the-night/"
+        },
+        {
+          "label": "Polygon",
+          "url": "https://www.polygon.com/gta-6-rhythm-of-the-night-circoloco-mystery/"
+        },
+        {
+          "label": "Games.gg",
+          "url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-hidden-radio-message-clues-and-places-checked/"
+        },
+        {
+          "label": "FanboyDestroy: Undead Nightmare painting",
+          "url": "https://fanboydestroy.com/games/gta-6-garage-painting-red-dead-undead-nightmare-easter-egg/"
+        },
+        {
+          "label": "ps5.news: Electric Fang arcade",
+          "url": "https://ps5.news/latest/gta-6-tattoo-shop-arcade-easter-egg-rewards/"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "kind": "Community",
@@ -50,6 +90,26 @@
       ]
     },
     {
+      "date": "2026-12-11",
+      "kind": "Official",
+      "title": "Justice's Grand Theft Auto VI: Original Score is out",
+      "summary": "Consequence's Dec 11 story says Justice released the score through Ed Banger Records and Because Music, about three hours, and prints a 51-track list from Starting From Zero through Penthouse (Finale). It says Justice scored story moments and Overmono scored open-world sequences. Because Music's release note says the album is out on digital platforms, 2xCD, and 3xLP (a limited Triple Crystal Clear edition and standard black), describing 30 tracks plus bonus digital tracks in a three-hour suite. GTA6Wire says Rockstar's Dec 11 Newswire post gives the count as 51 total tracks, available to stream, download, and buy on CD and vinyl. This site did not open the Newswire page itself.",
+      "sources": [
+        {
+          "label": "Consequence",
+          "url": "https://consequence.net/2026/12/justice-grand-theft-auto-6-score-release/"
+        },
+        {
+          "label": "Because Music",
+          "url": "https://www.because.tv/justice-grand-theft-auto-vi-original-score-is-out-now/"
+        },
+        {
+          "label": "GTA6Wire, citing Rockstar Newswire",
+          "url": "https://gta6wire.net/news/gta-6-original-score"
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "kind": "Community",
       "title": "Scarface easter egg: the Little Friend W-10",
@@ -62,6 +122,18 @@
         {
           "label": "X post",
           "url": "https://x.com/i/status/2130620986626375739"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "Platform news",
+      "title": "GTA 6 streams on Samsung Smart TVs through Xbox Cloud Gaming",
+      "summary": "Xbox Wire says Grand Theft Auto VI can be played on a supported Samsung Smart TV through Xbox Cloud Gaming, with no console and no game download. Owners of the Xbox version do not buy it again: open the Xbox app and stream it. New players can buy it in that app or in the Xbox store. Streaming can use Game Pass cloud playtime, purchased cloud playtime, or an ad-supported option. The app is on select Samsung TVs from 2021 on. Xbox recommends 20 Mbps or higher, on Ethernet or 5 GHz Wi-Fi. The same post says Grand Theft Auto V, Red Dead Redemption 2, and more Rockstar games start cloud streaming as well. GTA VI still has to be purchased separately, and availability varies by market and device.",
+      "sources": [
+        {
+          "label": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/"
         }
       ]
     },
