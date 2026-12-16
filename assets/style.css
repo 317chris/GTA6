@@ -1,4 +1,4 @@
-/* Leonida Files — shared theme. Original CSS/SVG art only; no Rockstar artwork. */
+/* No Ads. No BS. Just GTA. — shared theme. Original CSS/SVG art only; no Rockstar artwork. */
 :root{--bg:#07040f;--bg2:#12061f;--card:rgba(24,10,42,.88);--line:rgba(255,61,154,.35);--pink:#ff3d9a;--orange:#ff9a3c;--purple:#8a3ffc;--cyan:#19e3ff;--text:#f3ecff;--muted:#b3a5cf;--ok:#3be39a;--warn:#ffc15a;--bad:#ff5d73}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -8,7 +8,7 @@ a{color:var(--cyan);text-underline-offset:3px}a:hover{color:#fff}
 .skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:8px 12px;z-index:100}.skip:focus{left:8px;top:8px}
 header.site{position:sticky;top:0;z-index:50;background:rgba(7,4,15,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px;flex-wrap:nowrap}
-.brand{font:900 1.25rem/1 "Arial Black",Impact,system-ui,sans-serif;letter-spacing:.14em;color:#fff;text-decoration:none;flex:0 0 auto}
+.brand{font:900 1.25rem/1 "Arial Black",Impact,system-ui,sans-serif;letter-spacing:.14em;color:#fff;text-decoration:none;flex:0 0 auto;white-space:nowrap}
 .brand span{background:linear-gradient(90deg,var(--orange),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
 nav{display:flex;flex-wrap:nowrap;align-items:center;gap:8px}
 nav a{color:var(--text);text-decoration:none;margin:0;font-weight:800;letter-spacing:.05em;text-transform:uppercase;font-size:.82rem;min-height:44px;padding:0 12px;display:inline-flex;align-items:center;justify-content:center;border-radius:999px;border:1px solid rgba(255,61,154,.45);background:rgba(18,6,31,.72);white-space:nowrap}
@@ -18,7 +18,7 @@ nav a:hover,nav a[aria-current=page]{color:#fff;border-color:var(--pink);backgro
 .section-cards .tile strong{font-size:1.45rem;letter-spacing:.08em;text-transform:uppercase}
 .hero{position:relative;padding:84px 0 70px;background:linear-gradient(180deg,rgba(7,4,15,.15),rgba(7,4,15,.85)),url("hero.svg") center bottom/cover no-repeat,var(--bg2);border-bottom:2px solid var(--pink);box-shadow:0 8px 40px rgba(255,61,154,.25)}
 .hero h1{margin:0 0 8px;font:900 clamp(2.2rem,7vw,4.6rem)/1 "Arial Black",Impact,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;text-shadow:0 0 18px rgba(255,61,154,.8),0 0 42px rgba(255,154,60,.5)}
-.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--orange),var(--pink),var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--orange),var(--pink),var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;white-space:nowrap}
 .hero p.lead{max-width:640px;font-size:1.15rem;color:#f0e6ff;margin:8px 0 18px}
 .hero.small{padding:46px 0 38px}
 .updated{display:inline-block;padding:7px 14px;border:1px solid var(--cyan);border-radius:999px;color:var(--cyan);font-weight:700;font-size:.9rem;background:rgba(7,4,15,.6)}
