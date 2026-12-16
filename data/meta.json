@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T10:56:37-05:00",
-  "last_updated_text": "Wednesday, Dec 16, 2026, 10:56 AM ET",
+  "last_updated": "2026-12-16T11:29:33-05:00",
+  "last_updated_text": "Wednesday, Dec 16, 2026, 11:29 AM ET",
   "game_status": {
     "released": "2026-11-19",
     "platforms": [
@@ -20,5 +20,20 @@
     "Sniper Rifles": 13,
     "Small Game Rifles": 3,
     "Machine Guns": 2
+  },
+  "car_counts": {
+    "total": 282,
+    "Super Cars": 21,
+    "Sports Cars": 12,
+    "Muscle Cars": 44,
+    "SUVs & Off-Road": 27,
+    "Coupes": 24,
+    "Motorcycles & Bikes": 55,
+    "Pickups & Trucks": 24,
+    "Boats & Watercraft": 18,
+    "Vans": 16,
+    "Aircraft": 16,
+    "Golf Carts & Utility": 13,
+    "Sedans": 12
   }
 }
