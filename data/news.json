@@ -1,6 +1,34 @@
 {
-  "generated": "2026-12-16T09:14:24-05:00",
+  "generated": "2026-12-16T10:56:37-05:00",
   "items": [
+    {
+      "date": "2026-12-16",
+      "kind": "Community",
+      "title": "Gun guides line up on 121 variants",
+      "summary": "GTABase and PowerPyx each list 130 unique variants, and 9 of those are melee, which leaves 121 guns. Game8 and IGN say 127 in total. Subtracting those 9 melee weapons leaves 118, which is 130 minus the 3 Ultimate Edition items those totals leave out. MapPulse says 128. That count adds the Deever Tech GLR40 and leaves out two Ultimate Edition pistols. The Guns page now has a card for each of the 121. The GLR40 stays off the checklist because GTABase and Game8 file it as a standard launcher.",
+      "sources": [
+        {
+          "label": "PowerPyx: all weapon variants",
+          "url": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+        },
+        {
+          "label": "Output Lag: unique weapons",
+          "url": "https://outputlag.com/guides/gta-6-unique-weapons-locations/"
+        },
+        {
+          "label": "MapPulse: unique weapons",
+          "url": "https://mappulse.gg/gta-6/unique-weapons"
+        },
+        {
+          "label": "Vice Atlas: weapons",
+          "url": "https://www.vice-atlas.com/weapons/"
+        },
+        {
+          "label": "GTA6Info: unique weapons",
+          "url": "https://gta6info.com/wiki/Unique_Weapons"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "kind": "Platform status",

@@ -36,7 +36,13 @@ h3{margin:0;font-size:1.25rem}h4{margin:18px 0 6px;color:var(--orange);text-tran
 .newsitem time{color:var(--orange);font-weight:700;font-size:.85rem}.newsitem h3{font-size:1.05rem;margin:2px 0 4px}.newsitem p{margin:4px 0;color:#e3d8f7}
 .kind{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:999px;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;border:1px solid var(--purple);color:#cdb6ff}
 .srcs{font-size:.9rem;color:var(--muted)}
-.jump{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}.jump a{padding:6px 14px;border:1px solid var(--pink);border-radius:999px;text-decoration:none;color:#fff;font-weight:600;font-size:.9rem}.jump a:hover{background:var(--pink)}
+.jump{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}.jump a{padding:6px 14px;border:1px solid var(--pink);border-radius:999px;text-decoration:none;color:#fff;font-weight:600;font-size:.9rem}.jump a:hover,.jump a.is-on,.jump a[aria-pressed="true"]{background:var(--pink)}
+#search-empty{color:var(--muted);margin:0 0 14px}
+.ref-wrap{overflow-x:auto}
+.ref-table{width:100%;border-collapse:collapse;font-size:.9rem}
+.ref-table th,.ref-table td{border-bottom:1px solid var(--line);text-align:left;vertical-align:top;padding:8px 10px}
+.ref-table th{color:var(--orange);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase}
+details.base-ref>summary{cursor:pointer;font-weight:800;color:#fff;letter-spacing:.04em}
 .weapon{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:20px;margin:20px 0;box-shadow:0 0 0 1px rgba(138,63,252,.15),0 10px 30px rgba(0,0,0,.45)}
 .weapon>header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;border-bottom:1px dashed var(--line);padding-bottom:10px;margin-bottom:12px}
 .badge{padding:3px 10px;border-radius:999px;font-size:.75rem;font-weight:700;border:1px solid}
@@ -73,6 +79,7 @@ footer.site{border-top:1px solid var(--line);background:rgba(7,4,15,.95);padding
 .flag-once{color:var(--cyan);border-color:var(--cyan);background:rgba(25,227,255,.08)}
 .flag-plus{color:#cdb6ff;border-color:var(--purple);background:rgba(138,63,252,.15)}
 .flag-store{color:#ffe08a;border-color:var(--orange);background:rgba(255,154,60,.14)}
+.flag-ue{color:#cdb6ff;border-color:var(--purple);background:rgba(138,63,252,.15)}
 .value-pill{display:inline-flex;align-items:center;min-height:28px;padding:3px 12px;border-radius:999px;font:800 .82rem/1.2 system-ui,sans-serif;letter-spacing:.02em;white-space:nowrap}
 .value-money{color:#1a1004;background:linear-gradient(90deg,#ff9a3c,#ffe08a);border:1px solid #ffe08a;box-shadow:0 0 12px rgba(255,154,60,.35)}
 .value-none{color:var(--muted);border:1px solid rgba(179,165,207,.45);background:rgba(7,4,15,.45)}
