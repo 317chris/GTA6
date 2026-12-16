@@ -22,6 +22,18 @@ nav a:hover,nav a[aria-current=page]{color:#fff;border-color:var(--pink);backgro
 .hero p.lead{max-width:640px;font-size:1.15rem;color:#f0e6ff;margin:8px 0 18px}
 .hero.small{padding:46px 0 38px}
 .updated{display:inline-block;padding:7px 14px;border:1px solid var(--cyan);border-radius:999px;color:var(--cyan);font-weight:700;font-size:.9rem;background:rgba(7,4,15,.6)}
+.ticker{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;width:fit-content;max-width:100%;margin:14px 0 0;padding:8px 14px;border:1px solid rgba(25,227,255,.45);border-radius:14px;background:rgba(7,4,15,.72);box-shadow:0 0 18px rgba(25,227,255,.08);line-height:1.35}
+.ticker-name{color:#fff;font-weight:800;text-decoration:none;letter-spacing:.02em;max-width:100%}
+.ticker-name:hover{color:var(--cyan)}
+.ticker-name:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:6px}
+.ticker-slot.is-pending{color:var(--muted);font-size:.85rem}
+.ticker-slot:not(.is-pending){display:contents}
+.ticker-price{color:#fff;font-weight:800;font-size:1.2rem;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.ticker-chg{font-weight:800;font-variant-numeric:tabular-nums}
+.ticker-chg.up{color:var(--ok)}
+.ticker-chg.down{color:var(--bad)}
+.ticker-chg.flat{color:var(--muted)}
+.ticker-note,.ticker-asof{color:var(--muted);font-size:.82rem}
 main{padding:34px 0 60px}
 h2{font:800 1.5rem/1.2 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;margin:36px 0 14px;padding-left:12px;border-left:4px solid var(--pink)}
 h3{margin:0;font-size:1.25rem}h4{margin:18px 0 6px;color:var(--orange);text-transform:uppercase;letter-spacing:.08em;font-size:.82rem}
