@@ -2,7 +2,7 @@
 
 Static fan site for Grand Theft Auto VI: unique weapon locations, standout vehicles, high-value loot, hidden controller techniques, and secrets across Leonida, plus news and patch notes. Intended to be published at https://317chris.github.io/GTA6/ (repo `317chris/GTA6`), alongside the `Yankees` and `Games` Pages repos.
 
-**Last updated:** Wednesday, Dec 16, 2026, 10:56 AM ET
+**Last updated:** Wednesday, Dec 16, 2026, 11:29 AM ET
 
 That line is the refresh time. It is stored in `data/meta.json` as `last_updated` (ISO 8601 with an Eastern offset) and written into the HTML as plain text, the same way the Yankees site does it, so visitors see it even if JavaScript does not run.
 
@@ -10,7 +10,7 @@ That line is the refresh time. It is stored in `data/meta.json` as `last_updated
 
 - [index.html](index.html): home page, release status, latest news, links.
 - [guns.html](guns.html): 121 unique weapons (41 handguns, 21 submachine guns, 19 shotguns, 22 rifles, 13 sniper rifles, 3 small game rifles, and 2 machine guns). Each has exact location, steps, map reference, sources, and a YouTube embed or X post links where found. Checked cards collapse to a green row until opened again. `rare-guns.html` redirects here and keeps any `#hash`.
-- [cars.html](cars.html): 25 standout vehicles, five per category (Super Cars, Sports Cars, Muscle Cars, SUVs & Off-Road, Coupes). Same card pattern as the guns page, including the found checklist. `rare-cars.html` redirects here.
+- [cars.html](cars.html): 282 unique vehicles (21 Super Cars, 12 Sports Cars, 44 Muscle Cars, 27 SUVs & Off-Road, 24 Coupes, 55 Motorcycles & Bikes, 24 Pickups & Trucks, 18 Boats & Watercraft, 16 Vans, 16 Aircraft, 13 Golf Carts & Utility, 12 Sedans), the 281 Standout vehicles plus the Paul Walker tribute Penumbra. Same card pattern as the guns page, including the found checklist. A collapsible table lists 277 base models. `rare-cars.html` redirects here.
 - [loot.html](loot.html): 25 high-value finds, five per category (Luxury Watches, Jewelry & Fenceable Valuables, Collectible Cards, Cash Stashes & Safes, Vault & Heist Scores). Same card pattern, with a value pill and its own found checklist. `rare-loot.html` redirects here.
 - [controls.html](controls.html): 93 non-obvious controller techniques in ten categories, with Xbox and PlayStation inputs. The platform choice is saved in this browser. The page is a quick reference and does not track progress.
 - [secrets.html](secrets.html): 73 Easter eggs, secret encounters, and mysteries in eight categories. Done-it progress uses its own storage key, `leonida-files.secrets.found.v1`. Checked cards collapse to a green row until opened again.
@@ -20,7 +20,7 @@ That line is the refresh time. It is stored in `data/meta.json` as `last_updated
 
 - `data/weapons.json`: the ledger of every documented weapon. Update runs read it first so they do not add a weapon twice.
 - `data/cars.json`: the ledger of every documented standout vehicle.
-- `data/cars-backlog.json`: cars named by community sources but not yet written up.
+- `data/cars-backlog.json`: cars named by community sources but not yet written up. Empty after the standout pass; those names are in `data/cars.json`.
 - `data/loot.json`: the ledger of every documented high-value find.
 - `data/loot-backlog.json`: loot named by community sources but not yet written up.
 - `data/controls.json`: the ledger of documented controller techniques.
