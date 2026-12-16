@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T11:29:33-05:00",
-  "last_updated_text": "Wednesday, Dec 16, 2026, 11:29 AM ET",
+  "last_updated": "2026-12-16T12:10:49-05:00",
+  "last_updated_text": "Wednesday, Dec 16, 2026, 12:10 PM ET",
   "game_status": {
     "released": "2026-11-19",
     "platforms": [
@@ -35,5 +35,25 @@
     "Aircraft": 16,
     "Golf Carts & Utility": 13,
     "Sedans": 12
+  },
+  "loot_counts": {
+    "total": 1125,
+    "Luxury Watches": 35,
+    "Jewelry & Fenceable Valuables": 11,
+    "Collectible Cards": 480,
+    "Cash Stashes & Safes": 31,
+    "Illegal Operations": 40,
+    "Vault & Heist Scores": 8,
+    "Small Bank Jobs": 14,
+    "Payday Loans": 7,
+    "Smash 'N' Grabs": 35,
+    "Kenton's Treasures": 41,
+    "Underwater Discoveries": 33,
+    "Cocaine Flamingos": 125,
+    "Magazines, Books & Book Swaps": 34,
+    "Messages in a Bottle": 6,
+    "WAiNK Scans": 108,
+    "Ahol Street Art": 112,
+    "1010 Murals": 5
   }
 }
