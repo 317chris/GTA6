@@ -1408,11 +1408,12 @@
         "https://gta6ops.com/database/hunters-laird-350/"
       ],
       "first_documented": "2026-12-15",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "verification": "community-reported",
       "notes": [
         "The event location differs: an intersection south of Hamlet (FandomWire), a back road near Hamlet in Grassrivers (GTA Boom), Watson Bay (GTA Town). The reward is consistent.",
-        "Some guides say the event can be missed."
+        "Some guides say the event can be missed.",
+        "Several major guides list this rifle, including Game8, GTABase, GTA Town and Every Easter Egg."
       ],
       "embed_video_id": "Lxml9_VNlMA"
     },
@@ -1466,6 +1467,375 @@
       "verification": "confirmed",
       "notes": [
         "No dedicated video found. Game8 and GTABase list it as a unique Laird 350."
+      ],
+      "embed_video_id": null
+    },
+    {
+      "id": "iaa-sms-01",
+      "name": "IAA SMS-01",
+      "requirement_type": "mission",
+      "chapter": "Chapter 1",
+      "mission": null,
+      "unlock_note": "Appears only after the UFO sniper easter egg in the Washington Beach parking garage, the same encounter as the Internal Affairs FF-SR. Chapter 1. It is a Shrewsbury SMS-01.",
+      "requirement_sources": [
+        "https://www.gamespot.com/articles/gta-6-legendary-sniper-rifle-alien-abduction/",
+        "https://gta6-life.com/en/guides/gta-6-unique-sniper-rifles/"
+      ],
+      "requirement_confidence": "confirmed",
+      "requirement_dispute": null,
+      "category": "Sniper Rifles",
+      "base_weapon": "SMS-01 (Shrewsbury SMS-01)",
+      "region": "Washington Beach, Northside Ave",
+      "location": "At the very top of the Aichi Condominiums roof on Northside Ave, Washington Beach. It appears only after the UFO sniper easter egg in the Washington Beach parking garage.",
+      "steps": [
+        "Finish the night-time UFO sniper easter egg in the Washington Beach parking garage. This is the same encounter that places the Internal Affairs FF-SR. The rifle is not on the roof before that.",
+        "Go to the Aichi Condominiums on Northside Ave in Washington Beach.",
+        "Climb to the very top of the roof.",
+        "Pick up the IAA SMS-01. It is a Shrewsbury SMS-01."
+      ],
+      "map_ref": {
+        "region": "Washington Beach",
+        "landmark": "Very top of the Aichi Condominiums roof on Northside Ave",
+        "coordinates": null,
+        "links": [
+          "https://www.gamespot.com/articles/gta-6-legendary-sniper-rifle-alien-abduction/",
+          "https://gta6-life.com/en/guides/gta-6-unique-sniper-rifles/"
+        ]
+      },
+      "video_urls": [],
+      "x_urls": [],
+      "sources": [
+        "https://www.gamespot.com/articles/gta-6-legendary-sniper-rifle-alien-abduction/",
+        "https://gta6-life.com/en/guides/gta-6-unique-sniper-rifles/"
+      ],
+      "first_documented": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "verification": "confirmed",
+      "notes": [
+        "Same Washington Beach parking-garage UFO sniper easter egg as the Internal Affairs FF-SR."
+      ],
+      "embed_video_id": null
+    },
+    {
+      "id": "fib-sm-69",
+      "name": "FIB SM-69",
+      "requirement_type": "mission",
+      "chapter": "Chapter 1",
+      "mission": null,
+      "unlock_note": "The third rooftop rifle from the UFO sniper easter egg in the Washington Beach parking garage. It appears only after that encounter. Chapter 1. It is a Shrewsbury SM-69. The roof itself is disputed.",
+      "requirement_sources": [
+        "https://www.gamespot.com/articles/gta-6-legendary-sniper-rifle-alien-abduction/",
+        "https://gta6-life.com/en/guides/gta-6-unique-sniper-rifles/"
+      ],
+      "requirement_confidence": "confirmed",
+      "requirement_dispute": null,
+      "category": "Sniper Rifles",
+      "base_weapon": "SM-69 (Shrewsbury SM-69)",
+      "region": "Washington Beach / Vice Beach (roof disputed)",
+      "location": "Disputed. GameSpot: Wash Haus roof at Northside and Atlantic, next to a dead assassin. Other guides: a Vice Beach skyscraper between two hospitals.",
+      "steps": [
+        "Finish the UFO sniper easter egg in the Washington Beach parking garage. This rifle is the third rooftop sniper from that encounter, and it shows up only after the encounter. Chapter 1.",
+        "GameSpot places the FIB SM-69 on the Wash Haus roof at Northside and Atlantic, next to a dead assassin.",
+        "Other guides place it on a Vice Beach skyscraper between two hospitals.",
+        "Check both roofs. It is a Shrewsbury SM-69."
+      ],
+      "map_ref": {
+        "region": "Washington Beach / Vice Beach",
+        "landmark": "Disputed: Wash Haus roof at Northside and Atlantic, or a Vice Beach skyscraper between two hospitals",
+        "coordinates": null,
+        "links": [
+          "https://www.gamespot.com/articles/gta-6-legendary-sniper-rifle-alien-abduction/",
+          "https://gta6-life.com/en/guides/gta-6-unique-sniper-rifles/"
+        ]
+      },
+      "video_urls": [],
+      "x_urls": [],
+      "sources": [
+        "https://www.gamespot.com/articles/gta-6-legendary-sniper-rifle-alien-abduction/",
+        "https://gta6-life.com/en/guides/gta-6-unique-sniper-rifles/"
+      ],
+      "first_documented": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "verification": "community-reported",
+      "notes": [
+        "Location disputed. GameSpot says the Wash Haus roof at Northside and Atlantic, next to a dead assassin. Other guides say a Vice Beach skyscraper between two hospitals."
+      ],
+      "embed_video_id": null
+    },
+    {
+      "id": "island-poacher-ff-50",
+      "name": "Island Poacher FF-50",
+      "requirement_type": "free-roam",
+      "chapter": "Chapter 1",
+      "mission": null,
+      "unlock_note": "Looted from the hunter's body during the Hyde Island manhunt in northern Lummox County. Take it before you leave. Game8 lists Chapter 1. It is a Fairview FF-50 heavy sniper.",
+      "requirement_sources": [
+        "https://detonated.com/gta-6-weapon-variant-locations",
+        "https://gta6help.com/weapons/sniper-rifles/",
+        "https://thegameswiki.com/gta6/wiki/unique-weapons"
+      ],
+      "requirement_confidence": "community-reported",
+      "requirement_dispute": null,
+      "category": "Sniper Rifles",
+      "base_weapon": "FF-50 (Fairview FF-50 heavy sniper rifle)",
+      "region": "Hyde Island, northern Lummox County",
+      "location": "On the hunter's body during the Hyde Island manhunt in northern Lummox County. Loot it before you leave.",
+      "steps": [
+        "Go to Hyde Island in northern Lummox County and start the manhunt.",
+        "Survive the hunt.",
+        "Loot the Island Poacher FF-50 from the hunter's body before you leave the island.",
+        "Game8 lists this as a Chapter 1 pickup. It is a Fairview FF-50 heavy sniper. The fight itself is on the Secrets page."
+      ],
+      "map_ref": {
+        "region": "Hyde Island, northern Lummox County",
+        "landmark": "Hunter's body during the Hyde Island manhunt",
+        "coordinates": null,
+        "links": [
+          "https://detonated.com/gta-6-weapon-variant-locations",
+          "https://gta6help.com/weapons/sniper-rifles/",
+          "https://thegameswiki.com/gta6/wiki/unique-weapons"
+        ]
+      },
+      "video_urls": [],
+      "x_urls": [],
+      "sources": [
+        "https://detonated.com/gta-6-weapon-variant-locations",
+        "https://gta6help.com/weapons/sniper-rifles/",
+        "https://thegameswiki.com/gta6/wiki/unique-weapons"
+      ],
+      "first_documented": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "verification": "confirmed",
+      "notes": [
+        "Take it from the body before you leave. Game8 lists Chapter 1. The Hyde Island manhunt is written up on the Secrets page."
+      ],
+      "embed_video_id": null
+    },
+    {
+      "id": "mister-mangrove-laird-350",
+      "name": "Mister Mangrove Laird 350",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 2",
+      "mission": "Help Kirk Find Mr. Mangrove",
+      "unlock_note": "Kirk hands it over at the start of Help Kirk Find Mr. Mangrove, his third stranger mission. Night only, near Cottonmouth Lake. Play as Lucia in Chapter 2. You keep the rifle whichever ending you take. It is a Fortune & Son Laird 350 tranquilizer.",
+      "requirement_sources": [
+        "https://gta6-life.com/en/guides/gta-6-unique-sniper-rifles/",
+        "https://detonated.com/gta-6-weapon-variant-locations"
+      ],
+      "requirement_confidence": "community-reported",
+      "requirement_dispute": "The Games Wiki calls it the third quest of the 'Skunk Apeology 101' questline. GTA6 LIFE corrected the mission name to 'Help Kirk Find Mr. Mangrove' on Dec 13.",
+      "category": "Sniper Rifles",
+      "base_weapon": "Laird 350 (Fortune & Son Laird 350, tranquilizer)",
+      "region": "Near Cottonmouth Lake",
+      "location": "Given by Kirk at the start of Help Kirk Find Mr. Mangrove, at night, near Cottonmouth Lake.",
+      "steps": [
+        "Play as Lucia in Chapter 2.",
+        "At night, go near Cottonmouth Lake and start Help Kirk Find Mr. Mangrove, Kirk's third stranger mission.",
+        "Kirk hands you the Mister Mangrove Laird 350 at the start. It is a Fortune & Son Laird 350 tranquilizer.",
+        "You keep the rifle whichever ending the mission has."
+      ],
+      "map_ref": {
+        "region": "Near Cottonmouth Lake",
+        "landmark": "Start of Help Kirk Find Mr. Mangrove, at night",
+        "coordinates": null,
+        "links": [
+          "https://gta6-life.com/en/guides/gta-6-unique-sniper-rifles/",
+          "https://detonated.com/gta-6-weapon-variant-locations"
+        ]
+      },
+      "video_urls": [],
+      "x_urls": [],
+      "sources": [
+        "https://gta6-life.com/en/guides/gta-6-unique-sniper-rifles/",
+        "https://detonated.com/gta-6-weapon-variant-locations"
+      ],
+      "first_documented": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "verification": "confirmed",
+      "notes": [
+        "The Games Wiki calls this the third quest of the Skunk Apeology 101 questline. GTA6 LIFE corrected the name to Help Kirk Find Mr. Mangrove on Dec 13.",
+        "Night only. Played as Lucia. Kept whichever ending."
+      ],
+      "embed_video_id": null
+    },
+    {
+      "id": "gun-nut-sms-01",
+      "name": "Gun Nut SMS-01",
+      "requirement_type": "free-roam",
+      "chapter": "Chapter 1",
+      "mission": null,
+      "unlock_note": "Game8 lists Chapter 1. Gun case on the kitchen counter of a beach house in south-east Key Lento, near The Wonder Whale. Break the door and an armed occupant appears. It is a Shrewsbury SMS-01 with a 10-round magazine. Other houses are reported.",
+      "requirement_sources": [
+        "https://game8.co/games/GTA-6/archives/639316",
+        "https://thegameswiki.com/gta6/wiki/unique-weapons"
+      ],
+      "requirement_confidence": "community-reported",
+      "requirement_dispute": null,
+      "category": "Sniper Rifles",
+      "base_weapon": "SMS-01 (Shrewsbury SMS-01, 10-round magazine)",
+      "region": "South-east Key Lento, near The Wonder Whale",
+      "location": "Gun case on the kitchen counter of a beach house in south-east Key Lento, near The Wonder Whale.",
+      "steps": [
+        "Go to the beach house in south-east Key Lento, near The Wonder Whale. Game8 lists this rifle in Chapter 1.",
+        "Break the door. An armed occupant appears.",
+        "Take the Gun Nut SMS-01 from the gun case on the kitchen counter. It is a Shrewsbury SMS-01 with a 10-round magazine."
+      ],
+      "map_ref": {
+        "region": "South-east Key Lento",
+        "landmark": "Beach house kitchen counter near The Wonder Whale",
+        "coordinates": null,
+        "links": [
+          "https://game8.co/games/GTA-6/archives/639316",
+          "https://thegameswiki.com/gta6/wiki/unique-weapons"
+        ]
+      },
+      "video_urls": [],
+      "x_urls": [],
+      "sources": [
+        "https://game8.co/games/GTA-6/archives/639316",
+        "https://thegameswiki.com/gta6/wiki/unique-weapons"
+      ],
+      "first_documented": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "verification": "community-reported",
+      "notes": [
+        "Other Gun Nut houses are reported. Game8 also lists a house near Jason's house. GTA6 LIFE lists two in Key Lento, one in Watson Bay, and one in Ambrosia."
+      ],
+      "embed_video_id": null
+    },
+    {
+      "id": "killtelligence-sm-69",
+      "name": "Killtelligence SM-69",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 2",
+      "mission": "Veteran Hunted",
+      "unlock_note": "Bret Vogel gives it free, with $500, at the start of Veteran Hunted. That Jason-only Strangers & Freaks mission opens the hunting side quests and is available after Coffee Break. Chapter 2, near Mount Kalaga in Lummox County. It is a Shrewsbury SM-69.",
+      "requirement_sources": [
+        "https://game8.co/games/GTA-6/archives/641124",
+        "https://www.gtabase.com/gta-6/weapons/killtelligence-sm-69"
+      ],
+      "requirement_confidence": "confirmed",
+      "requirement_dispute": null,
+      "category": "Sniper Rifles",
+      "base_weapon": "SM-69 (Shrewsbury SM-69)",
+      "region": "Near Mount Kalaga, Lummox County",
+      "location": "Given by Bret Vogel at the start of Veteran Hunted, near Mount Kalaga in Lummox County.",
+      "steps": [
+        "Finish Coffee Break. Veteran Hunted is available after that, in Chapter 2.",
+        "Play as Jason. This Strangers & Freaks mission is Jason-only, and it opens the hunting side quests. Start it near Mount Kalaga in Lummox County.",
+        "At the start, Bret Vogel gives you the Killtelligence SM-69 for free, along with $500.",
+        "It is a Shrewsbury SM-69."
+      ],
+      "map_ref": {
+        "region": "Mount Kalaga, Lummox County",
+        "landmark": "Start of Veteran Hunted, given by Bret Vogel",
+        "coordinates": null,
+        "links": [
+          "https://game8.co/games/GTA-6/archives/641124",
+          "https://www.gtabase.com/gta-6/weapons/killtelligence-sm-69"
+        ]
+      },
+      "video_urls": [],
+      "x_urls": [],
+      "sources": [
+        "https://game8.co/games/GTA-6/archives/641124",
+        "https://www.gtabase.com/gta-6/weapons/killtelligence-sm-69"
+      ],
+      "first_documented": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "verification": "confirmed",
+      "notes": [
+        "Jason only. Bret Vogel also gives $500 with the rifle. Veteran Hunted opens the hunting side quests and is available after Coffee Break."
+      ],
+      "embed_video_id": null
+    },
+    {
+      "id": "fincredible-laird-350",
+      "name": "Fincredible Laird 350",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 1",
+      "mission": "Gear Up",
+      "unlock_note": "Store purchase. Only at Guns Aplenty! in Watson Bay, west of Hamlet, for $2,000. Unlocks after Gear Up in Chapter 1 and needs a bank account. It is a Fortune & Son Laird 350 with a 6-round magazine and a fish-scale wrap.",
+      "requirement_sources": [
+        "https://game8.co/games/GTA-6/archives/638942",
+        "https://gta6help.com/weapons/sniper-rifles/"
+      ],
+      "requirement_confidence": "confirmed",
+      "requirement_dispute": null,
+      "category": "Sniper Rifles",
+      "base_weapon": "Laird 350 (Fortune & Son Laird 350, 6-round magazine, fish-scale wrap)",
+      "region": "Watson Bay, west of Hamlet",
+      "location": "Guns Aplenty! in Watson Bay, west of Hamlet. $2,000. This is the only shop that sells it.",
+      "steps": [
+        "Finish the Chapter 1 mission Gear Up, and have a bank account.",
+        "Go to Guns Aplenty! in Watson Bay, west of Hamlet. This is the only shop that sells it.",
+        "Buy the Fincredible Laird 350 for $2,000. It is a Fortune & Son Laird 350 with a 6-round magazine and a fish-scale wrap."
+      ],
+      "map_ref": {
+        "region": "Watson Bay, west of Hamlet",
+        "landmark": "Guns Aplenty!",
+        "coordinates": null,
+        "links": [
+          "https://game8.co/games/GTA-6/archives/638942",
+          "https://gta6help.com/weapons/sniper-rifles/"
+        ]
+      },
+      "video_urls": [],
+      "x_urls": [],
+      "sources": [
+        "https://game8.co/games/GTA-6/archives/638942",
+        "https://gta6help.com/weapons/sniper-rifles/"
+      ],
+      "first_documented": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "verification": "confirmed",
+      "notes": [
+        "Store purchase only. Sold at this Guns Aplenty! for $2,000."
+      ],
+      "embed_video_id": null
+    },
+    {
+      "id": "firebreak-sm-69",
+      "name": "Firebreak SM-69",
+      "requirement_type": "chapter+mission",
+      "chapter": "Chapter 1",
+      "mission": "Gear Up",
+      "unlock_note": "Store purchase. Only at Rusty Willis Jr. Hunting Supplies in Lummox County, north-west of Kalaga Reservoir, for $3,890. Game8 says it unlocks after Gear Up in Chapter 1 and needs a bank account. It is a Shrewsbury SM-69, called the longest-range of these variants.",
+      "requirement_sources": [
+        "https://gta6help.com/weapons/sniper-rifles/",
+        "https://gta6-life.com/en/guides/gta-6-unique-sniper-rifles/"
+      ],
+      "requirement_confidence": "community-reported",
+      "requirement_dispute": null,
+      "category": "Sniper Rifles",
+      "base_weapon": "SM-69 (Shrewsbury SM-69, longest range of the variants)",
+      "region": "Lummox County, north-west of Kalaga Reservoir",
+      "location": "Rusty Willis Jr. Hunting Supplies, Lummox County, north-west of Kalaga Reservoir. $3,890. This is the only shop that sells it.",
+      "steps": [
+        "Finish Gear Up in Chapter 1 and have a bank account. Game8 is the source named for that unlock.",
+        "Go to Rusty Willis Jr. Hunting Supplies in Lummox County, north-west of Kalaga Reservoir. This is the only shop that sells it.",
+        "Buy the Firebreak SM-69 for $3,890. It is a Shrewsbury SM-69, and guides call it the longest-range of these variants."
+      ],
+      "map_ref": {
+        "region": "Lummox County, north-west of Kalaga Reservoir",
+        "landmark": "Rusty Willis Jr. Hunting Supplies",
+        "coordinates": null,
+        "links": [
+          "https://gta6help.com/weapons/sniper-rifles/",
+          "https://gta6-life.com/en/guides/gta-6-unique-sniper-rifles/"
+        ]
+      },
+      "video_urls": [],
+      "x_urls": [],
+      "sources": [
+        "https://gta6help.com/weapons/sniper-rifles/",
+        "https://gta6-life.com/en/guides/gta-6-unique-sniper-rifles/"
+      ],
+      "first_documented": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "verification": "confirmed",
+      "notes": [
+        "Store purchase only. Game8 is the source named for the Gear Up unlock and the bank account. Guides call this the longest-range of the variants."
       ],
       "embed_video_id": null
     }

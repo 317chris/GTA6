@@ -72,6 +72,7 @@ footer.site{border-top:1px solid var(--line);background:rgba(7,4,15,.95);padding
 .flag-noreg{color:var(--bad);border-color:var(--bad);background:rgba(255,93,115,.08)}
 .flag-once{color:var(--cyan);border-color:var(--cyan);background:rgba(25,227,255,.08)}
 .flag-plus{color:#cdb6ff;border-color:var(--purple);background:rgba(138,63,252,.15)}
+.flag-store{color:#ffe08a;border-color:var(--orange);background:rgba(255,154,60,.14)}
 .value-pill{display:inline-flex;align-items:center;min-height:28px;padding:3px 12px;border-radius:999px;font:800 .82rem/1.2 system-ui,sans-serif;letter-spacing:.02em;white-space:nowrap}
 .value-money{color:#1a1004;background:linear-gradient(90deg,#ff9a3c,#ffe08a);border:1px solid #ffe08a;box-shadow:0 0 12px rgba(255,154,60,.35)}
 .value-none{color:var(--muted);border:1px solid rgba(179,165,207,.45);background:rgba(7,4,15,.45)}
