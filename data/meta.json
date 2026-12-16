@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T09:14:24-05:00",
-  "last_updated_text": "Wednesday, Dec 16, 2026, 9:14 AM ET",
+  "last_updated": "2026-12-16T10:23:56-05:00",
+  "last_updated_text": "Wednesday, Dec 16, 2026, 10:23 AM ET",
   "game_status": {
     "released": "2026-11-19",
     "platforms": [
@@ -12,11 +12,11 @@
     "latest_patch_date": "2026-12-08"
   },
   "counts": {
-    "total": 26,
+    "total": 34,
     "Handguns": 6,
     "Submachine Guns": 5,
     "Shotguns": 5,
     "Rifles": 5,
-    "Sniper Rifles": 5
+    "Sniper Rifles": 13
   }
 }

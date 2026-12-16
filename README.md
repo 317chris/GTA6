@@ -2,14 +2,14 @@
 
 Static fan site for Grand Theft Auto VI: unique weapon locations, standout vehicles, high-value loot, hidden controller techniques, and secrets across Leonida, plus news and patch notes. Intended to be published at https://317chris.github.io/GTA6/ (repo `317chris/GTA6`), alongside the `Yankees` and `Games` Pages repos.
 
-**Last updated:** Wednesday, Dec 16, 2026, 9:14 AM ET
+**Last updated:** Wednesday, Dec 16, 2026, 10:23 AM ET
 
 That line is the refresh time. It is stored in `data/meta.json` as `last_updated` (ISO 8601 with an Eastern offset) and written into the HTML as plain text, the same way the Yankees site does it, so visitors see it even if JavaScript does not run.
 
 ## Pages
 
 - [index.html](index.html): home page, release status, latest news, links.
-- [guns.html](guns.html): 26 unique weapons (six handguns; five each of Submachine Guns, Shotguns, Rifles, and Sniper Rifles). Each has exact location, steps, map reference, sources, and a YouTube embed or X post links where found. Checked cards collapse to a green row until opened again. `rare-guns.html` redirects here and keeps any `#hash`.
+- [guns.html](guns.html): 34 unique weapons (six handguns, 13 sniper rifles, and five each of Submachine Guns, Shotguns, and Rifles). Each has exact location, steps, map reference, sources, and a YouTube embed or X post links where found. Checked cards collapse to a green row until opened again. `rare-guns.html` redirects here and keeps any `#hash`.
 - [cars.html](cars.html): 25 standout vehicles, five per category (Super Cars, Sports Cars, Muscle Cars, SUVs & Off-Road, Coupes). Same card pattern as the guns page, including the found checklist. `rare-cars.html` redirects here.
 - [loot.html](loot.html): 25 high-value finds, five per category (Luxury Watches, Jewelry & Fenceable Valuables, Collectible Cards, Cash Stashes & Safes, Vault & Heist Scores). Same card pattern, with a value pill and its own found checklist. `rare-loot.html` redirects here.
 - [controls.html](controls.html): 93 non-obvious controller techniques in ten categories, with Xbox and PlayStation inputs. The platform choice is saved in this browser. The page is a quick reference and does not track progress.
