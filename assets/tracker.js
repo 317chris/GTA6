@@ -78,7 +78,44 @@
     meter.setAttribute("aria-valuemax", String(total));
   }
 
+  var catalog = null;
+
+  function countDone(list) {
+    var done = 0;
+    for (var i = 0; i < list.length; i++) if (found[list[i].id]) done++;
+    return done;
+  }
+
   function render() {
+    if (catalog) {
+      setMeter(
+        document.getElementById("tracker-count"),
+        document.getElementById("tracker-meter"),
+        countDone(catalog),
+        catalog.length
+      );
+      Array.prototype.forEach.call(document.querySelectorAll("section.loot-cat"), function (section) {
+        var progress = section.querySelector(":scope > .section-head .cat-progress");
+        if (!progress) return;
+        var mine = [];
+        for (var i = 0; i < catalog.length; i++) {
+          if (catalog[i].section === section.id) mine.push(catalog[i]);
+        }
+        setMeter(progress.querySelector(".count"), progress.querySelector(".meter"), countDone(mine), mine.length);
+      });
+      Array.prototype.forEach.call(document.querySelectorAll(".set-progress"), function (progress) {
+        var key = progress.getAttribute("data-set-key");
+        var mine = [];
+        for (var i = 0; i < catalog.length; i++) {
+          if (catalog[i].set === key) mine.push(catalog[i]);
+        }
+        setMeter(progress.querySelector(".count"), progress.querySelector(".meter"), countDone(mine), mine.length);
+      });
+      var catalogNote = document.getElementById("tracker-note");
+      if (catalogNote) catalogNote.hidden = canStore;
+      return;
+    }
+
     var all = trackedCards();
     var done = all.filter(function (card) { return !!found[cardId(card)]; }).length;
     setMeter(
@@ -105,20 +142,25 @@
     return heading ? heading.textContent.replace(/\s+/g, " ").trim() : "this item";
   }
 
+  function isCompact(card) {
+    return card.classList.contains("weapon-compact");
+  }
+
   function applyCollapse(card) {
+    var compact = isCompact(card);
     var on = card.classList.contains("is-found");
-    if (!on) card.classList.remove("is-open");
-    var collapsed = on && !card.classList.contains("is-open");
+    if (!on && !compact) card.classList.remove("is-open");
+    var collapsed = compact ? !card.classList.contains("is-open") : (on && !card.classList.contains("is-open"));
     card.classList.toggle("is-collapsed", collapsed);
     var btn = card.querySelector(".collapse-toggle");
     if (!btn) return;
-    btn.hidden = !on;
+    btn.hidden = compact ? false : !on;
     btn.setAttribute("aria-expanded", collapsed ? "false" : "true");
     btn.setAttribute("aria-label", (collapsed ? "Show details for " : "Hide details for ") + itemName(card));
   }
 
   function toggleOpen(card) {
-    if (!card.classList.contains("is-found")) return;
+    if (!card.classList.contains("is-found") && !isCompact(card)) return;
     card.classList.toggle("is-open");
     applyCollapse(card);
   }
@@ -155,14 +197,37 @@
       toggleOpen(card);
     });
     header.addEventListener("click", function (ev) {
-      if (!card.classList.contains("is-found")) return;
+      if (!card.classList.contains("is-found") && !isCompact(card)) return;
       if (ev.target.closest(".found-toggle, a, summary, button, input, label")) return;
       toggleOpen(card);
     });
     card.addEventListener("click", function (ev) {
-      if (ev.target !== card || !card.classList.contains("is-collapsed")) return;
+      if (ev.target !== card) return;
+      if (!isCompact(card) && !card.classList.contains("is-collapsed")) return;
       toggleOpen(card);
     });
+  }
+
+  var orderStamp = 0;
+
+  function onCheck() {
+    var card = this.closest("article.weapon");
+    var id = card && cardId(card);
+    if (!id) return;
+    if (this.checked) found[id] = true;
+    else delete found[id];
+    sync();
+    persist();
+    render();
+  }
+
+  function bindCard(card) {
+    if (!card || card.getAttribute("data-bound") === "1") return;
+    if (!card.querySelector("input.found-check")) return;
+    card.setAttribute("data-bound", "1");
+    if (!card.hasAttribute("data-order")) card.setAttribute("data-order", String(orderStamp++));
+    setupCollapse(card);
+    card.querySelector("input.found-check").addEventListener("change", onCheck);
   }
 
   function sync() {
@@ -180,21 +245,8 @@
   }
 
   loadFound();
-  trackedCards().forEach(setupCollapse);
+  Array.prototype.forEach.call(document.querySelectorAll("article.weapon"), bindCard);
   sync();
-
-  trackedCards().forEach(function (card) {
-    var input = card.querySelector("input.found-check");
-    input.addEventListener("change", function () {
-      var id = cardId(card);
-      if (!id) return;
-      if (input.checked) found[id] = true;
-      else delete found[id];
-      sync();
-      persist();
-      render();
-    });
-  });
 
   var hide = document.getElementById("hide-found");
   if (hide) {
@@ -216,41 +268,73 @@
     });
   }
 
+  var sorted = false;
+
+  function applySort() {
+    var seen = [];
+    Array.prototype.forEach.call(document.querySelectorAll("article.weapon"), function (card) {
+      var parent = card.parentNode;
+      if (!parent || seen.indexOf(parent) !== -1) return;
+      seen.push(parent);
+    });
+    seen.forEach(function (parent) {
+      var cards = Array.prototype.filter.call(parent.children, function (node) {
+        return node.nodeType === 1 && node.classList && node.classList.contains("weapon");
+      });
+      var next = cards.slice().sort(function (a, b) {
+        var ao = parseInt(a.getAttribute("data-order"), 10);
+        var bo = parseInt(b.getAttribute("data-order"), 10);
+        if (isNaN(ao)) ao = 0;
+        if (isNaN(bo)) bo = 0;
+        if (!sorted) return ao - bo;
+        var av = parseFloat(a.getAttribute("data-value"));
+        var bv = parseFloat(b.getAttribute("data-value"));
+        var aOk = !isNaN(av);
+        var bOk = !isNaN(bv);
+        if (aOk && bOk && av !== bv) return bv - av;
+        if (aOk && !bOk) return -1;
+        if (!aOk && bOk) return 1;
+        return ao - bo;
+      });
+      var pending = null;
+      Array.prototype.forEach.call(parent.children, function (node) {
+        if (node.nodeType === 1 && node.classList && node.classList.contains("pending")) pending = node;
+      });
+      next.forEach(function (card) {
+        if (pending) parent.insertBefore(card, pending);
+        else parent.appendChild(card);
+      });
+    });
+  }
+
   var sortBtn = document.getElementById("sort-value");
   if (sortBtn) {
-    var groups = Array.prototype.map.call(document.querySelectorAll("section"), function (section) {
-      return {
-        section: section,
-        pending: section.querySelector(":scope > .pending"),
-        cards: Array.prototype.slice.call(section.querySelectorAll(":scope > article.weapon"))
-      };
-    }).filter(function (group) { return group.cards.length; });
-    var sorted = false;
     sortBtn.addEventListener("click", function () {
       sorted = !sorted;
-      groups.forEach(function (group) {
-        var cards = group.cards.slice();
-        if (sorted) {
-          cards.sort(function (a, b) {
-            var av = parseFloat(a.getAttribute("data-value"));
-            var bv = parseFloat(b.getAttribute("data-value"));
-            var aOk = !isNaN(av);
-            var bOk = !isNaN(bv);
-            if (aOk && bOk && av !== bv) return bv - av;
-            if (aOk && !bOk) return -1;
-            if (!aOk && bOk) return 1;
-            return group.cards.indexOf(a) - group.cards.indexOf(b);
-          });
-        }
-        cards.forEach(function (card) {
-          if (group.pending) group.section.insertBefore(card, group.pending);
-          else group.section.appendChild(card);
-        });
-      });
+      applySort();
       sortBtn.setAttribute("aria-pressed", sorted ? "true" : "false");
       sortBtn.textContent = sorted ? "Original order" : "Sort by value";
     });
   }
+
+  function attach(root) {
+    var list = root ? root.querySelectorAll("article.weapon") : document.querySelectorAll("article.weapon");
+    Array.prototype.forEach.call(list, bindCard);
+    sync();
+    if (sorted) applySort();
+    render();
+  }
+
+  window.LeonidaTracker = {
+    attach: attach,
+    setCatalog: function (entries) {
+      catalog = entries && entries.length ? entries : null;
+      render();
+    },
+    render: render,
+    sortOn: function () { return sorted; },
+    applySort: applySort
+  };
 
   render();
 })();
