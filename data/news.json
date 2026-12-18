@@ -1,6 +1,70 @@
 {
-  "generated": "2026-12-16T10:56:37-05:00",
+  "generated": "2026-12-18T09:15:00-05:00",
   "items": [
+    {
+      "date": "2026-12-18",
+      "kind": "Platform status",
+      "title": "Patch 1.003.001 still latest; no 1.004.000 release yet",
+      "summary": "As of Dec 18, 2026, Title Update 01.003.001 (PS5) / 1.0.3.1 (Xbox) from Dec 8 remains the latest official GTA 6 patch. Rockstar has not announced or dated a 01.004.000 update, and rumors of a Dec 14–15 rollout did not materialize. No official PC version has been announced.",
+      "sources": [
+        {
+          "label": "6guides: next patch check",
+          "url": "https://6guides.com/news/gta-6-next-patch-01-004-000/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "Community",
+      "title": "Solo ladder stash-bag money glitch surfaces after Dec 8 patch",
+      "summary": "Following Rockstar's Dec 8 fix for the earlier co-op stash-bag duplication exploit, players found a simpler solo duplication method using a dropped stash bag and a ladder that VICE reported on Dec 18. Watch for a potential hotfix in the next Rockstar patch.",
+      "sources": [
+        {
+          "label": "VICE: ladder stash-bag glitch",
+          "url": "https://www.vice.com/en/article/gta-6-new-money-glitch-ladder/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "Platform status",
+      "title": "Nexus Mods urges players to wait for official PC release",
+      "summary": "GameSpot reported on Dec 18 that Nexus Mods asked modders to avoid unofficial PC builds derived from leaked console files and wait for an official Rockstar PC release, noting Take-Two has already had several unofficial projects removed from GitHub.",
+      "sources": [
+        {
+          "label": "GameSpot: Nexus Mods message",
+          "url": "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "Official",
+      "title": "Rockstar & Sideshow Collectibles announce GTA 6 sixth-scale figures",
+      "summary": "Sideshow Collectibles and Rockstar Games announced an official Grand Theft Auto VI collaboration for sixth-scale collectible figures, with an RSVP list now open ahead of full reveals.",
+      "sources": [
+        {
+          "label": "Rockstar Games on X",
+          "url": "https://x.com/RockstarGames/status/2133653791626989664"
+        },
+        {
+          "label": "Insider Gaming: Sideshow figures",
+          "url": "https://insider-gaming.com/sideshow-rockstar-announce-official-gta-6-figures/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "Community",
+      "title": "Players spot in-game signs pointing to cut pre-launch locations",
+      "summary": "Community researchers (including GTAWiki, Saukko505, and SynthPotato) highlighted in-game signage and trailer differences pointing to locations cut from Leonida before launch, including portions of the Keys and Sundown Beach.",
+      "sources": [
+        {
+          "label": "Dexerto: cut locations",
+          "url": "https://www.dexerto.com/gta/gta-6-players-uncover-more-cut-locations-that-were-removed-before-launch-3437682/"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "kind": "Community",
