@@ -16,6 +16,22 @@
   var noun = chosen[2];
   var found = {};
   var canStore = true;
+  /* Missables reads and writes each existing ledger key. New items use their own key. */
+  var multi = store === "missables";
+  var bucketKeys = {
+    weapons: "leonida-files.found.v1",
+    cars: "leonida-files.cars.found.v1",
+    loot: "leonida-files.loot.found.v1",
+    secrets: "leonida-files.secrets.found.v1",
+    missables: "leonida-files.missables.found.v1"
+  };
+  var buckets = { weapons: {}, cars: {}, loot: {}, secrets: {}, missables: {} };
+  var bucketReady = { weapons: true, cars: true, loot: true, secrets: true, missables: true };
+  if (multi) {
+    FOUND_KEY = bucketKeys.missables;
+    HIDE_KEY = "leonida-files.missables.hide-found.v1";
+    noun = "missable";
+  }
 
   function storageGet(key) {
     try {
@@ -37,7 +53,29 @@
     }
   }
 
+  function loadBucket(ledger) {
+    buckets[ledger] = {};
+    var raw = storageGet(bucketKeys[ledger]);
+    if (!raw) return;
+    try {
+      var data = JSON.parse(raw);
+      if (!data || typeof data !== "object" || Array.isArray(data)) {
+        bucketReady[ledger] = false;
+        return;
+      }
+      Object.keys(data).forEach(function (id) {
+        if (data[id] === true) buckets[ledger][id] = true;
+      });
+    } catch (err) {
+      bucketReady[ledger] = false;
+    }
+  }
+
   function loadFound() {
+    if (multi) {
+      Object.keys(bucketKeys).forEach(loadBucket);
+      return;
+    }
     var raw = storageGet(FOUND_KEY);
     if (!raw) return;
     try {
@@ -59,6 +97,18 @@
     var input = card.querySelector("input.found-check");
     var id = input && input.getAttribute("data-weapon-id");
     return id || card.id || "";
+  }
+
+  function cardLedger(card) {
+    var input = card && card.querySelector("input.found-check");
+    var ledger = input && input.getAttribute("data-ledger");
+    return bucketKeys[ledger] ? ledger : "missables";
+  }
+
+  function readOn(card) {
+    var id = cardId(card);
+    if (!multi) return !!found[id];
+    return !!buckets[cardLedger(card)][id];
   }
 
   function trackedCards() {
@@ -117,7 +167,7 @@
     }
 
     var all = trackedCards();
-    var done = all.filter(function (card) { return !!found[cardId(card)]; }).length;
+    var done = all.filter(function (card) { return readOn(card); }).length;
     setMeter(
       document.getElementById("tracker-count"),
       document.getElementById("tracker-meter"),
@@ -129,7 +179,7 @@
       var progress = section.querySelector(".cat-progress");
       if (!progress) return;
       var sectionCards = all.filter(function (card) { return section.contains(card); });
-      var sectionDone = sectionCards.filter(function (card) { return !!found[cardId(card)]; }).length;
+      var sectionDone = sectionCards.filter(function (card) { return readOn(card); }).length;
       setMeter(progress.querySelector(".count"), progress.querySelector(".meter"), sectionDone, sectionCards.length);
     });
 
@@ -214,6 +264,15 @@
     var card = this.closest("article.weapon");
     var id = card && cardId(card);
     if (!id) return;
+    if (multi) {
+      var ledger = cardLedger(card);
+      if (this.checked) buckets[ledger][id] = true;
+      else delete buckets[ledger][id];
+      sync();
+      if (bucketReady[ledger]) storageSet(bucketKeys[ledger], JSON.stringify(buckets[ledger]));
+      render();
+      return;
+    }
     if (this.checked) found[id] = true;
     else delete found[id];
     sync();
@@ -233,7 +292,7 @@
   function sync() {
     trackedCards().forEach(function (card) {
       var input = card.querySelector("input.found-check");
-      var on = !!found[cardId(card)];
+      var on = readOn(card);
       input.checked = on;
       card.classList.toggle("is-found", on);
       applyCollapse(card);
@@ -259,8 +318,25 @@
   var reset = document.getElementById("reset-progress");
   if (reset) {
     reset.addEventListener("click", function () {
-      var ok = window.confirm("Reset progress? This clears every " + noun + " you marked as found in this browser.");
+      var message = multi
+        ? "Reset progress? This clears every missable you marked as done in this browser. Checks that also live on the Guns, Cars, Loot, and Secrets pages are cleared there too."
+        : "Reset progress? This clears every " + noun + " you marked as found in this browser.";
+      var ok = window.confirm(message);
       if (!ok) return;
+      if (multi) {
+        var touched = {};
+        trackedCards().forEach(function (card) {
+          var ledger = cardLedger(card);
+          delete buckets[ledger][cardId(card)];
+          touched[ledger] = true;
+        });
+        sync();
+        Object.keys(touched).forEach(function (ledger) {
+          if (bucketReady[ledger]) storageSet(bucketKeys[ledger], JSON.stringify(buckets[ledger]));
+        });
+        render();
+        return;
+      }
       Object.keys(found).forEach(function (id) { delete found[id]; });
       sync();
       persist();

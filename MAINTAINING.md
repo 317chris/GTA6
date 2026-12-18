@@ -76,7 +76,7 @@ Controls has no tracker. Do not add checkboxes, progress counters, Reset, or Hid
 
 ## Found cards
 
-On `guns.html`, `cars.html`, `loot.html`, and `secrets.html`, checking an item collapses that card to one row: the name, the chapter or mission badge when it fits, the checked box, and a green Found or Done label, on a green-tinted row. Clicking the row, or the header button (`aria-expanded`), opens the full card again. Clicking the header again collapses it. Unchecking restores the normal full card. Already-found items render collapsed because the collapse follows the saved checkbox. Hide found/done still hides those cards, and the counters still count them. The behavior lives in `assets/tracker.js` and `assets/style.css`. Do not change the storage keys or the item ids.
+On `guns.html`, `cars.html`, `loot.html`, `secrets.html`, and `missables.html`, checking an item collapses that card to one row: the name, the chapter or mission badge when it fits, the checked box, and a green Found or Done label, on a green-tinted row. Clicking the row, or the header button (`aria-expanded`), opens the full card again. Clicking the header again collapses it. Unchecking restores the normal full card. Already-found items render collapsed because the collapse follows the saved checkbox. Hide found/done still hides those cards, and the counters still count them. The behavior lives in `assets/tracker.js` and `assets/style.css`. Do not change the storage keys or the item ids.
 
 ## Secrets
 
@@ -86,6 +86,15 @@ Easter eggs, secret encounters, and mysteries live in `data/secrets.json` and `s
 2. A new entry needs the same fields as the current ones, including `requirement_type` (`free-roam`, `chapter`, `mission`, `chapter+mission`, or `unknown`), `chapter`, `mission`, `requirement_dispute`, `trigger`, `missable`, `one_time`, `what_it_is`, `reward`, `steps`, `embed_video_id`, `video_urls`, and `x_posts`.
 3. Mirror it into `secrets.html`. The checkbox `data-weapon-id` is the egg id. The scripts are `assets/tracker.js` with `data-store="secrets"` and `assets/secrets.js`. Badge text: `free-roam` is `Free roam`; `unknown` is `Requirement unknown`; otherwise join the chapter and mission with ` · ` when both are set. A `mission` type still shows the chapter when the ledger names one. Show `Missable` only when `missable` is true, and `One-time` only when `one_time` is true.
 4. Debunked claims stay in `hoaxes_excluded` and on the page under "Debunked hoaxes — not real". Do not promote a hoax into the ledger.
+
+## Missables
+
+Missable items live in `data/missables.json` and `missables.html`. Do not invent an item, cutoff, mission name, location, step, video ID, or post URL. Keep each entry's `status` (`confirmed`, `community-reported`, or `unverified`) and its `dispute` text.
+
+1. Never change an existing weapon, car, loot, or secret `id`, and never change `leonida-files.found.v1`, `leonida-files.cars.found.v1`, `leonida-files.loot.found.v1`, or `leonida-files.secrets.found.v1`.
+2. An item with `existing_ledger` and `existing_id` uses that id as `data-weapon-id` and `data-ledger` (`weapons`, `cars`, `loot`, or `secrets`). Checking it on `missables.html` writes the same key the other page uses. Items with no existing ledger use `leonida-files.missables.found.v1` and their own id. Do not point a new item at an existing key.
+3. Keep the chapter order and the point-of-no-return banner. The banner text comes from that chapter's `cutoff_mission`, `map_card`, and `warning`. `excluded_or_not_missable` stays in the collapsed "Not Actually Missable (Commonly Misreported)" section. `gaps` stays in the JSON.
+4. The page script is `assets/tracker.js` with `data-store="missables"` and `data-count-word="done"`, then `assets/missables.js` for the type and verification filters. Gun, car, and loot rows say Found it. Side mission, secret, and other rows say Done it.
 
 ## Home page ticker
 
@@ -114,11 +123,13 @@ Tell the owner about significant new findings: a new official patch, a PC announ
 | `loot.html` | The high-value loot guide, same card pattern. Checkbox `data-weapon-id` is the item id. |
 | `controls.html` | Hidden controller techniques. Xbox and PlayStation rows. No tracker and no checkbox. Each card's `id` is the technique id. |
 | `secrets.html` | Easter eggs, encounters, and mysteries. Checkbox `data-weapon-id` is the `egg-` id. |
+| `missables.html` | Missable items in story order, with each chapter's cutoff. A checkbox with `data-ledger` writes that ledger's existing key and id. Items with no ledger use `leonida-files.missables.found.v1`. |
 | `rare-guns.html`, `rare-cars.html`, `rare-loot.html` | Redirects to `guns.html`, `cars.html`, and `loot.html`. They keep the `#hash`. Do not put content here. |
 | `news.html` | Dated news and community discoveries. |
 | `assets/style.css` | Shared dark theme, including the found-state, progress-bar, and requirement-badge styles. |
 | `assets/ticker.js` | TTWO quote on the home page only. One fetch chain on load. No other page loads it. |
-| `assets/tracker.js` | Checklist progress for guns, cars, loot, and secrets, and the collapse-when-found row. Guns use `leonida-files.found.v1`. Cars use `leonida-files.cars.found.v1` (`data-store="cars"`). Loot uses `leonida-files.loot.found.v1` (`data-store="loot"`). Secrets use `leonida-files.secrets.found.v1` (`data-store="secrets"`). Totals come from the cards on that page. On the loot page the total also includes collectible rows that have not been opened yet, using the ids in `data/loot.json`. Controls does not load this script. |
+| `assets/tracker.js` | Checklist progress for guns, cars, loot, secrets, and missables, and the collapse-when-found row. Guns use `leonida-files.found.v1`. Cars use `leonida-files.cars.found.v1` (`data-store="cars"`). Loot uses `leonida-files.loot.found.v1` (`data-store="loot"`). Secrets use `leonida-files.secrets.found.v1` (`data-store="secrets"`). Missables (`data-store="missables"`) reads and writes those same keys for linked items, and `leonida-files.missables.found.v1` for the rest. Totals come from the cards on that page. On the loot page the total also includes collectible rows that have not been opened yet, using the ids in `data/loot.json`. Controls does not load this script. |
+| `assets/missables.js` | Type and verification filters on the missables page. It does not read or write saved checks. |
 | `assets/loot.js` | Renders `loot.html` from `data/loot.json`, including compact collectible rows. |
 | `assets/controls.js` | Platform switch and search on the controls page. |
 | `assets/secrets.js` | Search on the secrets page. |
@@ -132,6 +143,7 @@ Tell the owner about significant new findings: a new official patch, a PC announ
 | `data/controls-backlog.json` | Named but not yet documented techniques. |
 | `data/secrets.json` | Secrets ledger, including `hoaxes_excluded`. |
 | `data/secrets-backlog.json` | Named but not yet documented secrets. |
+| `data/missables.json` | Missables ledger: replay notes, chapters, items, excluded items, and gaps. |
 | `data/news.json` | News items. |
 | `data/backlog.json` | Named but not yet documented weapons. |
 | `data/meta.json` | Timestamp and release/patch status. |
