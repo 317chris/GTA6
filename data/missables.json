@@ -1,0 +1,3607 @@
+{
+  "schema": "gta6-missables-ledger/1",
+  "generated": "2026-12-17",
+  "status_definitions": {
+    "confirmed": "Two or more independent guides agree the item/mission can be missed.",
+    "community-reported": "Single source, player report, or sources materially disagree about whether/when it is missable.",
+    "unverified": "Claimed online (often a single player report) and not corroborated."
+  },
+  "tracker_storage_keys": {
+    "weapons": "leonida-files.found.v1",
+    "cars": "leonida-files.cars.found.v1",
+    "loot": "leonida-files.loot.found.v1",
+    "secrets": "leonida-files.secrets.found.v1",
+    "missables": "leonida-files.missables.found.v1"
+  },
+  "mission_replay_notes": {
+    "mission_replay": false,
+    "facts": [
+      "GTA 6 has no mission replay menu and no chapter select: once a story mission is completed, the only way to play it again is to load a save from before it (VICE, PowerPyx, Output Lag, Game-Checklists).",
+      "There is no New Game Plus (PowerPyx, Game-Checklists, GTA Top).",
+      "You get 15 manual save slots plus one autosave; the autosave writes after a mission ends and you cannot save mid-mission (PowerPyx, Output Lag, Game-Checklists).",
+      "Exception: the Chapter 5 finale. After the credits the game puts you back before Meet Abe / the final missions, and the finale can be started again (VICE, Game8, GameRant, GTA6 Briefing).",
+      "Free roam continues after the story, and everything needed for the 100% checklist stays available (PowerPyx trophy guide).",
+      "If you load an older save, progress made after it stays on your current file only; continue from the older save to carry recovered items forward (VICE)."
+    ],
+    "disputes": [
+      "Positive Mental Attitude trophy: PowerPyx says 0 missable trophies and the Chapter 1 balcony meditation is confirmed not needed; KeenGamer says skipping it locks the trophy; others say unconfirmed.",
+      "Strangers & Freaks trophy: Game-Checklists says letting the Race Against Yago timer expire locks it; PowerPyx/GTABase say missable missions do not affect trophies; Game8 ties the trophy risk to the Kyle McKittrick questline instead.",
+      "Whether missed in-mission guns can be recovered: Monty's 1922 can reportedly be found later by the pool if Monty was killed (PowerPyx, GTABase), while Game8 says it is only available during The Missing Link."
+    ],
+    "sources": [
+      {
+        "title": "VICE – Can You Replay Missions in GTA 6?",
+        "url": "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      },
+      {
+        "title": "PowerPyx – GTA 6 Trophy Guide & Roadmap",
+        "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+      },
+      {
+        "title": "Output Lag – GTA 6 Missables",
+        "url": "https://outputlag.com/guides/gta-6-missables/"
+      },
+      {
+        "title": "Game8 – Missables and Points of No Return",
+        "url": "https://game8.co/games/gta-6/archives/638531"
+      },
+      {
+        "title": "Game-Checklists – GTA 6 Missables",
+        "url": "https://game-checklists.com/gta6/guides/missables/"
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "chapter_id": "prologue",
+      "chapter_label": "Prologue",
+      "story_order": 0,
+      "missions_note": "Introduction; manual saving unlocks after the Prologue (GTA Top).",
+      "cutoff_mission": null,
+      "warning": "One reported alternate cutscene: escape on the jet ski via the water route on your first run."
+    },
+    {
+      "chapter_id": "chapter-1",
+      "chapter_label": "Chapter 1",
+      "chapter_title": "Just Like Paradise",
+      "story_order": 1,
+      "cutoff_mission": "Tourist Trap",
+      "map_card": "Take Up Mattia's Offer",
+      "warning": "Starting Tourist Trap chains Home Sweet Home and Discharge Time with no free roam until Chapter 2. You lose Jason's Key Lento house, pocket cash, BuckMe checking and the floorboard stash, the Ganado and personal vehicles, Shirley's two jobs and the Chapter 1-only Ultimate Edition Enduro/Kayak. Family Savings (up to $5,000 per Game8), bought guns and relationship level carry over. Earlier deadlines inside the chapter: Coming Home (house repairs/homecoming errands), Swamped (Donnie's fence, Ring the Bell!, lost-drugs payment), Don Gone (revolver and aviators).",
+      "sources": [
+        "https://outputlag.com/guides/gta-6-missables/",
+        "https://game8.co/games/gta-6/archives/638531",
+        "https://gamerant.com/gta-6-missables-points-of-no-return-grand-theft-auto-6/"
+      ]
+    },
+    {
+      "chapter_id": "chapter-2",
+      "chapter_label": "Chapter 2",
+      "chapter_title": "Paradise Lost",
+      "story_order": 2,
+      "cutoff_mission": "Checking Out",
+      "map_card": "Move to Vice City",
+      "warning": "Checking Out (needs $15,000 and the other Chapter 2 missions) ends the Starlet Motel as your safehouse. Take the motel cards and magazines, pay Linda to recover Lucia's necklace, and do Wyman's motel/Mud Club content first. Cash and guns carry over.",
+      "sources": [
+        "https://outputlag.com/guides/gta-6-missables/",
+        "https://gta6briefing.com/guides/gta-6-missables",
+        "https://gamerant.com/gta-6-missables-points-of-no-return-grand-theft-auto-6/"
+      ]
+    },
+    {
+      "chapter_id": "chapter-3",
+      "chapter_label": "Chapter 3",
+      "chapter_title": "Tits Ass Drug Money",
+      "story_order": 3,
+      "cutoff_mission": "The Cartel Heist",
+      "warning": "No hard lock agreed: Bayside apartment access (Vanessa's laptop, apartment magazines) ends with The Cartel Heist or, per Game8, when you leave in Ocean Beach (first Chapter 4 mission). Choosing Hang Out after the heist keeps free roam until you return to the apartment. Do Race Against Yago when it appears, the Halifax follow-up, and claim the Growler and 1010 hunt before the end.",
+      "sources": [
+        "https://game-checklists.com/gta6/guides/missables/",
+        "https://game8.co/games/gta-6/archives/638531",
+        "https://gta-top.com/en/gta-6/missables"
+      ]
+    },
+    {
+      "chapter_id": "chapter-4",
+      "chapter_label": "Chapter 4",
+      "chapter_title": "Vice City, Baby",
+      "story_order": 4,
+      "cutoff_mission": "Sunset",
+      "warning": "Picking up the message at the Y Hotel front desk starts Sunset, which runs into Starting From Zero with no free roam (Game8: free roam returns after Operation Savage Glory in Chapter 5). Do Bad Driver! before Power Play, answer Shayna's timed call, take Pete's KZ-59, DWNPLY's K17 and Francisco's LMG 6 inside their missions, and get the Dragon Gate Furia. Save before Sunset.",
+      "sources": [
+        "https://outputlag.com/guides/gta-6-missables/",
+        "https://www.theclick.gg/gta-6-chapter-4-missables/",
+        "https://game8.co/games/gta-6/archives/638531"
+      ]
+    },
+    {
+      "chapter_id": "chapter-5",
+      "chapter_label": "Chapter 5",
+      "chapter_title": "Top of the World, Ma",
+      "story_order": 5,
+      "cutoff_mission": "Protective Custody (Meet Abe prompt: Proceed / Postpone)",
+      "warning": "Choosing Proceed at the Meet Abe prompt locks you into Protective Custody and The End of the Road. After the credits the game returns you to before Meet Abe, so the finale can be played again; guides list no Chapter 5 side content that disappears.",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://game8.co/games/gta-6/archives/638531",
+        "https://gamerant.com/gta-6-missables-points-of-no-return-grand-theft-auto-6/"
+      ]
+    },
+    {
+      "chapter_id": "any-chapter",
+      "chapter_label": "Any Chapter (secret / random encounter)",
+      "story_order": 6,
+      "cutoff_mission": null,
+      "warning": "Secret missions, random events and reward choices that can be lost whenever you do them (leaving the area without the pickup, or choosing cash)."
+    },
+    {
+      "chapter_id": "story-wide",
+      "chapter_label": "Any Chapter (story-wide)",
+      "story_order": 7,
+      "cutoff_mission": null,
+      "warning": "General rules: hourglass missions expire, and story choices are final on that save."
+    },
+    {
+      "chapter_id": "post-story",
+      "chapter_label": "Post-Story / Choice-Locked",
+      "story_order": 8,
+      "cutoff_mission": null,
+      "warning": "After the credits you are back in free roam before Meet Abe; everything on the 100% checklist stays available (PowerPyx, GTABase)."
+    }
+  ],
+  "items": [
+    {
+      "id": "missable-prologue-lucia-jet-ski-dialogue",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Lucia's hidden jet ski escape dialogue (alternate cutscene)",
+      "item_type": "Other",
+      "chapter": "Prologue",
+      "mission": "Prologue escape",
+      "cutoff": "End of the Prologue escape",
+      "why_missable": "An alternate cutscene after the escape that only plays if you take the water route on your first run; later runs or Mission-style replays are not available because there is no mission replay.",
+      "location": "Store robbery escape in the Prologue.",
+      "steps": [
+        "When the Prologue store robbery goes wrong, head for the water instead of the road.",
+        "Escape on a Seashark jet ski.",
+        "The cutscene that follows replays Lucia's talk with the prison counselor, where she now mentions the jet ski escape."
+      ],
+      "map_ref": "Prologue (Leonida Keys area per story start)",
+      "status": "community-reported",
+      "dispute": "Only Game-Checklists lists this; no second source checked.",
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Cutscenes & choices",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-gone-fishing-trailer-cash",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Cash in the red-and-white trailer (Gone Fishing)",
+      "item_type": "Loot",
+      "chapter": "Chapter 1",
+      "mission": "Gone Fishing",
+      "cutoff": "End of the Gone Fishing mission (before boarding the seaplane)",
+      "why_missable": "The cash is inside a trailer at the camp you pass during the mission; once the mission moves on it cannot be revisited.",
+      "location": "Red-and-white trailer by the camp on the way to the plane, during Gone Fishing.",
+      "steps": [
+        "During Gone Fishing, look for the red-and-white trailer at the camp on the way to the plane (Donnie mentions it).",
+        "Search the trailer for the cash before moving on; an enemy can jump you inside.",
+        "Board the seaplane afterwards."
+      ],
+      "map_ref": "Leonida Keys (Kingfishers camp) – per LootMapped",
+      "status": "confirmed",
+      "dispute": null,
+      "sources": [
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "GTA Forever – GTA 6 Missables by Chapter",
+          "url": "https://gtaforever.com/gta-6/missables/"
+        },
+        {
+          "title": "VICE – Can You Replay Missions in GTA 6? When to Save and How to Get Missables",
+          "url": "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+        },
+        {
+          "title": "LootMapped – GTA 6 Missables: Everything You Can Miss, Chapter by Chapter",
+          "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "In-mission pickups",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-shirleys-rum",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Get Shirley's Rum",
+      "item_type": "Side Mission",
+      "chapter": "Chapter 1",
+      "mission": "Free roam (before Tourist Trap)",
+      "cutoff": "Starting Tourist Trap",
+      "why_missable": "Shirley's first errand disappears once Tourist Trap starts, which begins the run of missions that ends Chapter 1.",
+      "location": "Shirley, Jason's neighbor in Key Lento, flags Jason down early in Chapter 1 (around Unwanted Attention / Pipework).",
+      "steps": [
+        "When Shirley calls Jason over near his house in Key Lento, accept the favour.",
+        "Buy her rum at Three Sheets Liquor and bring it back.",
+        "Do it before starting Tourist Trap."
+      ],
+      "map_ref": "Mariana County – Key Lento",
+      "status": "confirmed",
+      "dispute": "Shirley's reward differs by guide (KeenGamer: access to her Penumbra; Bloxodes: Focus/rating boost). The rum errand also leads to the parrot cash stash behind Three Sheets Liquor.",
+      "sources": [
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "Output Lag – GTA 6 Missables: What You Lose After Chapter 1",
+          "url": "https://outputlag.com/guides/gta-6-missables/"
+        },
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA Forever – GTA 6 Missables by Chapter",
+          "url": "https://gtaforever.com/gta-6/missables/"
+        },
+        {
+          "title": "GameRant – All GTA 6 Points of No Return and Missables",
+          "url": "https://gamerant.com/gta-6-missables-points-of-no-return-grand-theft-auto-6/"
+        },
+        {
+          "title": "LootRadar – GTA 6 missables checklist",
+          "url": "https://lootradar.net/missables"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": "https://x.com/DioPeluca/status/2124900357503660530",
+      "group": "Side missions & encounters",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-steal-the-scooter",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Steal the Scooter",
+      "item_type": "Side Mission",
+      "chapter": "Chapter 1",
+      "mission": "Free roam (before Tourist Trap)",
+      "cutoff": "Starting Tourist Trap",
+      "why_missable": "Shirley's second errand (needs the rum errand first) vanishes once Tourist Trap starts.",
+      "location": "Shirley, Jason's neighbor in Key Lento.",
+      "steps": [
+        "Finish Get Shirley's Rum first.",
+        "Then do Steal the Scooter for Shirley.",
+        "Finish both before starting Tourist Trap."
+      ],
+      "map_ref": "Mariana County – Key Lento",
+      "status": "confirmed",
+      "dispute": null,
+      "sources": [
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "Output Lag – GTA 6 Missables: What You Lose After Chapter 1",
+          "url": "https://outputlag.com/guides/gta-6-missables/"
+        },
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA Forever – GTA 6 Missables by Chapter",
+          "url": "https://gtaforever.com/gta-6/missables/"
+        },
+        {
+          "title": "LootMapped – GTA 6 Missables: Everything You Can Miss, Chapter by Chapter",
+          "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Side missions & encounters",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-parrot-stash-three-sheets",
+      "existing_ledger": "loot",
+      "existing_id": "parrot-stash",
+      "tracker_storage_key": "leonida-files.loot.found.v1",
+      "name": "Exotic Animals Front Parrot Stash (Three Sheets Liquor)",
+      "item_type": "Loot",
+      "chapter": "Chapter 1",
+      "mission": "Free roam (before Tourist Trap)",
+      "cutoff": "Starting Tourist Trap (claimed)",
+      "why_missable": "Players report losing access to this stash after Chapter 1; any cash taken is also wiped if carried at the end of Chapter 1.",
+      "location": "Backyard of Three Sheets Liquor, just north of the Pay 'n' Spray in Key Lento.",
+      "steps": [
+        "Go through the broken fence behind Three Sheets Liquor in Key Lento.",
+        "Talk to the red macaw in the yard and take the cash from the vent by the generator (a small safe inside adds more).",
+        "Bank it before Tourist Trap."
+      ],
+      "map_ref": "Key Lento",
+      "status": "unverified",
+      "dispute": "Game-Checklists labels the Chapter 1 cutoff \"claimed online, not verified\"; the loot ledger itself does not mark it missable. Stash is also cleared if police are alerted (Basecamp).",
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "LootRadar – GTA 6 missables checklist",
+          "url": "https://lootradar.net/missables"
+        },
+        {
+          "title": "gta6basecamp.com",
+          "url": "https://gta6basecamp.com/guides/gta-6-hidden-money/"
+        },
+        {
+          "title": "digitalnexus.pl",
+          "url": "https://digitalnexus.pl/en/gta-6/stash-locations-loot/"
+        }
+      ],
+      "youtube_id": "_u_G6W0Z1Fk",
+      "x_post_url": "https://x.com/GTA6FEED_com/status/2123729932941664741",
+      "group": "Cash & money",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-pipework-macizo-cigars",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Macizo Cigars (Mandy's cigar box)",
+      "item_type": "Other",
+      "chapter": "Chapter 1",
+      "mission": "Pipework",
+      "cutoff": "Leaving Mandy's after Pipework",
+      "why_missable": "Mandy throws a cigar box into the street/yard after the job; one guide says the box does not come back if you leave it.",
+      "location": "Mandy's house – the box lands in the street / on her lawn.",
+      "steps": [
+        "Do the Pipework job for Brian (fixing the pipework at Mandy's).",
+        "After the job, pick up the cigar box Mandy throws outside before you leave.",
+        "GTA Top mentions two boxes, one on the street and one on the lawn."
+      ],
+      "map_ref": "Leonida Keys",
+      "status": "community-reported",
+      "dispute": "Number of boxes differs (one box vs two). Vice is cited as a single source by GTA Forever.",
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "GTA Forever – GTA 6 Missables by Chapter",
+          "url": "https://gtaforever.com/gta-6/missables/"
+        },
+        {
+          "title": "GTA Top – GTA 6 Missables & Points of No Return by Chapter",
+          "url": "https://gta-top.com/en/gta-6/missables"
+        },
+        {
+          "title": "LootMapped – GTA 6 Missables: Everything You Can Miss, Chapter by Chapter",
+          "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "In-mission pickups",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-jason-house-repairs",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Jason's house repairs (steps, leaky roof, railing, wall)",
+      "item_type": "Other",
+      "chapter": "Chapter 1",
+      "mission": "Free roam (before Coming Home)",
+      "cutoff": "Prison pickup in Coming Home",
+      "why_missable": "The repair jobs close once Jason collects Lucia from prison; each repair raises the relationship level.",
+      "location": "Jason's house, Key Lento.",
+      "steps": [
+        "Fix the steps, leaky roof, railing and wall (LootMapped adds paint) at Jason's Key Lento house.",
+        "Do them before the prison pickup in Coming Home."
+      ],
+      "map_ref": "Mariana County – Key Lento",
+      "status": "confirmed",
+      "dispute": "Output Lag says the repairs may stay open after Lucia is home (per GTA Forever). Homecoming errands (groceries, flowers, haircut) are hourglass jobs tied to the same window.",
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "GTA Forever – GTA 6 Missables by Chapter",
+          "url": "https://gtaforever.com/gta-6/missables/"
+        },
+        {
+          "title": "LootMapped – GTA 6 Missables: Everything You Can Miss, Chapter by Chapter",
+          "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Relationship & home tasks",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-homecoming-errands",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Lucia's homecoming errands (groceries, flowers, haircut)",
+      "item_type": "Other",
+      "chapter": "Chapter 1",
+      "mission": "Free roam (before Coming Home)",
+      "cutoff": "Prison pickup in Coming Home",
+      "why_missable": "These homecoming jobs carry the hourglass icon and close once Jason drives to the prison to collect Lucia.",
+      "location": "Key Lento shops / barber.",
+      "steps": [
+        "Buy a bouquet, stock the kitchen with groceries and get a haircut at the barber.",
+        "Do them before driving to the prison in Coming Home."
+      ],
+      "map_ref": "Mariana County – Key Lento",
+      "status": "confirmed",
+      "dispute": null,
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "LootMapped – GTA 6 Missables: Everything You Can Miss, Chapter by Chapter",
+          "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Relationship & home tasks",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-lucias-necklace-sirens-chest",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Lucia's necklace from The Siren's Chest ($475)",
+      "item_type": "Other",
+      "chapter": "Chapter 1",
+      "mission": "Free roam (after Feng Shui, before Tourist Trap)",
+      "cutoff": "Starting Tourist Trap (Vice: before Coming Home)",
+      "why_missable": "The necklace bought in Chapter 1 is the one Linda holds at the Starlet Motel in Chapter 2; buying it is an hourglass-style errand tied to Chapter 1.",
+      "location": "The Siren's Chest jewelry shop.",
+      "steps": [
+        "After Feng Shui, visit The Siren's Chest.",
+        "Buy the necklace for Lucia for $475.",
+        "Buy it before the Chapter 1 point of no return."
+      ],
+      "map_ref": "Leonida Keys",
+      "status": "confirmed",
+      "dispute": "Cutoff differs: Vice says before Coming Home; TechWiser/Game-Checklists say before Tourist Trap. Use the earlier one.",
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA Forever – GTA 6 Missables by Chapter",
+          "url": "https://gtaforever.com/gta-6/missables/"
+        },
+        {
+          "title": "VICE – Can You Replay Missions in GTA 6? When to Save and How to Get Missables",
+          "url": "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+        },
+        {
+          "title": "LootMapped – GTA 6 Missables: Everything You Can Miss, Chapter by Chapter",
+          "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Relationship & home tasks",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-balcony-meditation",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Lucia's balcony meditation at Jason's house",
+      "item_type": "Other",
+      "chapter": "Chapter 1",
+      "mission": "Free roam (after Down to Earth)",
+      "cutoff": "End of Chapter 1 (starting Tourist Trap)",
+      "why_missable": "Only offered in Chapter 1 and gone after it. It is one of the 18 meditation spots.",
+      "location": "Balcony (LootRadar: dock/deck behind the house) at Jason's house, Key Lento.",
+      "steps": [
+        "After Down to Earth, talk to Lucia at Jason's house until she says she will meditate.",
+        "Follow her to the balcony with the workout gear and accept the optional task."
+      ],
+      "map_ref": "Mariana County – Key Lento",
+      "status": "confirmed",
+      "dispute": "Trophy impact disputed: PowerPyx says it is confirmed NOT needed for Positive Mental Attitude; KeenGamer says skipping it locks the trophy; Output Lag, GTABase and others say unconfirmed. GameRant says the meditation tutorial is available in the Kelly County woods after Coffee Break in Chapter 2. 100% needs only 15 of 18 meditations.",
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "Output Lag – GTA 6 Missables: What You Lose After Chapter 1",
+          "url": "https://outputlag.com/guides/gta-6-missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "PowerPyx – GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+        },
+        {
+          "title": "GTA Forever – GTA 6 Missables by Chapter",
+          "url": "https://gtaforever.com/gta-6/missables/"
+        },
+        {
+          "title": "GTA Top – GTA 6 Missables & Points of No Return by Chapter",
+          "url": "https://gta-top.com/en/gta-6/missables"
+        },
+        {
+          "title": "GameRant – All GTA 6 Points of No Return and Missables",
+          "url": "https://gamerant.com/gta-6-missables-points-of-no-return-grand-theft-auto-6/"
+        }
+      ],
+      "youtube_id": "e5XPJXujywM",
+      "x_post_url": null,
+      "group": "Relationship & home tasks",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-clock-in",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Clock In (Lucia ride offer)",
+      "item_type": "Side Mission",
+      "chapter": "Chapter 1",
+      "mission": "End of Building a Life (per Game-Checklists)",
+      "cutoff": "End of Building a Life (claimed)",
+      "why_missable": "Jason can offer Lucia a ride to the Key Lento Community Center when Building a Life ends; there is no known way to start it later.",
+      "location": "Jason's house, Key Lento.",
+      "steps": [
+        "When Building a Life ends (after helping Lucia with the coffee table), accept Jason's offer to drive Lucia to the Key Lento Community Center."
+      ],
+      "map_ref": "Mariana County – Key Lento",
+      "status": "unverified",
+      "dispute": "Added by Game-Checklists on 3 December from a player report. \"Building a Life\" does not appear in the GTA Wiki Chapter 1 mission list, so the trigger mission name is unconfirmed.",
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Side missions & encounters",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-ultimate-enduro-kayak",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Ultimate Edition Dinka Enduro and Crest Kayak",
+      "item_type": "Car",
+      "chapter": "Chapter 1",
+      "mission": "Free roam (Chapter 1 only)",
+      "cutoff": "End of Chapter 1 (starting Tourist Trap)",
+      "why_missable": "The in-game text lists both as Chapter 1 only; they disappear with Jason's house when Chapter 1 ends. Ultimate Edition only.",
+      "location": "Outside and under Jason's house in Key Lento.",
+      "steps": [
+        "Ultimate Edition owners: find the army-green Dinka Enduro bike and the Crest Kayak outside and under Jason's house.",
+        "Use them during Chapter 1; they are gone when the chapter ends."
+      ],
+      "map_ref": "Mariana County – Key Lento",
+      "status": "confirmed",
+      "dispute": "These are not Standout vehicles on the Cars page.",
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "Output Lag – GTA 6 Missables: What You Lose After Chapter 1",
+          "url": "https://outputlag.com/guides/gta-6-missables/"
+        },
+        {
+          "title": "GTA Top – GTA 6 Missables & Points of No Return by Chapter",
+          "url": "https://gta-top.com/en/gta-6/missables"
+        },
+        {
+          "title": "LootMapped – GTA 6 Missables: Everything You Can Miss, Chapter by Chapter",
+          "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Vehicles",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-ganado-retro-build",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Free Ganado Retro Build (Just a Scratch)",
+      "item_type": "Car",
+      "chapter": "Chapter 1",
+      "mission": "Just a Scratch",
+      "cutoff": "Finishing Just a Scratch (offer window); the car is lost at the end of Chapter 1",
+      "why_missable": "Coastal Auto Care offers a free Ganado Retro Build in its Pro Builds menu around Just a Scratch; the Ganado itself is lost with Jason's other cars when Chapter 1 ends.",
+      "location": "Coastal Auto Care, Key Lento.",
+      "steps": [
+        "During/after Just a Scratch, go to Coastal Auto Care in Key Lento.",
+        "Apply the free Ganado Retro Build under Pro Builds while the offer is up."
+      ],
+      "map_ref": "Mariana County – Key Lento",
+      "status": "community-reported",
+      "dispute": "Offer window wording differs (\"during\" vs \"after\" Just a Scratch). Ultimate Edition item per Output Lag.",
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "Output Lag – GTA 6 Missables: What You Lose After Chapter 1",
+          "url": "https://outputlag.com/guides/gta-6-missables/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Vehicles",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-key-lento-yard-sale",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Key Lento yard sale (Gator Howling Moon T-shirt)",
+      "item_type": "Other",
+      "chapter": "Chapter 1",
+      "mission": "Free roam (before Tourist Trap)",
+      "cutoff": "End of Chapter 1",
+      "why_missable": "The yard sale at Shelley's house is gone after Chapter 1.",
+      "location": "Shelley's house near Jason's home in Key Lento, across from Shirley's.",
+      "steps": [
+        "Find the yard sale with signs and balloons at Shelley's house (players see it around when Shirley's rum is collected).",
+        "Buy the Gator Howling Moon T-shirt, purple sunglasses and light blue secondhand sneakers if wanted."
+      ],
+      "map_ref": "Mariana County – Key Lento",
+      "status": "unverified",
+      "dispute": "Player-reported. Players disagree on whether Jason keeps the clothes into Chapter 2.",
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Clothing & cosmetics",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-find-lost-drugs",
+      "existing_ledger": "loot",
+      "existing_id": "cash-donnie-lost-drugs",
+      "tracker_storage_key": "leonida-files.loot.found.v1",
+      "name": "Donnie's Lost Drugs (Find the Lost Drugs)",
+      "item_type": "Loot",
+      "chapter": "Chapter 1",
+      "mission": "Free roam (after Down to Earth)",
+      "cutoff": "Starting Swamped (payment); packages reportedly cannot be collected after Chapter 1",
+      "why_missable": "The payment is missable: money still owed when Swamped begins is lost (OutputLag).",
+      "location": "Optional Chapter 1 errand after Donnie's call: four search areas – Recreation Area (2 packages), Burned Houses (3), Pelican Valley (2), Thorpe Adventures (2); nine packages in all. Deliver to Donnie's trailer on Key Lento while his flag is up.",
+      "steps": [
+        "After Donnie calls, search the four swamp areas: Recreation Area (2 packages), Burned Houses (3), Pelican Valley (2), Thorpe Adventures (2).",
+        "Deliver the nine packages to Donnie's trailer on Key Lento while his flag is up, before Swamped."
+      ],
+      "map_ref": "Grassrivers / Key Lento",
+      "status": "confirmed",
+      "dispute": "Cutoff differs: OutputLag/ledger say payment lost when Swamped begins; Game-Checklists says sell before finishing Clear Skies (player report) and lists Brian's Lockup as an alternative buyer ($1,200).",
+      "sources": [
+        {
+          "title": "outputlag.com",
+          "url": "https://outputlag.com/guides/gta-6-donnie-packages-drug-money/"
+        },
+        {
+          "title": "gta6map.city",
+          "url": "https://gta6map.city/secrets/lost-drugs/"
+        },
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Cash & money",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-donnie-fence",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Donnie's trailer fence (higher narcotics payout)",
+      "item_type": "Other",
+      "chapter": "Chapter 1",
+      "mission": "Free roam (before Swamped)",
+      "cutoff": "Finishing Swamped (Game-Checklists: a player says after Clear Skies)",
+      "why_missable": "Donnie buys stolen goods from his trailer; after the cutoff he no longer pays, leaving only Brian's lower-paying drop-off.",
+      "location": "Donnie's trailer, south of Key Lento.",
+      "steps": [
+        "Sell narcotics/loot to Donnie at his trailer before the cutoff."
+      ],
+      "map_ref": "Mariana County – Key Lento",
+      "status": "confirmed",
+      "dispute": "Cutoff differs: Game8, Beebom, Showgamer say after Swamped; Game-Checklists cites a player saying he stops after Clear Skies.",
+      "sources": [
+        {
+          "title": "Game8 – Missables and Points of No Return",
+          "url": "https://game8.co/games/gta-6/archives/638531"
+        },
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "GTA Forever – GTA 6 Missables by Chapter",
+          "url": "https://gtaforever.com/gta-6/missables/"
+        },
+        {
+          "title": "GTA Top – GTA 6 Missables & Points of No Return by Chapter",
+          "url": "https://gta-top.com/en/gta-6/missables"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Fences",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-brian-fence",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Brian's fence",
+      "item_type": "Other",
+      "chapter": "Chapter 1",
+      "mission": "Free roam (after Lab Fees)",
+      "cutoff": "End of Chapter 1",
+      "why_missable": "Brian buys stolen goods south of Key Lento at low rates and stops for good when Chapter 1 ends.",
+      "location": "Brian's place, south of Key Lento.",
+      "steps": [
+        "Sell loot to Brian before Chapter 1 ends if he is the nearest buyer."
+      ],
+      "map_ref": "Mariana County – Key Lento",
+      "status": "community-reported",
+      "dispute": null,
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA Top – GTA 6 Missables & Points of No Return by Chapter",
+          "url": "https://gta-top.com/en/gta-6/missables"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Fences",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-ring-the-bell",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Ring the Bell! (Cal at the Rusty Anchor)",
+      "item_type": "Side Mission",
+      "chapter": "Chapter 1",
+      "mission": "Free roam (before Swamped)",
+      "cutoff": "Starting Swamped (some players finished it later, before Tourist Trap)",
+      "why_missable": "Cal's hangout at the Rusty Anchor and its clothing reward (Rusty Anchor T-shirt and cap) close as the story moves on.",
+      "location": "Rusty Anchor bar, Key Lento.",
+      "steps": [
+        "Answer Cal's text and meet him at the Rusty Anchor.",
+        "Give him a ride; the reward is Rusty Anchor merch you cannot buy in shops.",
+        "Do it before Swamped to be safe."
+      ],
+      "map_ref": "Mariana County – Key Lento",
+      "status": "confirmed",
+      "dispute": "Cutoff differs: GameRant, GTA Forever (Vice), GTA Base say before Swamped; Game-Checklists says players report it can still start after Swamped, up to Tourist Trap.",
+      "sources": [
+        {
+          "title": "GameRant – All GTA 6 Points of No Return and Missables",
+          "url": "https://gamerant.com/gta-6-missables-points-of-no-return-grand-theft-auto-6/"
+        },
+        {
+          "title": "GTA Forever – GTA 6 Missables by Chapter",
+          "url": "https://gtaforever.com/gta-6/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "VICE – Can You Replay Missions in GTA 6? When to Save and How to Get Missables",
+          "url": "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+        },
+        {
+          "title": "LootMapped – GTA 6 Missables: Everything You Can Miss, Chapter by Chapter",
+          "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": "https://x.com/SynthPotato/status/2130249774221942852",
+      "group": "Side missions & encounters",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-yacht-sunglasses",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Lucia's sunglasses from the yacht couple (Day Release)",
+      "item_type": "Other",
+      "chapter": "Chapter 1",
+      "mission": "Day Release",
+      "cutoff": "End of Day Release",
+      "why_missable": "The couple on the yacht only offer the sunglasses during the mission.",
+      "location": "Yacht's middle level/deck, near the stairs/railing, during Day Release.",
+      "steps": [
+        "During Day Release, go to the yacht's middle deck.",
+        "Talk to the couple near the stairs so Lucia can take the sunglasses before the mission ends."
+      ],
+      "map_ref": "Day Release yacht (Mattia Tauro mission)",
+      "status": "confirmed",
+      "dispute": null,
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "GTA Forever – GTA 6 Missables by Chapter",
+          "url": "https://gtaforever.com/gta-6/missables/"
+        },
+        {
+          "title": "VICE – Can You Replay Missions in GTA 6? When to Save and How to Get Missables",
+          "url": "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+        },
+        {
+          "title": "GTAside – GTA 6 Missables: Everything You Can Miss and When",
+          "url": "https://gtaside.com/tips/gta6/missables/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Clothing & cosmetics",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-clock-out",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Clock Out (pick Lucia up from work)",
+      "item_type": "Side Mission",
+      "chapter": "Chapter 1",
+      "mission": "Free roam (day after Day Release)",
+      "cutoff": "4 PM on the day Lucia calls",
+      "why_missable": "Declining the call or arriving late loses the mission, and the call may only come once.",
+      "location": "Key Lento Community Center.",
+      "steps": [
+        "The day after Day Release, if Lucia calls Jason after an early shift, accept.",
+        "Pick her up by car at the Key Lento Community Center before 4 PM."
+      ],
+      "map_ref": "Mariana County – Key Lento",
+      "status": "confirmed",
+      "dispute": "Game-Checklists notes the call may only come once your relationship with Lucia is high.",
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "GTA Forever – GTA 6 Missables by Chapter",
+          "url": "https://gtaforever.com/gta-6/missables/"
+        },
+        {
+          "title": "LootMapped – GTA 6 Missables: Everything You Can Miss, Chapter by Chapter",
+          "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Side missions & encounters",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "donnies-hl-38",
+      "existing_ledger": "weapons",
+      "existing_id": "donnies-hl-38",
+      "tracker_storage_key": "leonida-files.found.v1",
+      "name": "Donnie's H&L .38",
+      "item_type": "Gun",
+      "chapter": "Chapter 1",
+      "mission": "Don Gone",
+      "cutoff": "End of Don Gone (once the car is destroyed)",
+      "why_missable": "The revolver is in the trunk of Donnie's car; if the car is destroyed before you take it, the gun is gone. GTA 6 has no mission replay, so a missed in-mission pickup can only be recovered from a manual save made before the mission.",
+      "location": "Boot of Donnie's red Blista, described as a red '85 Dinka Blista, parked outside his trailer in Key Lento.",
+      "steps": [
+        "Finish Swamped in Chapter 1 so Don Gone shows on the Story map, with the objective to head to Donnie's trailer.",
+        "At the trailer, Jason packs Donnie's things. The revolver is not inside the trailer.",
+        "Go outside to the red Blista and open the boot before the mission has you destroy the car.",
+        "Take the revolver. The roundup says that once collected it is shared between Jason and Lucia."
+      ],
+      "map_ref": "Leonida Keys – Key Lento",
+      "status": "confirmed",
+      "dispute": null,
+      "sources": [
+        {
+          "title": "everyeasteregg.com",
+          "url": "https://everyeasteregg.com/guides/week-2026-49"
+        },
+        {
+          "title": "www.gtabase.com",
+          "url": "https://www.gtabase.com/gta-6/weapons/donnies-h-l-38"
+        },
+        {
+          "title": "game8.co",
+          "url": "https://game8.co/games/GTA-6/archives/639276"
+        },
+        {
+          "title": "mappulse.gg",
+          "url": "https://mappulse.gg/gta-6/unique-weapons"
+        },
+        {
+          "title": "PowerPyx – GTA 6 All Weapon Variants Locations",
+          "url": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+        },
+        {
+          "title": "Output Lag – GTA 6 Missables: What You Lose After Chapter 1",
+          "url": "https://outputlag.com/guides/gta-6-missables/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": "https://x.com/MantaaGaming/status/2124216888133902363",
+      "group": "Unique weapons",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-donnie-aviators",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Donnie's aviator sunglasses",
+      "item_type": "Other",
+      "chapter": "Chapter 1",
+      "mission": "Don Gone",
+      "cutoff": "End of Don Gone",
+      "why_missable": "The aviators can only be picked up during Don Gone.",
+      "location": "On the shelf in Donnie's trailer bathroom, beside the sink.",
+      "steps": [
+        "During Don Gone, while at Donnie's trailer, check the bathroom shelf/sink for the aviator sunglasses.",
+        "Take them before the mission ends (and take the revolver from the car trunk)."
+      ],
+      "map_ref": "Mariana County – Key Lento",
+      "status": "confirmed",
+      "dispute": null,
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "GTA Forever – GTA 6 Missables by Chapter",
+          "url": "https://gtaforever.com/gta-6/missables/"
+        },
+        {
+          "title": "VICE – Can You Replay Missions in GTA 6? When to Save and How to Get Missables",
+          "url": "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+        },
+        {
+          "title": "GTA Top – GTA 6 Missables & Points of No Return by Chapter",
+          "url": "https://gta-top.com/en/gta-6/missables"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": "https://x.com/MantaaGaming/status/2124216888133902363",
+      "group": "Clothing & cosmetics",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-chapter1-money",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Chapter 1 cash, BuckMe checking balance and floorboard stash",
+      "item_type": "Other",
+      "chapter": "Chapter 1",
+      "mission": "Free roam (before Tourist Trap)",
+      "cutoff": "Starting Tourist Trap",
+      "why_missable": "Pocket cash, the main BuckMe balance and Jason's floorboard stash are wiped at the end of Chapter 1; only BuckMe Family Savings carries over.",
+      "location": "Jason's stash under the floorboards in his bedroom, Key Lento; wallet and BuckMe account.",
+      "steps": [
+        "Before Tourist Trap, move money into BuckMe Family Savings (Game8: holds at most $5,000 in Chapter 1).",
+        "Spend the rest on guns, clothes or tattoos, which you keep.",
+        "Make a manual save before accepting Tourist Trap."
+      ],
+      "map_ref": "Mariana County – Key Lento",
+      "status": "confirmed",
+      "dispute": "Family Savings cap: Game8 and GTA Top say max $5,000 in Chapter 1; Game-Checklists says move at least $5,000. The $5,000 rainy day fund under the floorboards can be collected later in Chapter 2 (loot id rainy-day-fund).",
+      "sources": [
+        {
+          "title": "Output Lag – GTA 6 Missables: What You Lose After Chapter 1",
+          "url": "https://outputlag.com/guides/gta-6-missables/"
+        },
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "Game8 – Missables and Points of No Return",
+          "url": "https://game8.co/games/gta-6/archives/638531"
+        },
+        {
+          "title": "GTA Top – GTA 6 Missables & Points of No Return by Chapter",
+          "url": "https://gta-top.com/en/gta-6/missables"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        }
+      ],
+      "youtube_id": "IHUKoWHts3E",
+      "x_post_url": null,
+      "group": "Cash & money",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-jason-ganado",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Jason's Ganado (and its upgrades)",
+      "item_type": "Car",
+      "chapter": "Chapter 1",
+      "mission": "Free roam (Chapter 1)",
+      "cutoff": "End of Chapter 1",
+      "why_missable": "Jason loses his Ganado when Chapter 1 ends, so money spent modding it is wasted.",
+      "location": "Jason's car, Key Lento.",
+      "steps": [
+        "Avoid expensive upgrades on the Ganado late in Chapter 1."
+      ],
+      "map_ref": "Mariana County – Key Lento",
+      "status": "confirmed",
+      "dispute": null,
+      "sources": [
+        {
+          "title": "Output Lag – GTA 6 Missables: What You Lose After Chapter 1",
+          "url": "https://outputlag.com/guides/gta-6-missables/"
+        },
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GameRant – All GTA 6 Points of No Return and Missables",
+          "url": "https://gamerant.com/gta-6-missables-points-of-no-return-grand-theft-auto-6/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Vehicles",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-jason-house-magazines",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Magazines and books in Jason's house (incl. Lethal By Design, Body Copy)",
+      "item_type": "Loot",
+      "chapter": "Chapter 1",
+      "mission": "Free roam (before Tourist Trap)",
+      "cutoff": "Starting Tourist Trap",
+      "why_missable": "The house is lost at the end of Chapter 1, so copies inside it can no longer be read; the same titles also turn up elsewhere, so this does not block 100% (30 of 34 needed).",
+      "location": "Jason's house, Key Lento (rooms, back deck, under the house).",
+      "steps": [
+        "Read/collect the magazines and books in and around Jason's house before starting Tourist Trap."
+      ],
+      "map_ref": "Mariana County – Key Lento",
+      "status": "confirmed",
+      "dispute": "Not permanently missable as collectibles: copies exist elsewhere (PowerPyx, Game-Checklists). Game-Checklists says Ashes of Glory, once listed, is not missable. Linked loot ids: mag-lethal-by-design, mag-body-copy, mag-off-the-hook, mag-remote-strike (the ledger flags some of these \"possibly\").",
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA Forever – GTA 6 Missables by Chapter",
+          "url": "https://gtaforever.com/gta-6/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "LootRadar – GTA 6 missables checklist",
+          "url": "https://lootradar.net/missables"
+        },
+        {
+          "title": "GameRant – All GTA 6 Points of No Return and Missables",
+          "url": "https://gamerant.com/gta-6-missables-points-of-no-return-grand-theft-auto-6/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Collectibles (copies elsewhere)",
+      "related_existing": [
+        {
+          "ledger": "loot",
+          "id": "mag-lethal-by-design"
+        },
+        {
+          "ledger": "loot",
+          "id": "mag-body-copy"
+        },
+        {
+          "ledger": "loot",
+          "id": "mag-off-the-hook"
+        },
+        {
+          "ledger": "loot",
+          "id": "mag-remote-strike"
+        }
+      ],
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-clean-up-after-donnie",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Clean Up After Donnie",
+      "item_type": "Side Mission",
+      "chapter": "Chapter 1",
+      "mission": "Free roam (before Tourist Trap)",
+      "cutoff": "Starting Tourist Trap (claimed)",
+      "why_missable": "Players report it can no longer be started after the Chapter 1 point of no return.",
+      "location": "Donnie's jobs, Key Lento.",
+      "steps": [
+        "Do it as soon as Donnie calls to be safe."
+      ],
+      "map_ref": "Mariana County – Key Lento",
+      "status": "unverified",
+      "dispute": "Game-Checklists: claimed online, not verified; Game8 and GTA Wiki list Clean Up After Donnie among Chapter 1 main missions.",
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Side missions & encounters",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-pipework-timeout",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Pipework (Mandy's rent for Brian)",
+      "item_type": "Side Mission",
+      "chapter": "Chapter 1",
+      "mission": "Free roam",
+      "cutoff": "Shortly after Brian asks (claimed)",
+      "why_missable": "One player says that if you wait too long, Brian texts that he already got the rent from Mandy and the job is gone.",
+      "location": "Brian's jobs.",
+      "steps": [
+        "Do Pipework as soon as Brian asks."
+      ],
+      "map_ref": "Leonida Keys",
+      "status": "unverified",
+      "dispute": "Claimed by one player; others got it as one of Brian's first jobs. Game8 lists Pipework as a Chapter 1 main mission.",
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Side missions & encounters",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-home-sweet-home-mandy-talk",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Lucia's talk with Mandy during the Home Sweet Home escape",
+      "item_type": "Other",
+      "chapter": "Chapter 1",
+      "mission": "Home Sweet Home",
+      "cutoff": "End of Home Sweet Home",
+      "why_missable": "Reported as the only time Lucia and Mandy meet.",
+      "location": "Across the street from Jason's house during the escape.",
+      "steps": [
+        "Once Lucia is outside the house, walk straight ahead and cut left through the bushes to Mandy, who is talking to the police across the street.",
+        "Lock on to her to start the talk."
+      ],
+      "map_ref": "Mariana County – Key Lento",
+      "status": "unverified",
+      "dispute": "Single-source player report (LootRadar, credited to an X post).",
+      "sources": [
+        {
+          "title": "LootRadar – GTA 6 missables checklist",
+          "url": "https://lootradar.net/missables"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "In-mission pickups",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-andys-jacket",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Andy's jacket for Lucia",
+      "item_type": "Other",
+      "chapter": "Chapter 1",
+      "mission": "Home Sweet Home",
+      "cutoff": "During Home Sweet Home (disputed)",
+      "why_missable": "GTA Base and Beebom say the jacket can be missed if you do not reach Andy's car.",
+      "location": "Andy's car, after Lucia escapes the police at Jason's house.",
+      "steps": [
+        "When Lucia escapes the police at Jason's house, call Andy back.",
+        "Follow the waypoint to her car and reach it without being spotted; she hands over the jacket."
+      ],
+      "map_ref": "Mariana County – Key Lento",
+      "status": "community-reported",
+      "dispute": "Disputed: Game-Checklists says two players report the jacket is NOT lost if you skip Andy's offer before the prison pickup, and lists it as not missable.",
+      "sources": [
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "GTA Forever – GTA 6 Missables by Chapter",
+          "url": "https://gtaforever.com/gta-6/missables/"
+        },
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "LootMapped – GTA 6 Missables: Everything You Can Miss, Chapter by Chapter",
+          "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Clothing & cosmetics",
+      "include_on_page": "dispute-note"
+    },
+    {
+      "id": "missable-ambulance-chaser",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Ambulance Chaser (Chapter 2 story job)",
+      "item_type": "Side Mission",
+      "chapter": "Chapter 2",
+      "mission": "Ambulance Chaser",
+      "cutoff": "Starting Slam Dunk",
+      "why_missable": "GTABase and GTA BOOM warn the objective can disappear if you start Slam Dunk before finishing it (the police find the ambulance).",
+      "location": "Barn just east of the Starlet Motel, Port Gellhorn.",
+      "steps": [
+        "Do Ambulance Chaser before starting Slam Dunk."
+      ],
+      "map_ref": "Kelly County – Port Gellhorn",
+      "status": "community-reported",
+      "dispute": "Listed as a Chapter 2 story mission by Game8/GTA Wiki; whether it is truly lost is not confirmed.",
+      "sources": [
+        {
+          "title": "Complete GTA 6 – Chapter 2 Missables: Starlet Motel Before Checking Out",
+          "url": "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/"
+        },
+        {
+          "title": "LootMapped – GTA 6 Missables: Everything You Can Miss, Chapter by Chapter",
+          "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Side missions & encounters",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "card-delights-dancers-vicki",
+      "existing_ledger": "loot",
+      "existing_id": "card-delights-dancers-vicki",
+      "tracker_storage_key": "leonida-files.loot.found.v1",
+      "name": "Vicki – Delights Dancers (Starlet Motel copy)",
+      "item_type": "Loot",
+      "chapter": "Chapter 2",
+      "mission": "Free roam (before Checking Out)",
+      "cutoff": "Starting Checking Out",
+      "why_missable": "The motel copy is in the office bathroom; PowerPyx marks it missable because that spot cannot be reached after Chapter 2.",
+      "location": "Starlet Motel office bathroom, on the floor next to the toilet, Port Gellhorn.",
+      "steps": [
+        "Enter the Starlet Motel reception, go through the door opposite the counter into the office, then the restroom on the left.",
+        "Pick up the Vicki card on the floor next to the toilet before Checking Out."
+      ],
+      "map_ref": "Kelly County – Port Gellhorn (Starlet Motel)",
+      "status": "confirmed",
+      "dispute": "Recoverability disputed: VICE says players picked up Vicki after Chapter 2; Game-Checklists calls it probably not missable. GTA Wiki gives an alternate copy under a chair on the highest roof at SW 10th Ave and SW 11th St, Southside.",
+      "sources": [
+        {
+          "title": "Gamizm – GTA 6 Starlet Motel: 3 missable collectible cards",
+          "url": "https://gamizm.com/en/gta-6-starlet-motel-3-missable-collectible-cards"
+        },
+        {
+          "title": "Complete GTA 6 – Chapter 2 Missables: Starlet Motel Before Checking Out",
+          "url": "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/"
+        },
+        {
+          "title": "PowerPyx – Delights Dancers Collectible Card Set Locations",
+          "url": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "gta.wiki",
+          "url": "https://gta.wiki/w/Collectible_Card_Sets"
+        },
+        {
+          "title": "gta6resell.com",
+          "url": "https://gta6resell.com/cards"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Collectibles (copies elsewhere)",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "card-los-santos-corkers-victor-maravilla",
+      "existing_ledger": "loot",
+      "existing_id": "card-los-santos-corkers-victor-maravilla",
+      "tracker_storage_key": "leonida-files.loot.found.v1",
+      "name": "Victor Maravilla – Los Santos Corkers (Starlet Motel copy)",
+      "item_type": "Loot",
+      "chapter": "Chapter 2",
+      "mission": "Free roam (before Checking Out)",
+      "cutoff": "Starting Checking Out",
+      "why_missable": "The motel copy is on the kitchen fridge; PowerPyx marks it missable because the kitchen cannot be reached after Chapter 2.",
+      "location": "Starlet Motel communal kitchen, on the refrigerator, Port Gellhorn.",
+      "steps": [
+        "Go to the Starlet Motel communal kitchen.",
+        "Take the Victor Maravilla card from the fridge before Checking Out."
+      ],
+      "map_ref": "Kelly County – Port Gellhorn (Starlet Motel)",
+      "status": "confirmed",
+      "dispute": "Recoverability disputed: Game-Checklists says players found Victor Maravilla elsewhere after Chapter 2 and calls it not missable; Showgamer/Beebom count it missable. Alternate copy: baseball field dugout bench, west side of Ambrosia.",
+      "sources": [
+        {
+          "title": "Gamizm – GTA 6 Starlet Motel: 3 missable collectible cards",
+          "url": "https://gamizm.com/en/gta-6-starlet-motel-3-missable-collectible-cards"
+        },
+        {
+          "title": "Complete GTA 6 – Chapter 2 Missables: Starlet Motel Before Checking Out",
+          "url": "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/"
+        },
+        {
+          "title": "PowerPyx – Los Santos Corkers Collectible Card Set Locations",
+          "url": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/"
+        },
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "gta.wiki",
+          "url": "https://gta.wiki/w/Collectible_Card_Sets"
+        },
+        {
+          "title": "gta6resell.com",
+          "url": "https://gta6resell.com/cards"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Collectibles (copies elsewhere)",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "card-vice-city-narcos-bryson-powers",
+      "existing_ledger": "loot",
+      "existing_id": "card-vice-city-narcos-bryson-powers",
+      "tracker_storage_key": "leonida-files.loot.found.v1",
+      "name": "Bryson Powers – Vice City Narcos (Starlet Motel copy)",
+      "item_type": "Loot",
+      "chapter": "Chapter 2",
+      "mission": "Free roam (before Checking Out)",
+      "cutoff": "Starting Checking Out",
+      "why_missable": "Push Square and VICE list the motel laundry copy as missable after Chapter 2.",
+      "location": "Starlet Motel laundry room, on top of the washing machine/laundry unit along the back wall, Port Gellhorn.",
+      "steps": [
+        "From the car park, facing your motel room, go left toward the two palm trees.",
+        "Enter the laundry room and check the top of the machines against the back wall."
+      ],
+      "map_ref": "Kelly County – Port Gellhorn (Starlet Motel)",
+      "status": "community-reported",
+      "dispute": "Game-Checklists says players found Bryson Powers elsewhere and calls it not missable; PowerPyx places Bryson Powers elsewhere and marks none missable. Ledger location: lifeguard booth on Washington Beach.",
+      "sources": [
+        {
+          "title": "Gamizm – GTA 6 Starlet Motel: 3 missable collectible cards",
+          "url": "https://gamizm.com/en/gta-6-starlet-motel-3-missable-collectible-cards"
+        },
+        {
+          "title": "Complete GTA 6 – Chapter 2 Missables: Starlet Motel Before Checking Out",
+          "url": "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "gta.wiki",
+          "url": "https://gta.wiki/w/Collectible_Card_Sets"
+        },
+        {
+          "title": "gta6resell.com",
+          "url": "https://gta6resell.com/cards"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Collectibles (copies elsewhere)",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "mag-help-me-help-you-help-me",
+      "existing_ledger": "loot",
+      "existing_id": "mag-help-me-help-you-help-me",
+      "tracker_storage_key": "leonida-files.loot.found.v1",
+      "name": "Help Me Help You Help Me (Starlet Motel copy)",
+      "item_type": "Loot",
+      "chapter": "Chapter 2",
+      "mission": "Free roam (before Checking Out)",
+      "cutoff": "Starting Checking Out",
+      "why_missable": "PowerPyx tags the motel reception copy missable because that room cannot be reached after Chapter 2; copies exist elsewhere.",
+      "location": "Starlet Motel reception, on a table.",
+      "steps": [
+        "Take the magazine from the reception table before Checking Out."
+      ],
+      "map_ref": "Kelly County – Port Gellhorn (Starlet Motel)",
+      "status": "confirmed",
+      "dispute": "Not permanently lost: PowerPyx says copies are found elsewhere; ledger location is a house north of Peewees, Belville.",
+      "sources": [
+        {
+          "title": "Complete GTA 6 – Chapter 2 Missables: Starlet Motel Before Checking Out",
+          "url": "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "GTA Forever – GTA 6 Missables by Chapter",
+          "url": "https://gtaforever.com/gta-6/missables/"
+        },
+        {
+          "title": "www.powerpyx.com",
+          "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+        },
+        {
+          "title": "game-checklists.com",
+          "url": "https://game-checklists.com/gta6/magazines-books-comics-checklist/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Collectibles (copies elsewhere)",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "mag-children-of-wizard-wang",
+      "existing_ledger": "loot",
+      "existing_id": "mag-children-of-wizard-wang",
+      "tracker_storage_key": "leonida-files.loot.found.v1",
+      "name": "Wizard Wang magazine at the Starlet Motel cafeteria (title per motel guides)",
+      "item_type": "Loot",
+      "chapter": "Chapter 2",
+      "mission": "Free roam (before Checking Out)",
+      "cutoff": "Starting Checking Out",
+      "why_missable": "PowerPyx tags the motel cafeteria copy missable because that room cannot be reached after Chapter 2; copies exist elsewhere.",
+      "location": "Starlet Motel cafeteria, on a table by the window.",
+      "steps": [
+        "Take the magazine from the cafeteria table before Checking Out."
+      ],
+      "map_ref": "Kelly County – Port Gellhorn (Starlet Motel)",
+      "status": "community-reported",
+      "dispute": "Title naming differs: motel guides say \"Wizard Wang\"; the ledger entry is \"Children of Wizard Wang\". Game-Checklists says other guides report story-location magazines turn up elsewhere.",
+      "sources": [
+        {
+          "title": "Complete GTA 6 – Chapter 2 Missables: Starlet Motel Before Checking Out",
+          "url": "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "www.powerpyx.com",
+          "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+        },
+        {
+          "title": "game-checklists.com",
+          "url": "https://game-checklists.com/gta6/magazines-books-comics-checklist/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Collectibles (copies elsewhere)",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-wyman-motel-encounter",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Wyman's Dominator encounter in the Starlet Motel parking lot",
+      "item_type": "Other",
+      "chapter": "Chapter 2",
+      "mission": "Free roam (before Checking Out)",
+      "cutoff": "Starting Checking Out",
+      "why_missable": "The encounter is tied to the motel stay and reportedly cannot be triggered after you leave.",
+      "location": "Starlet Motel parking lot, Port Gellhorn.",
+      "steps": [
+        "As Lucia, find Wyman beside his car in the motel parking lot and rev the engine while he adds racing fuel."
+      ],
+      "map_ref": "Kelly County – Port Gellhorn (Starlet Motel)",
+      "status": "community-reported",
+      "dispute": "VICE is cited as one source; OutputLag and Vice describe Wyman's errand differently.",
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA Forever – GTA 6 Missables by Chapter",
+          "url": "https://gtaforever.com/gta-6/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "VICE – Can You Replay Missions in GTA 6? When to Save and How to Get Missables",
+          "url": "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+        },
+        {
+          "title": "Complete GTA 6 – Chapter 2 Missables: Starlet Motel Before Checking Out",
+          "url": "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Side missions & encounters",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-linda-rent-necklace",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Linda's rent (Behind on Payments) – get Lucia's necklace back",
+      "item_type": "Other",
+      "chapter": "Chapter 2",
+      "mission": "Behind on Payments",
+      "cutoff": "Starting Checking Out",
+      "why_missable": "If you bought the necklace in Chapter 1, Linda holds it until the overdue motel rent is paid; the price rises if you wait.",
+      "location": "Starlet Motel reception, Linda.",
+      "steps": [
+        "Pay Linda the $900 room bill (Behind on Payments) before Checking Out.",
+        "Pay early: it becomes $1,080 if Lucia goes shopping first, and climbs again once Slam Dunk is done."
+      ],
+      "map_ref": "Kelly County – Port Gellhorn (Starlet Motel)",
+      "status": "confirmed",
+      "dispute": null,
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "GTA Forever – GTA 6 Missables by Chapter",
+          "url": "https://gtaforever.com/gta-6/missables/"
+        },
+        {
+          "title": "VICE – Can You Replay Missions in GTA 6? When to Save and How to Get Missables",
+          "url": "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+        },
+        {
+          "title": "Complete GTA 6 – Chapter 2 Missables: Starlet Motel Before Checking Out",
+          "url": "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Relationship & home tasks",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "wymans-dominator-buggy",
+      "existing_ledger": "cars",
+      "existing_id": "wymans-dominator-buggy",
+      "tracker_storage_key": "leonida-files.cars.found.v1",
+      "name": "Wyman's Mud Club task → '67 Dominator Buggy (Ultimate Edition)",
+      "item_type": "Car",
+      "chapter": "Chapter 2",
+      "mission": "Thrillbillies / Wyman Mud Club task",
+      "cutoff": "May close when Chapter 2 ends (Checking Out)",
+      "why_missable": "Output Lag says if you finish Chapter 2 without starting this chain, the task can disappear from the map and so far has not come back.",
+      "location": "Thrillbilly Mud Club, then Paradise Garage, Watson Bay.",
+      "steps": [
+        "Ultimate Edition: visit the Thrillbilly Mud Club with Wyman.",
+        "Take the Exploration task in the map index to Paradise Garage in Watson Bay for the '67 Dominator Buggy.",
+        "Wyman texts about the Classic Car Collection afterwards. Do the chain before Checking Out."
+      ],
+      "map_ref": "Mariana County – Watson Bay",
+      "status": "community-reported",
+      "dispute": "Output Lag says it may disappear; The Click says some players finish it later. PowerPyx lists the buggy as available after Chapter 2 via Thrillbillies.",
+      "sources": [
+        {
+          "title": "Output Lag – GTA 6 Missables: What You Lose After Chapter 1",
+          "url": "https://outputlag.com/guides/gta-6-missables/"
+        },
+        {
+          "title": "GTA Forever – GTA 6 Missables by Chapter",
+          "url": "https://gtaforever.com/gta-6/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "www.gtabase.com",
+          "url": "https://www.gtabase.com/gta-6/vehicles/wymans-dominator-buggy"
+        },
+        {
+          "title": "www.powerpyx.com",
+          "url": "https://www.powerpyx.com/gta-6-mudder-standout-vehicle-locations/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Vehicles",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-missing-persons-case",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Kelly County Missing Persons case (Missing Tourists)",
+      "item_type": "Side Mission",
+      "chapter": "Chapter 2",
+      "mission": "Free roam (Chapter 2)",
+      "cutoff": "Best finished before Checking Out (bug risk, not a hard lock)",
+      "why_missable": "Started early in Chapter 3 it could soft-lock progress (stuck as Lucia with Jason greyed out).",
+      "location": "Hotline number on missing persons posters; warehouse in Port Gellhorn near Moses's garage.",
+      "steps": [
+        "Finish the case in Chapter 2.",
+        "If playing it in Chapter 3, make a manual save first."
+      ],
+      "map_ref": "Kelly County – Port Gellhorn",
+      "status": "community-reported",
+      "dispute": "Not truly missable: Output Lag says update 1.003 should fix the soft lock. Single-source per GTA Top.",
+      "sources": [
+        {
+          "title": "Output Lag – GTA 6 Missables: What You Lose After Chapter 1",
+          "url": "https://outputlag.com/guides/gta-6-missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "LootMapped – GTA 6 Missables: Everything You Can Miss, Chapter by Chapter",
+          "url": "https://lootmapped.com/gta-6/walkthrough/missables/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Side missions & encounters",
+      "include_on_page": "caution-note"
+    },
+    {
+      "id": "missable-slam-dunk-dr-bill-cash",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Dr. Bill's cash (Slam Dunk)",
+      "item_type": "Loot",
+      "chapter": "Chapter 2",
+      "mission": "Slam Dunk",
+      "cutoff": "Leaving the airstrip in Slam Dunk",
+      "why_missable": "Extra cash on Bill's body during the mission; GTA 6 has no mission replay, so a missed in-mission pickup can only be recovered from a manual save made before the mission.",
+      "location": "Airstrip during Slam Dunk.",
+      "steps": [
+        "During Slam Dunk, loot Dr. Bill's body (about $1,000) before leaving the airstrip."
+      ],
+      "map_ref": "Airstrip (Slam Dunk)",
+      "status": "community-reported",
+      "dispute": "Game-Checklists marks it \"claimed, not verified\"; GTA Base and game-checklists cited by GTA6 Briefing.",
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "In-mission pickups",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-vicki-dance",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Vicki's special dance at Delights",
+      "item_type": "Other",
+      "chapter": "Chapter 2",
+      "mission": "Straight after Girl's Trip",
+      "cutoff": "Leaving the area / doing other jobs after Girl's Trip",
+      "why_missable": "Vicki only offers the dance on the return visit right after Girl's Trip; later story events have her quit Delights.",
+      "location": "Delights Cabaret strip club.",
+      "steps": [
+        "As soon as Girl's Trip ends, drive back to Delights.",
+        "Watch Vicki's special dance."
+      ],
+      "map_ref": "Port Gellhorn – Delights",
+      "status": "confirmed",
+      "dispute": "Mission name spelled \"Girls' Trip\" on GTA Wiki and \"Girl's Trip\" by Game8.",
+      "sources": [
+        {
+          "title": "Game8 – Missables and Points of No Return",
+          "url": "https://game8.co/games/gta-6/archives/638531"
+        },
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "GameRant – All GTA 6 Points of No Return and Missables",
+          "url": "https://gamerant.com/gta-6-missables-points-of-no-return-grand-theft-auto-6/"
+        },
+        {
+          "title": "GTA Forever – GTA 6 Missables by Chapter",
+          "url": "https://gtaforever.com/gta-6/missables/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Side missions & encounters",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-checking-out-bed-shotgun",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Shotgun on the Starlet Motel bed (Checking Out)",
+      "item_type": "Gun",
+      "chapter": "Chapter 2",
+      "mission": "Checking Out",
+      "cutoff": "Leaving the room in Checking Out",
+      "why_missable": "A shotgun lies on the motel room bed during the mission; claimed missable if not taken before the fight.",
+      "location": "Starlet Motel Room 6 bed, Port Gellhorn.",
+      "steps": [
+        "Start Checking Out at the Starlet Motel.",
+        "While Lucia steps out, take the shotgun from the bed before heading outside for the fight."
+      ],
+      "map_ref": "Kelly County – Port Gellhorn (Starlet Motel)",
+      "status": "unverified",
+      "dispute": "Game-Checklists: claimed, not verified. Beebom names it the Gutterball Moreland 850, but the Guns ledger lists Gutterball Moreland 850 as looted during the Kingpin Bowling Illegal Operation; The Click says the variant is not consistently identified.",
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Unique weapons",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-delights-pool-player",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Delights Cabaret pool opponent",
+      "item_type": "Other",
+      "chapter": "Chapter 2",
+      "mission": "Free roam (before Checking Out)",
+      "cutoff": "After Checking Out (until the club reopens)",
+      "why_missable": "The pool opponent is gone until the club reopens.",
+      "location": "Delights Cabaret.",
+      "steps": [
+        "Beat the Delights Cabaret pool player before Checking Out."
+      ],
+      "map_ref": "Port Gellhorn – Delights",
+      "status": "community-reported",
+      "dispute": "Temporary, not permanent: Game-Checklists says the club reopens later; Beebom says the side mission it unlocks disappears after the move; The Click says a permanent-miss warning would be misleading.",
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Side missions & encounters",
+      "include_on_page": "dispute-note"
+    },
+    {
+      "id": "egg-red-hulk-kyle",
+      "existing_ledger": "secrets",
+      "existing_id": "egg-red-hulk-kyle",
+      "tracker_storage_key": "leonida-files.secrets.found.v1",
+      "name": "Kyle McKittrick 'Red Hulk' questline (spare Kyle)",
+      "item_type": "Secret",
+      "chapter": "Chapter 2",
+      "mission": "Check Out McKittrick Farm → Buddy? (Check on Kyle)",
+      "cutoff": "Killing Kyle in Buddy?; questline can soft-lock in Check Out McKittrick Farm",
+      "why_missable": "If you kill Kyle, the Hulk/Red Hulk no longer appears. If Kyle dies or his plane crashes in the first mission, later missions, the Strangers & Freaks trophy and the Red Hulk can be locked (Game8).",
+      "location": "McKittrick Farm, just south of Frogswater; a recruitment poster on the Starlet Motel front office door starts it.",
+      "steps": [
+        "Chapter 2: interact with the poster on the Starlet Motel front office door for 'Check Out McKittrick Farm' (fly Kyle's crop duster).",
+        "Wait for his text, then 'Hazardous Materials': haul chemicals from the Farm Fix lab to his strawberry barn.",
+        "Chapter 3: answer Kyle's follow-up text for 'Buddy? / Check on Kyle' and watch him fight police and Mutandis agents.",
+        "Choose to spare him (hug – drains health but gives a temporary Focus boost) or help the authorities kill him for $5,000."
+      ],
+      "map_ref": "Kelly County – McKittrick Farm, Frogswater",
+      "status": "confirmed",
+      "dispute": "Game8 says the questline is required for Strangers & Freaks and gives a workaround (return to the farm and steal the plane). Ledger notes the finale stays available post-story (Fextralife).",
+      "sources": [
+        {
+          "title": "Game8 – Missables and Points of No Return",
+          "url": "https://game8.co/games/gta-6/archives/638531"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "www.polygon.com",
+          "url": "https://www.polygon.com/gta-6-kill-or-spare-kyle-mckittrick-hulk/"
+        },
+        {
+          "title": "www.gtaboom.com",
+          "url": "https://www.gtaboom.com/gta-6-check-on-kyle-walkthrough-2d8b"
+        },
+        {
+          "title": "holdtoreset.com",
+          "url": "https://holdtoreset.com/gta-6-check-on-kyle-guide/"
+        }
+      ],
+      "youtube_id": "jLrnAuNxFzY",
+      "x_post_url": "https://x.com/i/status/2132084314674548953",
+      "group": "Side missions & encounters",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "yagos-elegy",
+      "existing_ledger": "cars",
+      "existing_id": "yagos-elegy",
+      "tracker_storage_key": "leonida-files.cars.found.v1",
+      "name": "Race Against Yago → Yago's Elegy (Yago strand)",
+      "item_type": "Car",
+      "chapter": "Chapter 3",
+      "mission": "Race Against Yago (timed)",
+      "cutoff": "Hourglass timer on Race Against Yago expires",
+      "why_missable": "Race Against Yago is a timed hourglass mission; missing it can lock the rest of Yago's strand, whose finale Brother to Brother gives Yago's Elegy.",
+      "location": "Starts as a battered Elegy behind Yago's family restaurant in Little Cuba (during 'Bumper to Bumper'), then repaired at Euroform Automotive; delivered by the final mission.",
+      "steps": [
+        "In Chapter 3 complete Yago's strand in order: 'Join a Street Race', 'Bumper to Bumper', 'Race Against Yago' (timed event – prioritise it) and 'Brother to Brother' (Jason only for missions 2–4).",
+        "In 'Bumper to Bumper' you drive the battered Elegy to Euroform Automotive, where it is repaired and tuned for free and gains its anime look.",
+        "After the final mission 'Brother to Brother' the car is yours whichever ending choice you make; drive it away and register it at a Pay 'n' Spray immediately.",
+        "Make a manual save before 'Brother to Brother' if you want a second try."
+      ],
+      "map_ref": "Vice City – Little Cuba",
+      "status": "confirmed",
+      "dispute": "Strangers & Freaks trophy impact disputed: Game-Checklists says the trophy is locked if the timer runs out; PowerPyx and GTABase say missable missions do not affect trophies or 100%.",
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "GameRant – All GTA 6 Points of No Return and Missables",
+          "url": "https://gamerant.com/gta-6-missables-points-of-no-return-grand-theft-auto-6/"
+        },
+        {
+          "title": "GTA Top – GTA 6 Missables & Points of No Return by Chapter",
+          "url": "https://gta-top.com/en/gta-6/missables"
+        },
+        {
+          "title": "thegameswiki.com",
+          "url": "https://thegameswiki.com/gta6/wiki/yagos-elegy"
+        },
+        {
+          "title": "www.gtabase.com",
+          "url": "https://www.gtabase.com/gta-6/vehicles/yagos-elegy"
+        },
+        {
+          "title": "www.gtaboss.gg",
+          "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-yagos-elegy"
+        }
+      ],
+      "youtube_id": "j_Y--uUuQgM",
+      "x_post_url": "https://x.com/i/status/2130727468294353310",
+      "group": "Vehicles",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-dubious-provenance-followup",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Dubious Provenance Parts 2 & 3 (Halifax follow-up)",
+      "item_type": "Side Mission",
+      "chapter": "Chapter 3",
+      "mission": "Dubious Provenance",
+      "cutoff": "End of Chapter 3",
+      "why_missable": "If you refuse to hand Halifax the statue, an optional call to him appears; skipping it loses Parts 2 and 3 and their rewards (cash, jewelry and the '32 Hustler).",
+      "location": "Halifax antique store (Dubious Provenance), Capri.",
+      "steps": [
+        "If you kept the statue, call Halifax back and follow up before Chapter 3 ends.",
+        "Giving him the statue straight away avoids the problem (but GameRant notes giving the statue means missing the Caught Slipping main story mission)."
+      ],
+      "map_ref": "Mariana County – Capri",
+      "status": "confirmed",
+      "dispute": "Related loot entry: watch-halifax-gift (identity disputed).",
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "GTA Forever – GTA 6 Missables by Chapter",
+          "url": "https://gtaforever.com/gta-6/missables/"
+        },
+        {
+          "title": "VICE – Can You Replay Missions in GTA 6? When to Save and How to Get Missables",
+          "url": "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+        },
+        {
+          "title": "GameRant – All GTA 6 Points of No Return and Missables",
+          "url": "https://gamerant.com/gta-6-missables-points-of-no-return-grand-theft-auto-6/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Side missions & encounters",
+      "related_existing": [
+        {
+          "ledger": "loot",
+          "id": "watch-halifax-gift"
+        }
+      ],
+      "include_on_page": "yes"
+    },
+    {
+      "id": "montys-1922",
+      "existing_ledger": "weapons",
+      "existing_id": "montys-1922",
+      "tracker_storage_key": "leonida-files.found.v1",
+      "name": "Monty's 1922",
+      "item_type": "Gun",
+      "chapter": "Chapter 3",
+      "mission": "The Missing Link",
+      "cutoff": "Leaving the photo room / mission (recoverable later if Monty was killed)",
+      "why_missable": "The pistol is on the floor of the photo room during the mission.",
+      "location": "Picked up from the floor of the photo room during the main mission The Missing Link.",
+      "steps": [
+        "Picked up from the floor of the photo room during the main mission The Missing Link.",
+        "If you miss it during the mission, come back later: it is in the backyard, by the stairs of the pool."
+      ],
+      "map_ref": "Vice City",
+      "status": "confirmed",
+      "dispute": "Recoverability disputed: PowerPyx and GTABase say if you missed it and killed Monty it can be found later by the pool stairs; Game8 and GTA6 Briefing say it can only be got during the mission; MapPulse does not count it among missable weapons. Name also written Monty's 1992 Pistol.",
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 All Weapon Variants Locations",
+          "url": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+        },
+        {
+          "title": "GTABase – Monty's 1922",
+          "url": "https://www.gtabase.com/gta-6/weapons/montys-1992"
+        },
+        {
+          "title": "Game8 – Missables and Points of No Return",
+          "url": "https://game8.co/games/gta-6/archives/638531"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Unique weapons",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "gils-kalinga-50",
+      "existing_ledger": "weapons",
+      "existing_id": "gils-kalinga-50",
+      "tracker_storage_key": "leonida-files.found.v1",
+      "name": "Gil's Kalinga .50",
+      "item_type": "Gun",
+      "chapter": "Chapter 3",
+      "mission": "Safe Word",
+      "cutoff": "End of Chapter 3 (if the practice safe was not opened)",
+      "why_missable": "Reward for opening the practice safe; PowerPyx marks it MISSABLE.",
+      "location": "Reward for opening the practice safe at the end of the main mission Safe Word.",
+      "steps": [
+        "At the end of Safe Word, finish the practice safecrack and open the safe instead of quitting early.",
+        "If you did not, PowerPyx says you can go back to the planning room and do it before the end of Chapter 3."
+      ],
+      "map_ref": "Bayside, Vice City, south of NE 15th Street Garage",
+      "status": "confirmed",
+      "dispute": "PowerPyx: if you do not complete the practice immediately you can still do it before the end of Chapter 3, but after that it can no longer be completed.",
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 All Weapon Variants Locations",
+          "url": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "GTA Forever – GTA 6 Missables by Chapter",
+          "url": "https://gtaforever.com/gta-6/missables/"
+        },
+        {
+          "title": "VICE – Can You Replay Missions in GTA 6? When to Save and How to Get Missables",
+          "url": "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Unique weapons",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-bricked-up-red-bag",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Boobie's red drug bag ($3,500) in Bricked Up",
+      "item_type": "Loot",
+      "chapter": "Chapter 3",
+      "mission": "Bricked Up",
+      "cutoff": "Leaving the apartment in Bricked Up",
+      "why_missable": "If the bag is left behind, the $3,500 payout (and Professional bonus) is lost.",
+      "location": "First room of the apartment during Bricked Up, at the end of the table.",
+      "steps": [
+        "During Bricked Up, take the red bag at the end of the table in the first room before leaving."
+      ],
+      "map_ref": "Vice City (Boobie Ike mission)",
+      "status": "confirmed",
+      "dispute": null,
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": "https://x.com/i/status/2130727468294353310",
+      "group": "In-mission pickups",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "vanessas-growler",
+      "existing_ledger": "cars",
+      "existing_id": "vanessas-growler",
+      "tracker_storage_key": "leonida-files.cars.found.v1",
+      "name": "Pfister Vanessa's Growler (+ Del Rio Boulevard Garage)",
+      "item_type": "Car",
+      "chapter": "Chapter 3",
+      "mission": "Free roam (while living in Bayside Apartment 201)",
+      "cutoff": "Leaving the Bayside apartment",
+      "why_missable": "The laptop clue and keypad only work while you have access to the Bayside apartment.",
+      "location": "Del Rio Boulevard Garage, a concrete alley garage with a pink-bow graffiti and 'Warning: Do Not Park Here' sign, near Auntie's Place / R&L Pawn in southern La Perle.",
+      "steps": [
+        "In Chapter 3 you move into Bayside Apartments 201. Inspect the framed dog memorial photo near the entrance (dog's name: Muffins).",
+        "In the master bedroom inspect the dog-with-crown drawing on the nightstand (Queen) and flip it over to read 15.",
+        "Use the laptop in the pink-walled bedroom: enter the passwords Muffins, Queen, 15, then read the chat from 'Unknown' for the garage location and keypad code.",
+        "Drive to southern La Perle, to the back alley by Auntie's Place / the pawn shop; enter 92665 on the keypad under the pink bow.",
+        "Walk in: the Growler and the Del Rio Blvd Garage are yours (no Pay 'n' Spray fee)."
+      ],
+      "map_ref": "Vice City – La Perle",
+      "status": "confirmed",
+      "dispute": "Cutoff differs: PowerPyx says the keypad no longer works after Chapter 3; VICE/Game-Checklists say open it before The Cartel Heist; Game8 says the apartment (and laptop) is lost when you leave it in Ocean Beach, the first Chapter 4 mission; GTA Forever's data lists the garage as lost at Ocean Beach. Garage location disputed: La Perle (majority) vs Rockridge.",
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 Girlypop Standout Vehicle Locations",
+          "url": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/"
+        },
+        {
+          "title": "VICE – Can You Replay Missions in GTA 6? When to Save and How to Get Missables",
+          "url": "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+        },
+        {
+          "title": "Game8 – Missables and Points of No Return",
+          "url": "https://game8.co/games/gta-6/archives/638531"
+        },
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "gtatown.com",
+          "url": "https://gtatown.com/garage/vehicles/vanessas-growler"
+        },
+        {
+          "title": "gameta.gg",
+          "url": "https://gameta.gg/gta6/guides/vanessas-growler/"
+        }
+      ],
+      "youtube_id": "1rEmYmC5AaA",
+      "x_post_url": "https://x.com/i/status/2130727468294353310",
+      "group": "Vehicles",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "mural-1010-loophole-architecture",
+      "existing_ledger": "loot",
+      "existing_id": "mural-1010-loophole-architecture",
+      "tracker_storage_key": "leonida-files.loot.found.v1",
+      "name": "Loophole Architecture (1010 Mural)",
+      "item_type": "Loot",
+      "chapter": "Chapter 3",
+      "mission": "Free roam (after the @1010 Snapmatic post appears)",
+      "cutoff": "When the @1010 Snapmatic post disappears later in the story",
+      "why_missable": "PowerPyx: the Snapmatic post disappears at some point later in the story; photographing murals without first seeing the post does not register them.",
+      "location": "Vice City > Rockridge – on the rooftop of the Parlor Apartments building in Rockridge (the same location as a San4San Robbery Opportunity). You can take the elevator up from the lobby, then take a picture of the round building on the west side of the rooftop.",
+      "steps": [
+        "In Chapter 3, after the post appears (VICE: after Dealer's Choice), open Snapmatic and view the @1010 post.",
+        "Photograph this mural.",
+        "Photograph all five, then enter 1010 at the Southside Storage garage for the 1010 Cheetah."
+      ],
+      "map_ref": "Vice City > Rockridge",
+      "status": "confirmed",
+      "dispute": "Exact point when the post disappears is not stated.",
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 All 1010 Mural Locations",
+          "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/"
+        },
+        {
+          "title": "www.powerpyx.com",
+          "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/"
+        },
+        {
+          "title": "www.powerpyx.com",
+          "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Collectibles",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "mural-1010-compliance-theater",
+      "existing_ledger": "loot",
+      "existing_id": "mural-1010-compliance-theater",
+      "tracker_storage_key": "leonida-files.loot.found.v1",
+      "name": "Compliance Theater (1010 Mural)",
+      "item_type": "Loot",
+      "chapter": "Chapter 3",
+      "mission": "Free roam (after the @1010 Snapmatic post appears)",
+      "cutoff": "When the @1010 Snapmatic post disappears later in the story",
+      "why_missable": "PowerPyx: the Snapmatic post disappears at some point later in the story; photographing murals without first seeing the post does not register them.",
+      "location": "Vice City > Downtown – on the rooftop of the Compliance Theater building in Downtown. You can attempt to land a helicopter on the rooftop of the building, or take the elevator from ground level to the rooftop, just watch out for security. On the rooftop climb up the southern antenna to the top and take a picture of the rooftop below.",
+      "steps": [
+        "In Chapter 3, after the post appears (VICE: after Dealer's Choice), open Snapmatic and view the @1010 post.",
+        "Photograph this mural.",
+        "Photograph all five, then enter 1010 at the Southside Storage garage for the 1010 Cheetah."
+      ],
+      "map_ref": "Vice City > Downtown",
+      "status": "confirmed",
+      "dispute": "Exact point when the post disappears is not stated.",
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 All 1010 Mural Locations",
+          "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/"
+        },
+        {
+          "title": "www.powerpyx.com",
+          "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/"
+        },
+        {
+          "title": "www.powerpyx.com",
+          "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Collectibles",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "mural-1010-extraction-service",
+      "existing_ledger": "loot",
+      "existing_id": "mural-1010-extraction-service",
+      "tracker_storage_key": "leonida-files.loot.found.v1",
+      "name": "Extraction Service (1010 Mural)",
+      "item_type": "Loot",
+      "chapter": "Chapter 3",
+      "mission": "Free roam (after the @1010 Snapmatic post appears)",
+      "cutoff": "When the @1010 Snapmatic post disappears later in the story",
+      "why_missable": "PowerPyx: the Snapmatic post disappears at some point later in the story; photographing murals without first seeing the post does not register them.",
+      "location": "Vice City > Downtown – on the rooftop of the Extraction Service building in Downtown. You can go up the elevator in the lobby of the building and then out onto the rooftop without being bothered by security. On the rooftop go to the northwest corner and take a picture of the rooftop below to the west.",
+      "steps": [
+        "In Chapter 3, after the post appears (VICE: after Dealer's Choice), open Snapmatic and view the @1010 post.",
+        "Photograph this mural.",
+        "Photograph all five, then enter 1010 at the Southside Storage garage for the 1010 Cheetah."
+      ],
+      "map_ref": "Vice City > Downtown",
+      "status": "confirmed",
+      "dispute": "Exact point when the post disappears is not stated.",
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 All 1010 Mural Locations",
+          "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/"
+        },
+        {
+          "title": "www.powerpyx.com",
+          "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/"
+        },
+        {
+          "title": "www.powerpyx.com",
+          "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Collectibles",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "mural-1010-privatized-pains-socialized-gains",
+      "existing_ledger": "loot",
+      "existing_id": "mural-1010-privatized-pains-socialized-gains",
+      "tracker_storage_key": "leonida-files.loot.found.v1",
+      "name": "Privatized Pains Socialized Gains (1010 Mural)",
+      "item_type": "Loot",
+      "chapter": "Chapter 3",
+      "mission": "Free roam (after the @1010 Snapmatic post appears)",
+      "cutoff": "When the @1010 Snapmatic post disappears later in the story",
+      "why_missable": "PowerPyx: the Snapmatic post disappears at some point later in the story; photographing murals without first seeing the post does not register them.",
+      "location": "Vice Beach > Ocean Beach – on the sidewalk directly northwest of Effluvia Bar in Ocean Beach. Take a picture of the painting on the undersides of the parking garage to the southeast.",
+      "steps": [
+        "In Chapter 3, after the post appears (VICE: after Dealer's Choice), open Snapmatic and view the @1010 post.",
+        "Photograph this mural.",
+        "Photograph all five, then enter 1010 at the Southside Storage garage for the 1010 Cheetah."
+      ],
+      "map_ref": "Vice Beach > Ocean Beach",
+      "status": "confirmed",
+      "dispute": "Exact point when the post disappears is not stated.",
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 All 1010 Mural Locations",
+          "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/"
+        },
+        {
+          "title": "www.powerpyx.com",
+          "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/"
+        },
+        {
+          "title": "www.powerpyx.com",
+          "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Collectibles",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "mural-1010-you-signed-the-terms-and-conditions",
+      "existing_ledger": "loot",
+      "existing_id": "mural-1010-you-signed-the-terms-and-conditions",
+      "tracker_storage_key": "leonida-files.loot.found.v1",
+      "name": "You Signed the Terms & Conditions (1010 Mural)",
+      "item_type": "Loot",
+      "chapter": "Chapter 3",
+      "mission": "Free roam (after the @1010 Snapmatic post appears)",
+      "cutoff": "When the @1010 Snapmatic post disappears later in the story",
+      "why_missable": "PowerPyx: the Snapmatic post disappears at some point later in the story; photographing murals without first seeing the post does not register them.",
+      "location": "Vice City > Crosstown – on the sidewalk directly south of the Crosstown Mule City Line subway stop. You have to wait for the painted train to be stopped at the station to successfully take the picture. If you take one when the train is not present you are told to try again.",
+      "steps": [
+        "In Chapter 3, after the post appears (VICE: after Dealer's Choice), open Snapmatic and view the @1010 post.",
+        "Photograph this mural.",
+        "Photograph all five, then enter 1010 at the Southside Storage garage for the 1010 Cheetah."
+      ],
+      "map_ref": "Vice City > Crosstown",
+      "status": "confirmed",
+      "dispute": "Exact point when the post disappears is not stated.",
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 All 1010 Mural Locations",
+          "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/"
+        },
+        {
+          "title": "www.powerpyx.com",
+          "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/"
+        },
+        {
+          "title": "www.powerpyx.com",
+          "url": "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Collectibles",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "1010-cheetah",
+      "existing_ledger": "cars",
+      "existing_id": "1010-cheetah",
+      "tracker_storage_key": "leonida-files.cars.found.v1",
+      "name": "Grotti 1010 Cheetah (+ free garage)",
+      "item_type": "Car",
+      "chapter": "Chapter 3",
+      "mission": "Free roam (after Dealer's Choice)",
+      "cutoff": "When the @1010 Snapmatic post disappears",
+      "why_missable": "The Snapmatic post offering the mural hunt expires; without viewing it the murals do not register and the reward cannot be earned.",
+      "location": "Southside Storage keypad garage, southern Salton (south-west Tequesta), next door to Slator Towing Inc.",
+      "steps": [
+        "In Chapter 3, after the mission 'Dealer's Choice', open Snapmatic (middle tab with the eye icon) and look for the post 'New 1010 X Grotti Collab'.",
+        "Read 1010's comments to start the hunt; 'Find 1010's Murals' appears under Exploration with a 0/5 counter. Make a manual save right after it appears.",
+        "Photograph all five 1010 murals (locations in VICE's guide).",
+        "Go to Southside Storage in southern Salton and enter code 1010 on the keypad; take the Cheetah (free) and the garage."
+      ],
+      "map_ref": "Vice City – Salton",
+      "status": "confirmed",
+      "dispute": "Trigger disputed: only VICE documents Dealer's Choice; some players report the post appearing in Chapter 4.",
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 All 1010 Mural Locations",
+          "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/"
+        },
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "GameRant – All GTA 6 Points of No Return and Missables",
+          "url": "https://gamerant.com/gta-6-missables-points-of-no-return-grand-theft-auto-6/"
+        },
+        {
+          "title": "gtatown.com",
+          "url": "https://gtatown.com/garage/vehicles/1010-cheetah"
+        },
+        {
+          "title": "www.vice.com",
+          "url": "https://www.vice.com/en/article/gta-6-1010-murals-locations/"
+        }
+      ],
+      "youtube_id": "tCO1dXCyCDk",
+      "x_post_url": "https://x.com/i/status/2130346673771835558",
+      "group": "Vehicles",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "mag-passion-b-c",
+      "existing_ledger": "loot",
+      "existing_id": "mag-passion-b-c",
+      "tracker_storage_key": "leonida-files.loot.found.v1",
+      "name": "Passion B.C. (Bayside Apartment 201 copy)",
+      "item_type": "Loot",
+      "chapter": "Chapter 3",
+      "mission": "Free roam (while in Bayside Apartment 201)",
+      "cutoff": "End of Chapter 3 / leaving the apartment",
+      "why_missable": "Access to the apartment is lost, so the copy there is gone; the ledger lists another copy.",
+      "location": "Bayside Apartment 201, beside the bathtub.",
+      "steps": [
+        "Pick it up on one of your visits to the apartment during Chapter 3."
+      ],
+      "map_ref": "Vice City – Bayside",
+      "status": "community-reported",
+      "dispute": "Not permanently lost: ledger location is a motel room east of Fast Cash pawn shop, Little Cuba.",
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "www.powerpyx.com",
+          "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+        },
+        {
+          "title": "game-checklists.com",
+          "url": "https://game-checklists.com/gta6/magazines-books-comics-checklist/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Collectibles (copies elsewhere)",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "mag-two-pricks-in-the-bush",
+      "existing_ledger": "loot",
+      "existing_id": "mag-two-pricks-in-the-bush",
+      "tracker_storage_key": "leonida-files.loot.found.v1",
+      "name": "Two Pricks in the Bush (Bayside Apartment 201 copy)",
+      "item_type": "Loot",
+      "chapter": "Chapter 3",
+      "mission": "Free roam (while in Bayside Apartment 201)",
+      "cutoff": "End of Chapter 3 / leaving the apartment",
+      "why_missable": "The apartment copy goes when the apartment does; a second copy exists elsewhere.",
+      "location": "Bayside Apartment 201 (Game-Checklists: beside the bathtub; Briefing: table in front of the TV).",
+      "steps": [
+        "Pick it up during Chapter 3 if convenient."
+      ],
+      "map_ref": "Vice City – Bayside",
+      "status": "confirmed",
+      "dispute": "Game-Checklists lists it as NOT missable because of the second copy in a house on the north-west road of Capri (ledger location).",
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "www.powerpyx.com",
+          "url": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+        },
+        {
+          "title": "game-checklists.com",
+          "url": "https://game-checklists.com/gta6/magazines-books-comics-checklist/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Collectibles (copies elsewhere)",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "jewelry-gold-blammer",
+      "existing_ledger": "loot",
+      "existing_id": "jewelry-gold-blammer",
+      "tracker_storage_key": "leonida-files.loot.found.v1",
+      "name": "Gold Blammer (Steal the Gold Blammer)",
+      "item_type": "Loot",
+      "chapter": "Chapter 3",
+      "mission": "Steal the Gold Blammer (Yasmani tip, optional)",
+      "cutoff": "Finishing Yasmani's Chapter 4 mission \"That's Where the Money Is...\" first",
+      "why_missable": "The optional job can be skipped if the later Yasmani mission is finished first; you only lose the $15,000 reward.",
+      "location": "Yasmani tip 'Steal the Gold Blammer': one of four Rockridge stores – Vice City Gun & Pawn (locked box on the back-office desk), Dorado Pawn (back-office safe), Emilio's Auto Center, La Madre Cafeteria (box next to the register). Sell to Yasmani in Little Cuba.",
+      "steps": [
+        "Do Yasmani's Steal the Gold Blammer tip before finishing \"That's Where the Money Is...\"."
+      ],
+      "map_ref": "Rockridge, Vice City",
+      "status": "community-reported",
+      "dispute": "GTA Dojo (citing PowerPyx): a skipped mission does not block completion, you only lose the $15,000.",
+      "sources": [
+        {
+          "title": "GTA Dojo – Where is the Gold Blammer",
+          "url": "https://gtadojo.com/guides/where-is-the-gold-blammer"
+        },
+        {
+          "title": "vice.city",
+          "url": "https://vice.city/items/valuable/"
+        },
+        {
+          "title": "gtadojo.com",
+          "url": "https://gtadojo.com/guides/where-is-the-gold-blammer"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Side missions & encounters",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-y-hotel-driveway-cars",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "High-end cars in the Y Hotel driveway",
+      "item_type": "Car",
+      "chapter": "Chapter 3",
+      "mission": "Free roam (before Chapter 4)",
+      "cutoff": "Start of Chapter 4 (Ocean Beach)",
+      "why_missable": "Once the hotel becomes your home you cannot take the cars parked in its driveway (they can be stolen again from Chapter 5).",
+      "location": "Y Hotel driveway, Ocean Beach.",
+      "steps": [
+        "Before Chapter 4, steal the high-end cars parked in the Y Hotel driveway if you want them."
+      ],
+      "map_ref": "Vice Beach – Ocean Beach",
+      "status": "community-reported",
+      "dispute": "Game8 notes that from Chapter 5 you can steal cars there again since it is no longer your safehouse.",
+      "sources": [
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "Game8 – Missables and Points of No Return",
+          "url": "https://game8.co/games/gta-6/archives/638531"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Vehicles",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-bad-driver-felipe",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Bad Driver! (Find Felipe) and Felipe's car",
+      "item_type": "Side Mission",
+      "chapter": "Chapter 4",
+      "mission": "Free roam (after Party Hard)",
+      "cutoff": "Starting Power Play",
+      "why_missable": "Andrea's job to find Felipe closes once Power Play starts. Sparing Felipe unlocks Collect Felipe's Gift and his car; killing him pays $20,000.",
+      "location": "A bar in Millport, Lummox County.",
+      "steps": [
+        "After Party Hard, Andrea gives Bad Driver (Find Felipe on the map).",
+        "Go to the bar in Millport, chase Felipe out and spare him if you want his car, or kill him for $20,000.",
+        "Do it before starting Power Play."
+      ],
+      "map_ref": "Lummox County – Millport",
+      "status": "confirmed",
+      "dispute": "Timing of the tip disputed: Output Lag says just before Party Hard; The Click/Showgamer say after Party Hard.",
+      "sources": [
+        {
+          "title": "The Click – GTA 6 Chapter 4 Missables",
+          "url": "https://www.theclick.gg/gta-6-chapter-4-missables/"
+        },
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "VICE – Can You Replay Missions in GTA 6? When to Save and How to Get Missables",
+          "url": "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+        },
+        {
+          "title": "GTA Forever – GTA 6 Missables by Chapter",
+          "url": "https://gtaforever.com/gta-6/missables/"
+        },
+        {
+          "title": "GameRant – All GTA 6 Points of No Return and Missables",
+          "url": "https://gamerant.com/gta-6-missables-points-of-no-return-grand-theft-auto-6/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Side missions & encounters",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-shayna-free-call",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "This Is a Free Call From... (Pick up Shayna)",
+      "item_type": "Side Mission",
+      "chapter": "Chapter 4",
+      "mission": "Free roam (Lucia)",
+      "cutoff": "Hourglass timer expires (Game-Checklists: can vanish once Lawyer Up is done)",
+      "why_missable": "Lucia-only timed job that can expire if left too long.",
+      "location": "Triggered while driving near Hamlet as Lucia (per The Click/Showgamer).",
+      "steps": [
+        "When Shayna's call or hourglass marker appears, switch to Lucia and drive to it right away."
+      ],
+      "map_ref": "Vice-Dale County – Hamlet (trigger area)",
+      "status": "confirmed",
+      "dispute": "Chapter/trigger disputed: PowerPyx and Output Lag say after Child's Play in Chapter 4; The Click and Showgamer say after Lawyer Up; GTA Base lists it late in Chapter 3; GameRant says Chapters 3 and 4.",
+      "sources": [
+        {
+          "title": "The Click – GTA 6 Chapter 4 Missables",
+          "url": "https://www.theclick.gg/gta-6-chapter-4-missables/"
+        },
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "GTA Top – GTA 6 Missables & Points of No Return by Chapter",
+          "url": "https://gta-top.com/en/gta-6/missables"
+        },
+        {
+          "title": "GameRant – All GTA 6 Points of No Return and Missables",
+          "url": "https://gamerant.com/gta-6-missables-points-of-no-return-grand-theft-auto-6/"
+        },
+        {
+          "title": "VICE – Can You Replay Missions in GTA 6? When to Save and How to Get Missables",
+          "url": "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Side missions & encounters",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "petes-kz-59",
+      "existing_ledger": "weapons",
+      "existing_id": "petes-kz-59",
+      "tracker_storage_key": "leonida-files.found.v1",
+      "name": "Pete's KZ-59",
+      "item_type": "Gun",
+      "chapter": "Chapter 4",
+      "mission": "The Last Mile: Passing the Torch (Pilot Pete)",
+      "cutoff": "Leaving the hangar during the mission",
+      "why_missable": "The rifle sits inside the mission and GTA 6 has no mission replay, so a missed in-mission pickup can only be recovered from a manual save made before the mission.",
+      "location": "Found on the table near the safe in Pete's hangar at the Sundown Private Airfield in Waning Sands, during Pilot Pete's The Last Mile: Passing the Torch mission.",
+      "steps": [
+        "During Pilot Pete's first job, go to the back of the hangar at Sundown Private Airfield instead of boarding the plane.",
+        "Open the office with the red door and take the KZ-59 from the table (The Click: hangar 3, beneath a framed picture).",
+        "The safe beside it opens with 3718 (The Click)."
+      ],
+      "map_ref": "Waning Sands, Ambrosia, north-east of Boiled Peanuts Stand",
+      "status": "confirmed",
+      "dispute": "Chapter disputed: Game8 says Chapter 3; MapPulse, Output Lag and The Click say Chapter 4. The Click says the permanent cutoff is not established.",
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 All Weapon Variants Locations",
+          "url": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+        },
+        {
+          "title": "The Click – GTA 6 Chapter 4 Missables",
+          "url": "https://www.theclick.gg/gta-6-chapter-4-missables/"
+        },
+        {
+          "title": "VICE – Can You Replay Missions in GTA 6? When to Save and How to Get Missables",
+          "url": "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+        },
+        {
+          "title": "GTA Forever – GTA 6 Missables by Chapter",
+          "url": "https://gtaforever.com/gta-6/missables/"
+        },
+        {
+          "title": "www.gtabase.com",
+          "url": "https://www.gtabase.com/gta-6/weapons/petes-kz-59"
+        },
+        {
+          "title": "game8.co",
+          "url": "https://game8.co/games/GTA-6/archives/642121"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Unique weapons",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "dwnplys-k17",
+      "existing_ledger": "weapons",
+      "existing_id": "dwnplys-k17",
+      "tracker_storage_key": "leonida-files.found.v1",
+      "name": "DWNPLY's K17",
+      "item_type": "Gun",
+      "chapter": "Chapter 4",
+      "mission": "Headliners",
+      "cutoff": "Leaving Club VYB at the end of Headliners",
+      "why_missable": "Only available during Headliners if you choose to stay in the club; GTA 6 has no mission replay, so a missed in-mission pickup can only be recovered from a manual save made before the mission.",
+      "location": "Picked up during the Chapter 4 main mission Headliners : after the fight with DWNPLY, say yes when Dre'Quan asks if you want to stay, then go past the DJ booth into the storage room to the left of the stairs and through the next door.",
+      "steps": [
+        "Picked up during the Chapter 4 main mission Headliners : after the fight with DWNPLY, say yes when Dre'Quan asks if you want to stay, then go past the DJ booth into the storage room to the left of the stairs and through the next door.",
+        "The gun is on the floor.",
+        "It is missable: members couldn't find it there after the main story."
+      ],
+      "map_ref": "Vice City, next to Doigt d'Or Lobby Bar",
+      "status": "confirmed",
+      "dispute": null,
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 All Weapon Variants Locations",
+          "url": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+        },
+        {
+          "title": "GameRant – How to Get DWNPLY's K17 After Headliners",
+          "url": "https://gamerant.com/gta-6-how-get-dwnply-car-schutzen-pistol-k17-after-mission-headliners/"
+        },
+        {
+          "title": "www.gtabase.com",
+          "url": "https://www.gtabase.com/gta-6/weapons/dwnplys-k17"
+        },
+        {
+          "title": "mappulse.gg",
+          "url": "https://mappulse.gg/gta-6/unique-weapons"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Unique weapons",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "franciscos-lmg-6",
+      "existing_ledger": "weapons",
+      "existing_id": "franciscos-lmg-6",
+      "tracker_storage_key": "leonida-files.found.v1",
+      "name": "Francisco's LMG 6",
+      "item_type": "Gun",
+      "chapter": "Chapter 4",
+      "mission": "VCIA Takedown",
+      "cutoff": "Leaving in the van at the end of Jason's part of VCIA Takedown",
+      "why_missable": "Only obtainable during the final shootout; GTA 6 has no mission replay, so a missed in-mission pickup can only be recovered from a manual save made before the mission.",
+      "location": "Picked up from the ground next to the crashed truck during the Chapter 4 main mission VCIA Takedown, after the truck crashes and Francisco is taken care of.",
+      "steps": [
+        "Picked up from the ground next to the crashed truck during the Chapter 4 main mission VCIA Takedown, after the truck crashes and Francisco is taken care of.",
+        "It is missable: grab it before you finish Jason's part of the mission, because you can only get it then."
+      ],
+      "map_ref": "La Perle, Vice City, west of Calypso's Crab House",
+      "status": "confirmed",
+      "dispute": null,
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 All Weapon Variants Locations",
+          "url": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+        },
+        {
+          "title": "The Click – GTA 6 Chapter 4 Missables",
+          "url": "https://www.theclick.gg/gta-6-chapter-4-missables/"
+        },
+        {
+          "title": "GTA Top – GTA 6 Missables & Points of No Return by Chapter",
+          "url": "https://gta-top.com/en/gta-6/missables"
+        },
+        {
+          "title": "www.gtabase.com",
+          "url": "https://www.gtabase.com/gta-6/weapons/franciscos-lmg-6"
+        },
+        {
+          "title": "game8.co",
+          "url": "https://game8.co/games/GTA-6/archives/641149"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Unique weapons",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "dragon-gate-furia",
+      "existing_ledger": "cars",
+      "existing_id": "dragon-gate-furia",
+      "tracker_storage_key": "leonida-files.cars.found.v1",
+      "name": "Piccia Dragon Gate Furia",
+      "item_type": "Car",
+      "chapter": "Chapter 4",
+      "mission": "Free roam (while staying at the Y Hotel)",
+      "cutoff": "End of Chapter 4 (Sunset)",
+      "why_missable": "PowerPyx marks it MISSABLE (CHAPTER 4): a guest parks it outside the Y Hotel at a random time during Chapter 4.",
+      "location": "Vice-Dale County > Washington Beach – MISSABLE (CHAPTER 4) – during Chapter 4 while staying at the Y Hotel, at some point when you exit the hotel, a guy will come racing in his supercar and parks it in front of the hotel. The timing is a bit random when exactly this happens, it seems to happen later into Chapter 4. After sleeping until morning and exiting the lobby through the front door of the hotel, he can appear. For me he appeared after completing all preparation quests for the VCIA Takedown main questline, after main quest “ Dirty Work “.",
+      "steps": [
+        "During Chapter 4, sleep until morning and exit the Y Hotel lobby through the front door; a guest may race in and park the Furia in front.",
+        "If it does not appear, re-enter, advance time and check again.",
+        "Take it and register it before Chapter 4 ends."
+      ],
+      "map_ref": "Vice-Dale County > Washington Beach",
+      "status": "confirmed",
+      "dispute": null,
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 Ultra-Luxe Standout Vehicle Locations",
+          "url": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/"
+        },
+        {
+          "title": "VICE – Dragon Gate Furia GTA 6 Location",
+          "url": "https://www.vice.com/en/article/dragon-gate-furia-gta-6-location-free-supercar/"
+        },
+        {
+          "title": "www.gtabase.com",
+          "url": "https://www.gtabase.com/gta-6/vehicles/dragon-gate-furia"
+        },
+        {
+          "title": "www.powerpyx.com",
+          "url": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/"
+        }
+      ],
+      "youtube_id": "23draJYmBzI",
+      "x_post_url": null,
+      "group": "Vehicles",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "typhoon-squalo",
+      "existing_ledger": "cars",
+      "existing_id": "typhoon-squalo",
+      "tracker_storage_key": "leonida-files.cars.found.v1",
+      "name": "Shitzu Typhoon Squalo (Ultimate Edition)",
+      "item_type": "Car",
+      "chapter": "Chapter 4",
+      "mission": "Free roam (Chapter 4)",
+      "cutoff": "End of Chapter 4 (disputed)",
+      "why_missable": "Game-Checklists says the boat is only there during Chapter 4.",
+      "location": "Vice-Dale County > Washington Beach – ULTIMATE EDITION EXCLUSIVE – Becomes available during Chapter 4, only for owners of the Ultimate Edition. It’s unavailable in the standard edition. It’s a boat docked in Washington Beach. You can still find it there after the story, but it won’t appear before Chapter 4.",
+      "steps": [
+        "Missable: Ultimate Edition reward. Boat docked at Washington Beach, loaded with a crate of explosive weapons. It is only there during Chapter 4, so take it before moving on."
+      ],
+      "map_ref": "Vice-Dale County > Washington Beach",
+      "status": "community-reported",
+      "dispute": "Disputed: Game-Checklists says only during Chapter 4; PowerPyx says it can still be found there after the story; The Click says it is not established that it disappears.",
+      "sources": [
+        {
+          "title": "www.gtabase.com",
+          "url": "https://www.gtabase.com/gta-6/vehicles/typhoon-squalo"
+        },
+        {
+          "title": "www.powerpyx.com",
+          "url": "https://www.powerpyx.com/gta-6-ultra-luxe-standout-vehicle-locations/"
+        },
+        {
+          "title": "game-checklists.com",
+          "url": "https://game-checklists.com/gta6/standout-vehicles-checklist/#shitzu-typhoon-squalo"
+        },
+        {
+          "title": "gta6sec.com",
+          "url": "https://gta6sec.com/vehicles/standout-vehicles.html"
+        },
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "The Click – GTA 6 Chapter 4 Missables",
+          "url": "https://www.theclick.gg/gta-6-chapter-4-missables/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Vehicles",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-pool-day-eddie-party",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Pool Day and Eddie Acosta's party invite",
+      "item_type": "Side Mission",
+      "chapter": "Chapter 4",
+      "mission": "Pool Day",
+      "cutoff": "Only at this point in the story (per GTABase)",
+      "why_missable": "GTABase lists Pool Day as time-sensitive and Eddie Acosta's party invite a few days later as time-sensitive and missable.",
+      "location": "Eddie's party: Heathcliff Heights (go alone).",
+      "steps": [
+        "Play Pool Day and answer Eddie's invite while they are available."
+      ],
+      "map_ref": "Heathcliff Heights",
+      "status": "unverified",
+      "dispute": "Single source (GTABase, via GTA6 Briefing and GTA Top). Eddie asks for $50,000; no rewards reported.",
+      "sources": [
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "GTA Top – GTA 6 Missables & Points of No Return by Chapter",
+          "url": "https://gta-top.com/en/gta-6/missables"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Side missions & encounters",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "egg-take-deal-secret-prompt",
+      "existing_ledger": "secrets",
+      "existing_id": "egg-take-deal-secret-prompt",
+      "tracker_storage_key": "leonida-files.secrets.found.v1",
+      "name": "'Take Deal' hidden prompt in Protective Custody",
+      "item_type": "Secret",
+      "chapter": "Chapter 5",
+      "mission": "Protective Custody",
+      "cutoff": "Choosing to shoot at the prompt",
+      "why_missable": "A hidden alternate branch only appears if you wait at the shoot prompt; it is part of the finale.",
+      "location": "Finale mission 'Protective Custody' – roadside scene with wounded STF officer Aldo Méndez leaning on a truck tire.",
+      "steps": [
+        "Reach the roadside standoff in Protective Custody.",
+        "When the Shoot prompt shows, wait 10–60 seconds without firing.",
+        "A secondary prompt, Take Deal (X / A), appears and opens an alternate path involving Senator Fuentes's files and a penthouse download."
+      ],
+      "map_ref": "Story mission (Protective Custody)",
+      "status": "community-reported",
+      "dispute": "Not permanently missable in the usual sense: after the credits the game returns you to before Meet Abe, so the finale can be replayed (VICE, Game8, GameRant).",
+      "sources": [
+        {
+          "title": "gta6.wiki.fextralife.com",
+          "url": "https://gta6.wiki.fextralife.com/All_Secrets_and_Easter_Eggs_in_GTA_6"
+        },
+        {
+          "title": "VICE – Can You Replay Missions in GTA 6? When to Save and How to Get Missables",
+          "url": "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+        },
+        {
+          "title": "Game8 – Missables and Points of No Return",
+          "url": "https://game8.co/games/gta-6/archives/638531"
+        }
+      ],
+      "youtube_id": "zXTMhuKuEh0",
+      "x_post_url": "https://x.com/i/status/2132258012564013136",
+      "group": "Cutscenes & choices",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-buckme-savings-ending",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Ending tied to $2,000,000 in BuckMe Family Savings",
+      "item_type": "Other",
+      "chapter": "Chapter 5",
+      "mission": "Protective Custody (Meet Abe prompt)",
+      "cutoff": "Choosing Proceed at the Meet Abe prompt",
+      "why_missable": "Choosing Proceed before meeting the savings condition reportedly loses that ending on that run.",
+      "location": "Meet Abe prompt, Chapter 5.",
+      "steps": [
+        "If you want the savings ending, postpone the Meet Abe prompt until you have $2,000,000 in BuckMe Family Savings."
+      ],
+      "map_ref": "Chapter 5",
+      "status": "community-reported",
+      "dispute": "Disputed: Game-Checklists says choosing Proceed earlier loses that ending; GTA Base and Showgamer say the credits put you back before the finale so you can change conditions and replay; GTA Top/PowerPyx say the $2 million goal is not required for the ending.",
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "GTA Top – GTA 6 Missables & Points of No Return by Chapter",
+          "url": "https://gta-top.com/en/gta-6/missables"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Cutscenes & choices",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "island-poacher-ff-50",
+      "existing_ledger": "weapons",
+      "existing_id": "island-poacher-ff-50",
+      "tracker_storage_key": "leonida-files.found.v1",
+      "name": "Island Poacher FF-50",
+      "item_type": "Gun",
+      "chapter": "Any Chapter (secret / random encounter)",
+      "mission": "Hyde Island manhunt (Hyde Island Kidnapping)",
+      "cutoff": "Leaving Hyde Island",
+      "why_missable": "Players report the rifle does not come back if you leave the island without looting it.",
+      "location": "On the hunter's body during the Hyde Island manhunt in northern Lummox County. Loot it before you leave.",
+      "steps": [
+        "Go to Hyde Island in northern Lummox County and start the manhunt.",
+        "Survive the hunt.",
+        "Loot the Island Poacher FF-50 from the hunter's body before you leave the island.",
+        "Game8 lists this as a Chapter 1 pickup. It is a Fairview FF-50 heavy sniper. The fight itself is on the Secrets page."
+      ],
+      "map_ref": "Hyde Island, northern Lummox County",
+      "status": "confirmed",
+      "dispute": "Not tied to a chapter: players have done Manhunt in Chapter 3 (Game-Checklists). The encounter is on the Secrets page (egg-hyde-island-manhunt).",
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 All Weapon Variants Locations",
+          "url": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+        },
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "detonated.com",
+          "url": "https://detonated.com/gta-6-weapon-variant-locations"
+        },
+        {
+          "title": "gta6help.com",
+          "url": "https://gta6help.com/weapons/sniper-rifles/"
+        },
+        {
+          "title": "thegameswiki.com",
+          "url": "https://thegameswiki.com/gta6/wiki/unique-weapons"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Unique weapons",
+      "related_existing": [
+        {
+          "ledger": "secrets",
+          "id": "egg-hyde-island-manhunt"
+        }
+      ],
+      "include_on_page": "yes"
+    },
+    {
+      "id": "furry-dw-9",
+      "existing_ledger": "weapons",
+      "existing_id": "furry-dw-9",
+      "tracker_storage_key": "leonida-files.found.v1",
+      "name": "Furry DW-9",
+      "item_type": "Gun",
+      "chapter": "Any Chapter (secret / random encounter)",
+      "mission": "No Paws Clause (secret mission)",
+      "cutoff": "Choosing the cash reward instead of the gun",
+      "why_missable": "At the end you choose the gun or cash; taking the cash means you cannot get the gun later in that save. If police kill Chase first, the mission reportedly cannot be retriggered.",
+      "location": "A reward for completing the secret No Paws Clause mission: save Chase the fox from the police and pick the gun instead of the cash at the furries' hideout.",
+      "steps": [
+        "A reward for completing the secret No Paws Clause mission: save Chase the fox from the police and pick the gun instead of the cash at the furries' hideout.",
+        "If you take the $12,500 instead, you can't get the gun later in that save."
+      ],
+      "map_ref": "Vice City, north-east of The Savannah Restaurant & Bar",
+      "status": "confirmed",
+      "dispute": "Choice-locked, not chapter-locked. Cash alternative: GTABase $12,500 vs Vice Atlas/GTA6Info $15,000. Ledger chapter: Chapter 1.",
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 All Weapon Variants Locations",
+          "url": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+        },
+        {
+          "title": "GTABase – Furry DW-9",
+          "url": "https://www.gtabase.com/gta-6/weapons/furry-dw-9"
+        },
+        {
+          "title": "www.gtabase.com",
+          "url": "https://www.gtabase.com/gta-6/weapons/furry-dw-9"
+        },
+        {
+          "title": "game8.co",
+          "url": "https://game8.co/games/GTA-6/archives/640535"
+        },
+        {
+          "title": "mappulse.gg",
+          "url": "https://mappulse.gg/gta-6/unique-weapons"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Unique weapons",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "cpd-moreland-850",
+      "existing_ledger": "weapons",
+      "existing_id": "cpd-moreland-850",
+      "tracker_storage_key": "leonida-files.found.v1",
+      "name": "CPD Moreland 850",
+      "item_type": "Gun",
+      "chapter": "Any Chapter (secret / random encounter)",
+      "mission": "By Invitation Only (Capri Cops secret mission)",
+      "cutoff": "Leaving the cells without the gun",
+      "why_missable": "Missable if you leave the cells without taking the shotgun from the police car trunk.",
+      "location": "Open trunk of a police car by the exit of the hidden cells in the secret 'By Invitation Only' mission.",
+      "steps": [
+        "In Capri (an X post says Beacon Circle), get a 1- or 2-star wanted level from the Capri police and surrender.",
+        "The cops lock you in a hidden cage, which starts the secret mission 'By Invitation Only' ('Capri Cops Kidnap You').",
+        "Break out of the cells.",
+        "Before you escape, take the shotgun from the open trunk of the police car on the right of the exit. If you leave without it you may never get it again."
+      ],
+      "map_ref": "Capri, Mariana County",
+      "status": "confirmed",
+      "dispute": "GTABase lists Chapter 3, GrandSix says play it from Chapter 3, and an X post says Chapter 3. Game8 says it can be triggered in Chapter 2 after the Coffee Break mission; GrandSix notes Pro-Gamer.gg says the same.",
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 All Weapon Variants Locations",
+          "url": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+        },
+        {
+          "title": "Game8 – Missables and Points of No Return",
+          "url": "https://game8.co/games/gta-6/archives/638531"
+        },
+        {
+          "title": "www.gtabase.com",
+          "url": "https://www.gtabase.com/gta-6/weapons/cpd-moreland-850"
+        },
+        {
+          "title": "gtatown.com",
+          "url": "https://gtatown.com/locations/cpd-moreland-850"
+        },
+        {
+          "title": "gtaforever.com",
+          "url": "https://gtaforever.com/gta-6/map/unique-weapon/"
+        }
+      ],
+      "youtube_id": "UbxIGGcT2SI",
+      "x_post_url": "https://x.com/i/status/2125990738005549405",
+      "group": "Unique weapons",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "brainwasher-1922",
+      "existing_ledger": "weapons",
+      "existing_id": "brainwasher-1922",
+      "tracker_storage_key": "leonida-files.found.v1",
+      "name": "Brainwasher 1922",
+      "item_type": "Gun",
+      "chapter": "Any Chapter (secret / random encounter)",
+      "mission": "Project Rumba (President Russo secret questline)",
+      "cutoff": "Leaving the Big Pine bunker without it (reported)",
+      "why_missable": "GTABase marks it Missable; reports say it can despawn if you leave the bunker without picking it up.",
+      "location": "A reward for completing the secret Project Rumba (Brainwashing) mission in the Big Pine bunker: after you kill President Russo and exit the brainwashing program, it is next to the TV in the brainwashing room.",
+      "steps": [
+        "A reward for completing the secret Project Rumba (Brainwashing) mission in the Big Pine bunker: after you kill President Russo and exit the brainwashing program, it is next to the TV in the brainwashing room.",
+        "The pistol you pick up in the lab during the program is a standard 1922."
+      ],
+      "map_ref": "Grassrivers, south of The Salty Nut Shack",
+      "status": "community-reported",
+      "dispute": "GTA6Info says it is picked up inside the brainwashing program; GTABase says the pistol inside is a standard 1922 and the Brainwasher is next to the TV after you exit. PowerPyx does not mark it missable.",
+      "sources": [
+        {
+          "title": "GTABase – Brainwasher 1922",
+          "url": "https://www.gtabase.com/gta-6/weapons/brainwasher-1992"
+        },
+        {
+          "title": "game8.co",
+          "url": "https://game8.co/games/GTA-6/archives/640513"
+        },
+        {
+          "title": "mappulse.gg",
+          "url": "https://mappulse.gg/gta-6/unique-weapons"
+        },
+        {
+          "title": "www.powerpyx.com",
+          "url": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Unique weapons",
+      "related_existing": [
+        {
+          "ledger": "secrets",
+          "id": "egg-russo-bunkers-project-rumba"
+        }
+      ],
+      "include_on_page": "yes"
+    },
+    {
+      "id": "hellspawn-comshot-12",
+      "existing_ledger": "weapons",
+      "existing_id": "hellspawn-comshot-12",
+      "tracker_storage_key": "leonida-files.found.v1",
+      "name": "Hellspawn Comshot 12",
+      "item_type": "Gun",
+      "chapter": "Any Chapter (secret / random encounter)",
+      "mission": "Defeat Satan (Circles of Hell secret encounter)",
+      "cutoff": "Leaving the campsite without picking it up (per the missable tag)",
+      "why_missable": "GTABase marks it Missable.",
+      "location": "Next to the carved wooden throne at the campsite, as the reward for the secret Satan fight.",
+      "steps": [
+        "Go alone, with no partner tagging along, to the Circles of Hell house on Gellhorn Ave in northern Port Gellhorn. Go between midnight and 4 a.m. in-game, from Chapter 2 on. The painted wall reads 'Welcome to the Hell hole'.",
+        "Talk to the metalheads Beelzebub and Dave, pick 'Having Fun?' then 'It's Good'.",
+        "Wait for Steve the Serpent's van, talk to Dave at the back and pick 'Get In'.",
+        "At the campsite, walk to the bonfire and hold L2 or LT to look into the fire. You wake in Hell with an unlimited-ammo shotgun.",
+        "Beat Satan. Kill an exploding demon to turn his health bar red, then shoot him.",
+        "You wake at the throne. Pick up the Hellspawn Comshot 12 beside it before leaving. You also get a permanent max-health boost."
+      ],
+      "map_ref": "Port Gellhorn and Mount Mountain, Kelly County",
+      "status": "community-reported",
+      "dispute": "Only GTABase's Missable tag was found; no guide explains a cutoff, and the encounter can be repeated is not stated. Chapter disputed: Game8 Chapter 1 vs GTABase/Dot Esports Chapter 2.",
+      "sources": [
+        {
+          "title": "dotesports.com",
+          "url": "https://dotesports.com/gta/guides/gta-6-hell-satan-port-gellhorn"
+        },
+        {
+          "title": "www.vice.com",
+          "url": "https://www.vice.com/en/article/gta-6-hellspawn-shotgun-satan-easter-egg/"
+        },
+        {
+          "title": "www.gtabase.com",
+          "url": "https://www.gtabase.com/gta-6/weapons/hellspawn-comshot-12"
+        },
+        {
+          "title": "gtatown.com",
+          "url": "https://gtatown.com/locations/hellspawn-comshot-12"
+        }
+      ],
+      "youtube_id": "fA3vpQtDNgo",
+      "x_post_url": "https://x.com/i/status/2124332947188904256",
+      "group": "Unique weapons",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "marabunta-grande-hobo",
+      "existing_ledger": "weapons",
+      "existing_id": "marabunta-grande-hobo",
+      "tracker_storage_key": "leonida-files.found.v1",
+      "name": "Marabunta Grande Hobo",
+      "item_type": "Gun",
+      "chapter": "Any Chapter (secret / random encounter)",
+      "mission": "Store Hostage Rescue random event (Hamlet Storage)",
+      "cutoff": "Only appears during the random event (PowerPyx)",
+      "why_missable": "PowerPyx marks it MISSABLE because it seems to appear only during the Store Hostage Rescue random event.",
+      "location": "Found inside the warehouse behind the pawn shop in Hamlet.",
+      "steps": [
+        "Found inside the warehouse behind the pawn shop in Hamlet.",
+        "It seems to show up only during the Store Hostage Rescue random event there, when M7 gang members are torturing the store manager."
+      ],
+      "map_ref": "Hamlet, Vice City, next to Hamlet Pawn",
+      "status": "community-reported",
+      "dispute": "Disputed: search summaries of current guides say it is not missable and the event can be reset by leaving and returning; Vice Atlas and Output Lag list an open gun case at Hamlet Storage from Chapter 1.",
+      "sources": [
+        {
+          "title": "PowerPyx – GTA 6 All Weapon Variants Locations",
+          "url": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+        },
+        {
+          "title": "GTABase – Marabunta Grande Hobo",
+          "url": "https://www.gtabase.com/gta-6/weapons/marabunta-grande-hobo"
+        },
+        {
+          "title": "game8.co",
+          "url": "https://game8.co/games/GTA-6/archives/641101"
+        },
+        {
+          "title": "mappulse.gg",
+          "url": "https://mappulse.gg/gta-6/unique-weapons"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "Unique weapons",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-hourglass-optional-missions",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Other hourglass optional missions (general rule)",
+      "item_type": "Side Mission",
+      "chapter": "Any Chapter (story-wide)",
+      "mission": "Free roam",
+      "cutoff": "A while after they appear",
+      "why_missable": "Optional missions with an hourglass icon fail after a while.",
+      "location": "Map-wide.",
+      "steps": [
+        "Start hourglass missions as soon as they appear, ideally from a fresh manual save."
+      ],
+      "map_ref": "Leonida (map-wide)",
+      "status": "confirmed",
+      "dispute": "Optional missions with black icons and pink letters can also drop off the map as the story moves on (PowerPyx).",
+      "sources": [
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "Output Lag – GTA 6 Missables: What You Lose After Chapter 1",
+          "url": "https://outputlag.com/guides/gta-6-missables/"
+        },
+        {
+          "title": "GTA6 Briefing – GTA 6 Missables: Every One by Chapter",
+          "url": "https://gta6briefing.com/guides/gta-6-missables"
+        },
+        {
+          "title": "PowerPyx – GTA 6 Trophy Guide & Roadmap",
+          "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "General rules",
+      "include_on_page": "yes"
+    },
+    {
+      "id": "missable-story-choice-outcomes",
+      "existing_ledger": null,
+      "existing_id": null,
+      "tracker_storage_key": "leonida-files.missables.found.v1",
+      "name": "Alternate outcomes of story choices (e.g. Hey Arnold!)",
+      "item_type": "Other",
+      "chapter": "Any Chapter (story-wide)",
+      "mission": "Story missions with choices",
+      "cutoff": "The moment you choose",
+      "why_missable": "There is no mission replay, so the outcome you did not choose is gone on that save.",
+      "location": "Story missions.",
+      "steps": [
+        "Make a manual save before story choices."
+      ],
+      "map_ref": "Story",
+      "status": "confirmed",
+      "dispute": null,
+      "sources": [
+        {
+          "title": "Output Lag – GTA 6 Missables: What You Lose After Chapter 1",
+          "url": "https://outputlag.com/guides/gta-6-missables/"
+        },
+        {
+          "title": "Game-Checklists – GTA 6 Missables: Full List for Every Chapter",
+          "url": "https://game-checklists.com/gta6/guides/missables/"
+        },
+        {
+          "title": "GTA Top – GTA 6 Missables & Points of No Return by Chapter",
+          "url": "https://gta-top.com/en/gta-6/missables"
+        }
+      ],
+      "youtube_id": null,
+      "x_post_url": null,
+      "group": "General rules",
+      "include_on_page": "yes"
+    }
+  ],
+  "excluded_or_not_missable": [
+    {
+      "name": "Moses' Sultan",
+      "existing": {
+        "ledger": "cars",
+        "id": "moses-sultan"
+      },
+      "reason": "Tagged \"Missable\" by GTA VI Pros only; search results of other guides say Collect Moses' Gift stays available after the story."
+    },
+    {
+      "name": "Sal's Chino",
+      "existing": {
+        "ledger": "cars",
+        "id": "sals-chino"
+      },
+      "reason": "Tagged \"Missable\" by GTA VI Pros only; other guides say the Sal encounter is a repeatable random daytime encounter. Warning found: do not refuse to help Sal or he dies."
+    },
+    {
+      "name": "Born Free Deviant / Axanthic Transgressor (Wyman Classic Car Collection)",
+      "existing": {
+        "ledger": "cars",
+        "id": "born-free-deviant"
+      },
+      "reason": "Tagged \"Missable\" by GTA VI Pros only; other guides say the collection remains available after the story."
+    },
+    {
+      "name": "Tropical Manchez",
+      "existing": {
+        "ledger": "cars",
+        "id": "tropical-manchez"
+      },
+      "reason": "Tagged \"Missable\" by GTA VI Pros only; other guides describe an open-world robbery available from Chapter 1."
+    },
+    {
+      "name": "Andy's jacket for Lucia",
+      "reason": "Included as a disputed entry only; Game-Checklists says players report it is not lost."
+    },
+    {
+      "name": "Bae-Luxe's Bat (melee)",
+      "reason": "Search results say it is automatically awarded after the Chapter 3 mission Cooties; PowerPyx lists it as automatically obtained. No melee variant was found marked missable by PowerPyx."
+    },
+    {
+      "name": "Donnie's Knife and other unique melee (melee)",
+      "reason": "PowerPyx lists the 9 melee variants without a MISSABLE tag; Donnie's Knife is available after Swamped per search results."
+    },
+    {
+      "name": "Shirley's Penumbra",
+      "reason": "Game-Checklists lists \"Shirley's Penumbra (reward car)\" with the deadline \"keep it safe after the reward\" (lost if wrecked or left behind), not a chapter cutoff; another search summary says it remains available in Key Lento later. Not a Standout on the Cars page."
+    },
+    {
+      "name": "Marbelle Hotel haunting",
+      "existing": {
+        "ledger": "secrets",
+        "id": "egg-marbelle-hotel"
+      },
+      "reason": "Ledger marks missable=true only because opening the safe early skips the fog sequence; no chapter cutoff and the reward is still obtainable. Not a missable item."
+    },
+    {
+      "name": "Kenton treasure dives, home console, Thrillbillies, yard sales after Chapter 2, impounded cars in Port Gellhorn",
+      "reason": "Pause or become temporarily unavailable but return later (Game-Checklists, Output Lag, PowerPyx)."
+    },
+    {
+      "name": "Raul's CQB 556 and Raul's Heist 556 (Sunset)",
+      "existing": {
+        "ledger": "weapons",
+        "id": "rauls-cqb-556"
+      },
+      "reason": "Given automatically by Jason opening Raul's gun locker during Sunset; no source marks them missable."
+    },
+    {
+      "name": "Irredeemable Criminal Profile",
+      "reason": "Permanent state, but it is not an item and blocks no trophy."
+    }
+  ],
+  "gaps": [
+    "No melee weapon was verified as missable; a Melee page does not exist on the site yet.",
+    "Cutoffs for Vanessa's Growler (end of Chapter 3 vs leaving the apartment in Ocean Beach), Pete's KZ-59 chapter, and the Shayna call trigger differ between guides.",
+    "Starlet Motel cards/magazines: guides disagree whether copies elsewhere make them recoverable.",
+    "gta6missables.com was reviewed and rejected as a source: it lists out-of-game places (Cayo Perico, Vespucci) and mismatched weapon names.",
+    "GameSpot pages returned 403 and were not read directly."
+  ],
+  "summary": {
+    "total_items": 78,
+    "by_chapter": {
+      "Prologue": 1,
+      "Chapter 1": 28,
+      "Chapter 2": 15,
+      "Chapter 3": 16,
+      "Chapter 4": 8,
+      "Chapter 5": 2,
+      "Any Chapter — Secret/Random Encounters": 6,
+      "Any Chapter — Story-Wide Rules": 2
+    },
+    "by_type": {
+      "Other": 20,
+      "Loot": 19,
+      "Side Mission": 14,
+      "Car": 10,
+      "Gun": 13,
+      "Secret": 2
+    },
+    "by_status": {
+      "community-reported": 22,
+      "confirmed": 48,
+      "unverified": 8
+    },
+    "by_existing_ledger": {
+      "new": 43,
+      "loot": 15,
+      "weapons": 12,
+      "cars": 6,
+      "secrets": 2
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T12:10:49-05:00",
-  "last_updated_text": "Wednesday, Dec 16, 2026, 12:10 PM ET",
+  "last_updated": "2026-12-17T11:40:00-05:00",
+  "last_updated_text": "Thursday, Dec 17, 2026, 11:40 AM ET",
   "game_status": {
     "released": "2026-11-19",
     "platforms": [
@@ -55,5 +55,33 @@
     "WAiNK Scans": 108,
     "Ahol Street Art": 112,
     "1010 Murals": 5
+  },
+  "missable_counts": {
+    "total": 78,
+    "by_chapter": {
+      "Prologue": 1,
+      "Chapter 1": 28,
+      "Chapter 2": 15,
+      "Chapter 3": 16,
+      "Chapter 4": 8,
+      "Chapter 5": 2,
+      "Any Chapter — Secret/Random Encounters": 6,
+      "Any Chapter — Story-Wide Rules": 2
+    },
+    "by_type": {
+      "Gun": 13,
+      "Car": 10,
+      "Loot": 19,
+      "Side Mission": 14,
+      "Secret": 2,
+      "Other": 20
+    },
+    "by_status": {
+      "confirmed": 48,
+      "community-reported": 22,
+      "unverified": 8
+    },
+    "linked_to_existing_ledgers": 35,
+    "missables_only": 43
   }
 }
