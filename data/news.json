@@ -1,6 +1,62 @@
 {
-  "generated": "2026-12-18T09:15:00-05:00",
+  "generated": "2026-12-21T09:10:00-05:00",
   "items": [
+    {
+      "date": "2026-12-21",
+      "kind": "Industry",
+      "title": "Take-Two sends cease-and-desist notices to unofficial GTA 6 PC port developers",
+      "summary": "Two members of Project Whiplash, a group building a Windows compatibility layer to run leaked console builds of GTA 6 on PC, stepped away after receiving cease-and-desist letters from Take-Two Interactive. This follows earlier DMCA takedowns of thousands of GitHub repositories and security warnings from Huntress that fake GTA 6 PC installers on GitHub are spreading password and crypto stealers.",
+      "sources": [
+        {
+          "label": "IGN India: Take-Two cease-and-desist notices",
+          "url": "https://in.ign.com/grand-theft-auto-vi/280092/gta-vi-take-two-interactive-has-sent-cease-and-desist-notices-to-group-unofficially-porting-the-game"
+        },
+        {
+          "label": "GTA Town: this week, Dec 14–20",
+          "url": "https://gtatown.com/news/gta-6-this-week-dec-14-dec-20"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "Community",
+      "title": "Rockstar insider Tex2 debunks viral GTA 6 Online datamine leaks",
+      "summary": "On December 20, longtime Rockstar dataminer Tex2 shut down viral GTA 6 Online datamine claims alleging crossplay, Shark Cards, and gold bars, explaining on GTAForums that strings like CrossNetworkFriend and MatchmakingService are standard Xbox GDK references and confirm nothing.",
+      "sources": [
+        {
+          "label": "VICE: GTA 6 Online leaks debunked",
+          "url": "https://www.vice.com/en/article/gta-6-online-leaks-debunked-rockstar-insider/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "Platform status",
+      "title": "Warning over fake Update 1.004 patch notes; Dec 8 build still latest",
+      "summary": "As of December 21, 2026, Rockstar has announced no Update 1.004. Circulating 1.004 patch notes recycle the December 8 fixes (Fully Catered, Power Play, The Cartel Heist) under fresh dates. Title Update 01.003.001 (PS5) / 1.0.3.1 (Xbox Series X|S) from December 8 remains the latest official patch.",
+      "sources": [
+        {
+          "label": "VoxelUpdates: fake 1.004 notes",
+          "url": "https://voxelupdates.com/articles/gta-vi-update-1-004-fake-patch-notes-not-out/"
+        },
+        {
+          "label": "Live Planet: 1.004 not out",
+          "url": "https://www.play-solve-planet.com/en/guides/gta-vi-update-1-004-non-uscito-ultima-patch-8-dicembre"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "Industry",
+      "title": "Iran bans sale and distribution of GTA 6",
+      "summary": "Iran's National Foundation for Computer Games banned retail and online sales of GTA 6 on December 19, citing violence, nudity, sexual content, and drug and alcohol use.",
+      "sources": [
+        {
+          "label": "GTA Town: this week, Dec 14–20",
+          "url": "https://gtatown.com/news/gta-6-this-week-dec-14-dec-20"
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "kind": "Platform status",
