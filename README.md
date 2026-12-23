@@ -2,7 +2,7 @@
 
 Static fan site for Grand Theft Auto VI: unique weapon locations, standout vehicles, high-value loot, hidden controller techniques, secrets, and missable items across Leonida, plus news and patch notes. Intended to be published at https://317chris.github.io/GTA6/ (repo `317chris/GTA6`), alongside the `Yankees` and `Games` Pages repos.
 
-**Last updated:** Friday, Dec 18, 2026, 9:15 AM ET
+**Last updated:** Wednesday, Dec 23, 2026, 9:15 AM ET
 
 That line is the refresh time. It is stored in `data/meta.json` as `last_updated` (ISO 8601 with an Eastern offset) and written into the HTML as plain text, the same way the Yankees site does it, so visitors see it even if JavaScript does not run.
 
@@ -13,7 +13,7 @@ That line is the refresh time. It is stored in `data/meta.json` as `last_updated
 - [cars.html](cars.html): 282 unique vehicles (21 Super Cars, 12 Sports Cars, 44 Muscle Cars, 27 SUVs & Off-Road, 24 Coupes, 55 Motorcycles & Bikes, 24 Pickups & Trucks, 18 Boats & Watercraft, 16 Vans, 16 Aircraft, 13 Golf Carts & Utility, 12 Sedans), the 281 Standout vehicles plus the Paul Walker tribute Penumbra. Same card pattern as the guns page, including the found checklist. A collapsible table lists 277 base models. `rare-cars.html` redirects here.
 - [loot.html](loot.html): 1,125 finds in 17 categories (35 Luxury Watches, 11 Jewelry & Fenceable Valuables, 31 Cash Stashes & Safes, 40 Illegal Operations, 8 Vault & Heist Scores, 14 Small Bank Jobs, 7 Payday Loans, 35 Smash 'N' Grabs, 41 Kenton's Treasures, 480 Collectible Cards, 125 Cocaine Flamingos, 108 WAiNK Scans, 112 Ahol Street Art, 33 Underwater Discoveries, 34 Magazines, Books & Book Swaps, 6 Messages in a Bottle, 5 1010 Murals). Full cards for the high-value categories and compact checklists for the collectible sets, rendered from `data/loot.json`. Found progress stays on `leonida-files.loot.found.v1`. `rare-loot.html` redirects here.
 - [controls.html](controls.html): 93 non-obvious controller techniques in ten categories, with Xbox and PlayStation inputs. The platform choice is saved in this browser. The page is a quick reference and does not track progress.
-- [secrets.html](secrets.html): 78 Easter eggs, secret encounters, and mysteries in eight categories. Done-it progress uses its own storage key, `leonida-files.secrets.found.v1`. Checked cards collapse to a green row until opened again.
+- [secrets.html](secrets.html): 88 Easter eggs, secret encounters, and mysteries in eight categories. Done-it progress uses its own storage key, `leonida-files.secrets.found.v1`. Checked cards collapse to a green row until opened again.
 - [missables.html](missables.html): 78 missable items in story order (1 Prologue, 28 Chapter 1, 15 Chapter 2, 16 Chapter 3, 8 Chapter 4, 2 Chapter 5, 6 secret or random encounters, 2 story-wide rules). 13 guns, 10 cars, 19 loot, 14 side missions, 2 secrets, and 20 other. 48 confirmed, 22 community-reported, 8 unverified. 35 share a checkbox with an existing ledger (12 weapons, 6 cars, 15 loot, 2 secrets). The other 43 use `leonida-files.missables.found.v1`. A collapsible section lists 12 commonly misreported items that are not missable.
 - [news.html](news.html): dated official news, patches, and notable community finds, each with a source link.
 
