@@ -1,6 +1,38 @@
 {
-  "generated": "2026-12-21T09:10:00-05:00",
+  "generated": "2026-12-23T09:15:00-05:00",
   "items": [
+    {
+      "date": "2026-12-22",
+      "kind": "Platform status",
+      "title": "Xbox Network sign-in outage locks digital GTA 6 players out for over 6 hours",
+      "summary": "Starting around 5:30 AM ET on Tuesday, December 22, a global Xbox Network sign-in and license-verification outage prevented many Xbox Series X|S owners from launching digital copies of GTA 6 for more than six hours; Xbox Support reported most players could sign back in by 11:08 AM ET. Physical disc copies on Xbox Series X and PS5 players were unaffected, and Rockstar's servers were not at fault. Title Update 01.003.001 (PS5) / 1.0.3.1 (Xbox) from December 8 remains the latest official patch as of December 23, with no Update 1.004 or PC announcement yet.",
+      "sources": [
+        {
+          "label": "GTA BOOM: Xbox sign-in outage",
+          "url": "https://www.gtaboom.com/an-xbox-sign-in-outage-kept-some-gta-6-players-out-for-over-six-hours-on-december-22-5cfd"
+        },
+        {
+          "label": "EsportPort: Dec 23 news roundup",
+          "url": "https://esportport.com/gta-6-news-dec-23-2026-xbox-outage-justice-score-no-1-lucia-travis-scott-video/"
+        },
+        {
+          "label": "GTA Playbook: latest patch notes",
+          "url": "https://gtaplaybook.com/gta6/answers/patch-notes/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "Official",
+      "title": "Justice's Grand Theft Auto VI: Original Score debuts at No. 1 on Billboard Top Dance Albums",
+      "summary": "Released December 11, French electronic duo Justice's 51-track Grand Theft Auto VI: Original Score (featuring guests including Djo, Michael McDonald, and The Weeknd) debuted at No. 1 on Billboard's December 26-dated Top Dance Albums chart with 41,000 equivalent album units earned in the U.S. from December 11–17 (per Luminate). It is Justice's fourth No. 1 on the chart and makes them one of just five acts to top it across the 2000s, 2010s, and 2020s.",
+      "sources": [
+        {
+          "label": "Billboard: Justice score No. 1",
+          "url": "https://www.billboard.com/music/chart-beat/justice-grand-theft-auto-6-score-number-1-top-dance-albums-1236411933/"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "kind": "Industry",
