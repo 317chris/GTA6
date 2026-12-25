@@ -1,6 +1,38 @@
 {
-  "generated": "2026-12-23T09:15:00-05:00",
+  "generated": "2026-12-25T09:05:00-05:00",
   "items": [
+    {
+      "date": "2026-12-25",
+      "kind": "Platform status",
+      "title": "No GTA 6 Christmas update or snow in Leonida; Patch 1.003.001 remains latest",
+      "summary": "As of December 25, 2026, Rockstar Games has not released a holiday patch, Christmas event, or snow for GTA 6 on PS5 or Xbox Series X|S. Although snow weather assets exist in the game files and modded clips have circulated online, Rockstar's December 17–January 6 snow event is only for GTA Online (GTA 5). Update 01.003.001 (PS5) / 1.0.3.1 (Xbox Series X|S) from December 8 remains the latest GTA 6 patch. Players looking for holiday lights in Leonida can visit the permanent Key Lento Christmas House on Sunset Drive (now documented on the Secrets page).",
+      "sources": [
+        {
+          "label": "GTABites: Christmas update and snow",
+          "url": "https://www.gtabites.com/news/gta-6-christmas-update-snow"
+        },
+        {
+          "label": "Hypewire: latest patch notes",
+          "url": "https://hypewire.fyi/gta-6/gta-6-latest-update-patch-notes/"
+        },
+        {
+          "label": "Output Lag: Christmas House",
+          "url": "https://outputlag.com/guides/gta-6-christmas-house/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "Industry",
+      "title": "Unofficial GTA 6 PC port VODKA formally discontinued after Take-Two crackdown",
+      "summary": "Following Take-Two Interactive's mid-December cease-and-desist notices and GitHub DMCA takedowns (which removed over 2,400 repositories), developer SKUZA announced on December 24, 2026 that the unofficial VODKA PC compatibility project is discontinued (\"I will no longer be developing, maintaining, or distributing the project\"), just one day after releasing v0.9.2. Rockstar still has not announced an official PC release.",
+      "sources": [
+        {
+          "label": "Beebom: unofficial VODKA PC port taken down",
+          "url": "https://beebom.com/gta-6-unofficial-vodka-pc-port-taken-down/"
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "kind": "Platform status",
