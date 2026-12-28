@@ -1,6 +1,70 @@
 {
-  "generated": "2026-12-25T09:05:00-05:00",
+  "generated": "2026-12-28T09:15:00-05:00",
   "items": [
+    {
+      "date": "2026-12-28",
+      "kind": "Community",
+      "title": "Players uncover Ambrosia scam call center, CribCrash apartments, and attacking older lookalikes",
+      "summary": "Over Dec 26–28, explorers highlighted three notable free-roam discoveries across Leonida: an operational scam call center inside an Ambrosia garage, enterable furnished \"CribCrash\" apartments in Little Cuba fueling speculation about a cut Airbnb-style rental feature, and a random encounter near Port Gellhorn's Eager Beaver gas station where aggressive older lookalikes of Jason or Lucia attack the player. All three—along with the Manifest Canyon Nancy Buchanan cell-tower phone call mystery (code 6156)—are now documented on the Secrets page.",
+      "sources": [
+        {
+          "label": "GTAVICentre on X",
+          "url": "https://x.com/GTAVICentre/status/2137251666785358182"
+        },
+        {
+          "label": "GTA Xtreme: CribCrash",
+          "url": "https://www.gta-xtreme.com/en/gta-6-cribcrash"
+        },
+        {
+          "label": "Power Up Gaming: old clones",
+          "url": "https://powerupgaming.co.uk/2026/12/26/gta-6-players-attacked-old-clones-jason-lucia/"
+        },
+        {
+          "label": "IndiaTimes: old Jason and Lucia",
+          "url": "https://www.indiatimes.com/trending/how-to-find-old-jason-and-lucia-in-gta-6-exact-port-gellhorn-location-and-steps-to-trigger-the-bizarre-encounter-with-your-older-clones/articleshow/137076304.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "Patch watch",
+      "title": "Dataminer finds hidden 'Reduce Vignetting' setting in GTA 6 files; Patch 1.003.001 remains latest",
+      "summary": "Rockstar dataminer Tex2 reported that a recent GTA 6 patch quietly added an unannounced \"Reduce Vignetting\" option (\"softens camera vignetting effects\") to the game's files. The toggle is not yet visible in the Display menu, though Tex2 says Rockstar can switch it on server-side without a new download. As of Dec 28, Title Update 01.003.001 (PS5) / 1.0.3.1 (Xbox Series X|S) from Dec 8 remains the latest official patch, with no Update 1.004 released.",
+      "sources": [
+        {
+          "label": "GTA BOOM: hidden Reduce Vignetting setting",
+          "url": "https://www.gtaboom.com/dataminer-says-gta-6-files-contain-a-hidden-reduce-vignetting-setting-2bd5"
+        },
+        {
+          "label": "Insider Gaming: vignette datamine",
+          "url": "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer/"
+        },
+        {
+          "label": "GTA6Smash: latest patch notes",
+          "url": "https://gta6smash.com/news/gta-6-patch-notes-latest-version-next-update/"
+        },
+        {
+          "label": "SynthPotato on X",
+          "url": "https://x.com/SynthPotato/status/2136824311654568231"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "Community",
+      "title": "PlayStation trophy data shows ~11% of players have finished the GTA 6 story",
+      "summary": "Roughly one month after launch, PSNProfiles trophy tracking highlighted on Dec 26 shows 11.0% of tracked PlayStation players have earned the final-mission trophy (with a sharp drop from 57.3% to 28.2% during Chapter 3, and 0.1% holding the Platinum), while TrueAchievements puts Xbox story completion at 19% of 429,380 tracked players.",
+      "sources": [
+        {
+          "label": "GTA 6 News: story completion rate",
+          "url": "https://gta6news.gg/gta-6-story-completion-rate/"
+        },
+        {
+          "label": "GameRant on X",
+          "url": "https://x.com/GameRant/status/2136673381290287168"
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "kind": "Platform status",

@@ -5,7 +5,11 @@
   "items": [
     {
       "name": "Buntosaurus Bat",
-      "hint": "Batting cage at Dino Golf, Emerald Springs"
+      "hint": "IGN (https://www.ign.com/wikis/gta-6/Buntosaurus_Bat) and GTABase (https://www.gtabase.com/gta-6/weapons/brontasaurus-bat) both confirm it is inside the batting cages (right-hand cage, north end) at Dino Golf off SR-32 in Frogswater. Remaining in backlog because guns.html is firearms-only.",
+      "sources": [
+        "https://www.ign.com/wikis/gta-6/Buntosaurus_Bat",
+        "https://www.gtabase.com/gta-6/weapons/brontasaurus-bat"
+      ]
     }
   ]
 }
