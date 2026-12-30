@@ -1,8 +1,8 @@
 {
   "schema": "gta6-cars-ledger/1",
-  "generated": "2026-12-16",
-  "generated_for": "cars.html – 282 unique vehicles (281 Standout + the Paul Walker tribute Penumbra)",
-  "term_note": "Unique vehicles counted: 282 = 281 Standout Vehicles (the in-game Progress > Vehicles > Standout counter, per GTABase '0 / 281 standout vehicles found' and PowerPyx) + 1 hidden non-Standout one-off (the Paul Walker tribute Penumbra, already on the site as id penumbra-ff).",
+  "generated": "2026-12-30",
+  "generated_for": "cars.html – 283 documented vehicles (281 Standout + the Paul Walker tribute Penumbra + the community-reported alligator-loaded Blast at Mill Station)",
+  "term_note": "Unique vehicles counted on this page: 283 = 281 Standout Vehicles (the in-game Progress > Vehicles > Standout counter, per GTABase '0 / 281 standout vehicles found' and PowerPyx) + 1 hidden non-Standout one-off (the Paul Walker tribute Penumbra, already on the site as id penumbra-ff) + 1 community-reported spawn (the alligator-loaded Blast at Mill Station Radar Base, id alligator-blast-mill-station; sources do not call it a Standout).",
   "verification_values": {
     "confirmed": "2+ independent sources agree on location/method",
     "community_reported": "single source, or sources materially disagree",
@@ -38,7 +38,7 @@
       "id": "suvs-off-road",
       "name": "SUVs & Off-Road",
       "blurb": "GTABase SUVs 18 + Off-Road 9.",
-      "count_documented": 27
+      "count_documented": 28
     },
     {
       "id": "coupes",
@@ -6601,6 +6601,68 @@
       "powerpyx_location": "Mariana County > Watson Bay – ULTIMATE EDITION EXCLUSIVE – After Chapter 2 – Optional Mission: Thrillbillies , roughly within 1 in-game day you will be contacted by Wyman to pick up the Dominator Buggy from this garage. It will get a purple quest marker. This vehicle is exclusive to the Ultimate Edition. It’s not available in the Standard Edition.",
       "powerpyx_area": "Mariana County > Watson Bay",
       "dataset_area": null
+    },
+    {
+      "first_documented": "2026-12-30",
+      "last_verified": "2026-12-30",
+      "id": "alligator-blast-mill-station",
+      "name": "Alligator-loaded Blast at Mill Station Radar Base",
+      "category": "suvs-off-road",
+      "manufacturer": null,
+      "base_model": "Blast",
+      "class": null,
+      "standout_set": null,
+      "why_rare": "A Blast with a load of alligators strapped down in the back at Mill Station Radar Base.",
+      "region": "Grassrivers – Mill Station Radar Base, north of Watson Bay",
+      "location": "Mill Station Radar Base (an Illegal Operation site) in the Grassrivers, north of Watson Bay. The Blast is roughly 30 m west and 20 m south of the operation marker, about 65 m south of the old water tower, southwest side of the main building.",
+      "steps": [
+        "From Jim's Mini Mart on the north side of Watson Bay, go a little over 600 m north and 160 m east to Mill Station Radar Base in the Grassrivers.",
+        "Enter via the broken north checkpoint: climb the dumpster onto the roof and drop inside. Armed guards are present.",
+        "Find the Blast roughly 30 m west and 20 m south of the operation marker, about 65 m south of the old water tower, on the southwest side of the main building. Alligators are strapped down in the back.",
+        "A 1974 Declasse Vamos can also spawn about 45 m east (ordinary lock, no tracker).",
+        "Nearby: a yellow phone box on the north wall of the abandoned outbuilding, and a SCOOP container where players found $332."
+      ],
+      "keep_info": "Sources do not say whether this Blast can be registered.",
+      "map_ref": {
+        "region": "Grassrivers – north of Watson Bay",
+        "landmark": "Mill Station Radar Base, southwest side of the main building",
+        "coordinates": null,
+        "links": [
+          "https://allthings.how/gta-6-mill-station-radar-base-location/",
+          "https://www.magicgameworld.com/gta-6-the-blast-full-of-alligators-and-the-74-vamos-at-mill-station/"
+        ]
+      },
+      "video_urls": [],
+      "x_urls": [],
+      "sources": [
+        "https://www.magicgameworld.com/gta-6-the-blast-full-of-alligators-and-the-74-vamos-at-mill-station/",
+        "https://allthings.how/gta-6-mill-station-radar-base-location/"
+      ],
+      "verification": "community-reported",
+      "requirement_type": "free-roam",
+      "chapter": null,
+      "mission": null,
+      "unlock_note": "Free roam. No chapter is stated.",
+      "requirement_sources": [
+        "https://www.magicgameworld.com/gta-6-the-blast-full-of-alligators-and-the-74-vamos-at-mill-station/"
+      ],
+      "requirement_confidence": "community-reported",
+      "requirement_dispute": null,
+      "notes": "Single source for the alligator-loaded Blast (Magic Game World, Dec 29, 2026). AllThingsHow is used only as a map reference for Mill Station Radar Base. Manufacturer, class, and stats are not given by the sources used here. Not claimed as a Standout vehicle.",
+      "embed_video_id": null,
+      "ultimate_edition": false,
+      "missable": null,
+      "acquisition_type": "community-reported spawn (not claimed as a Standout)",
+      "gtabase_can_be_registered": null,
+      "gtabase_registration_price": null,
+      "gtabase_sell_value": null,
+      "gtabase_access": null,
+      "gtabase_tracker": null,
+      "speed": null,
+      "how_to_get": "At Mill Station Radar Base in the Grassrivers, north of Watson Bay. From Jim's Mini Mart on the north side of Watson Bay, a little over 600 m north and 160 m east. Enter via the broken north checkpoint (climb the dumpster onto the roof and drop inside); armed guards are present. The Blast is roughly 30 m west and 20 m south of the operation marker, about 65 m south of the old water tower, southwest side of the main building.",
+      "powerpyx_location": null,
+      "powerpyx_area": null,
+      "dataset_area": "Grassrivers – Watson Bay"
     },
     {
       "first_documented": "2026-12-16",
