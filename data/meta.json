@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-28T09:15:00-05:00",
-  "last_updated_text": "Monday, Dec 28, 2026, 9:15 AM ET",
+  "last_updated": "2026-12-30T09:08:00-05:00",
+  "last_updated_text": "Wednesday, Dec 30, 2026, 9:08 AM ET",
   "game_status": {
     "released": "2026-11-19",
     "platforms": [
@@ -22,11 +22,11 @@
     "Machine Guns": 2
   },
   "car_counts": {
-    "total": 282,
+    "total": 283,
     "Super Cars": 21,
     "Sports Cars": 12,
     "Muscle Cars": 44,
-    "SUVs & Off-Road": 27,
+    "SUVs & Off-Road": 28,
     "Coupes": 24,
     "Motorcycles & Bikes": 55,
     "Pickups & Trucks": 24,

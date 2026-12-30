@@ -1,6 +1,62 @@
 {
-  "generated": "2026-12-28T09:15:00-05:00",
+  "generated": "2026-12-30T09:08:00-05:00",
   "items": [
+    {
+      "date": "2026-12-30",
+      "kind": "Industry",
+      "title": "Actor sues Rockstar over Boobie Ike likeness; credited actor Mike Forbs responds",
+      "summary": "Actor George Anthony Richardson filed a lawsuit in New York, filing himself without a lawyer, against Take-Two and Rockstar claiming GTA VI's Boobie Ike uses his likeness. He says he worked with Rockstar from June 2022 on motion capture and voice. Mike Forbs, the credited Boobie Ike actor, publicly answered the claim.",
+      "sources": [
+        {
+          "label": "Kotaku: actor lawsuit over Boobie Ike likeness",
+          "url": "https://kotaku.com/actor-sues-rockstar-games-claiming-his-likeness-was-used-for-a-main-character-in-gta-6-2001014446"
+        },
+        {
+          "label": "Eurogamer: credited Boobie Ike actor hits back",
+          "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness"
+        },
+        {
+          "label": "GTA BOOM: Mike Forbs answers the likeness lawsuit",
+          "url": "https://www.gtaboom.com/boobie-ike-actor-mike-forbs-answers-the-gta-6-likeness-lawsuit-74a0"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "Patch watch",
+      "title": "Title Update 01.003.001 remains latest; Update 1.004 is not out",
+      "summary": "As of Dec 30, 2026, Title Update 01.003.001 (PS5) / 1.0.3.1 (Xbox) from Dec 8 is still the latest official GTA 6 patch. Update 1.004 is not out, and circulating \"1.004\" claims are fake.",
+      "sources": [
+        {
+          "label": "RM Update: 1.004 is not out",
+          "url": "https://rmupdate.com/2026/12/29/gta-6-update-1-004-fake-how-to-check-version/"
+        },
+        {
+          "label": "GamePro: Update 1.004 live ticker",
+          "url": "https://www.gamepro.de/artikel/gta-6-update-1004-patch-liveticker,3465287.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "Community",
+      "title": "New finds: Christmas Dubsta paint job, Lee Everett gravestone, and alligator-loaded Blast",
+      "summary": "New community finds documented on this site: the Christmas Dubsta Mystery Paint Job at One-Eyed Willie's and the Lee Everett gravestone (Secrets page), plus the alligator-loaded Blast at Mill Station Radar Base (Cars page).",
+      "sources": [
+        {
+          "label": "GTAVillage: Christmas Dubsta Mystery Paint Job",
+          "url": "https://gtavillage.com/gta-6/vehicles/10020-gta-6-christmas-dubsta-g-wagon-mystery-paint-job"
+        },
+        {
+          "label": "HappyGamer: Lee Everett gravestone",
+          "url": "https://happygamer.com/gta-6-lee-everett-gravestone-walking-dead-200120/"
+        },
+        {
+          "label": "Magic Game World: alligator Blast at Mill Station",
+          "url": "https://www.magicgameworld.com/gta-6-the-blast-full-of-alligators-and-the-74-vamos-at-mill-station/"
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "kind": "Community",
