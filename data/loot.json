@@ -18595,22 +18595,29 @@
       "repeatable": false,
       "repeatable_note": null,
       "ultimate": false,
-      "verification": "community-reported",
-      "notes": "Location/value from a single source per GTA6Resell (GTA Wiki); treat as community-reported until a second guide confirms.",
+      "verification": "confirmed",
+      "notes": "Upgraded to confirmed on 2027-01-01: xboxplay.games and RankedBoost both place the Lavinia (Purple) card in the red derailed train car at the Secret Trainwreck Camp. RankedBoost puts it on a metal shelf and says to bring a flashlight. xboxplay.games says to remove the barrels covering the planked roof hatch and not to use a propane canister, which can set the contents on fire. Chapter 1 / Gone Fishing is kept from the earlier single-source listing. The $150 yellow-car cash, $800 red-car table cash, and Redneck W-22 are not separate loot cards.",
       "why_rare": null,
       "sell_info": null,
-      "steps": [],
+      "steps": [
+        "Find the Secret Trainwreck Camp in the river south of the MacAlister Gold Mine (see the Secrets page).",
+        "Climb the green car at the water, cross the blue car onto the red roof.",
+        "Remove the barrels covering the planked roof hatch (or shoot the planks) and drop in. Avoid using a propane canister on the hatch, as it can set the contents on fire.",
+        "Inside the marijuana grow room, take the Lavinia (Purple) NINE1NINE Dancers card from the metal shelf. Bring a flashlight."
+      ],
       "map_ref": null,
       "sources": [
         "https://gta.wiki/w/Collectible_Card_Sets",
         "https://gta6resell.com/cards",
-        "https://gta6karte.de/en/collectibles/trading-cards/"
+        "https://gta6karte.de/en/collectibles/trading-cards/",
+        "https://xboxplay.games/gta-6/gta-6-secret-trainwreck-location-loot-guide-leonida-78099",
+        "https://rankedboost.com/gta/train-wreck/"
       ],
       "video_urls": [],
       "embed_video_id": null,
       "x_urls": [],
       "first_documented": "2026-12-16",
-      "last_verified": "2026-12-16",
+      "last_verified": "2027-01-01",
       "legacy": false,
       "embed_shared": false
     },
