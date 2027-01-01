@@ -1,6 +1,58 @@
 {
-  "generated": "2026-12-30T09:08:00-05:00",
+  "generated": "2027-01-01T09:23:00-05:00",
   "items": [
+    {
+      "date": "2027-01-01",
+      "kind": "Patch watch",
+      "title": "No new patch: Title Update 01.003.001 remains latest",
+      "summary": "Title Update 01.003.001 (PS5) / 1.0.3.1 (Xbox) from Dec 8 is still the latest as of Jan 1, 2027. Rockstar has not shipped a fourth patch.",
+      "sources": [
+        {
+          "label": "Swisher Post: GTA 6 updates and patch notes",
+          "url": "https://www.swisherpost.com/gaming/gta-6-updates-patch-notes-and-whats-next/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "Official",
+      "title": "No GTA VI New Year event",
+      "summary": "Rockstar's New Year event week (Dec 30 – Jan 6), with the free Maibatsu MonstroCiti, fireworks and login rewards, is for GTA Online, not GTA VI.",
+      "sources": [
+        {
+          "label": "The Click: GTA 6 New Year's event",
+          "url": "https://www.theclick.gg/gta-6-new-years-event/"
+        },
+        {
+          "label": "RockstarINTEL: GTA Online New Year 2027 event week",
+          "url": "https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "Community",
+      "title": "New secret: Secret Trainwreck Camp, plus two debunked rumors",
+      "summary": "New secret documented — the Secret Trainwreck Camp south of the MacAlister Gold Mine (Secrets page), plus two debunked rumors (rainbow 'New Year gift' supercar; five new story chapters in January).",
+      "sources": [
+        {
+          "label": "xboxplay.games: Secret Trainwreck",
+          "url": "https://xboxplay.games/gta-6/gta-6-secret-trainwreck-location-loot-guide-leonida-78099"
+        },
+        {
+          "label": "RankedBoost: train wreck",
+          "url": "https://rankedboost.com/gta/train-wreck/"
+        },
+        {
+          "label": "GTAVillage: rainbow Zorrusso fact check",
+          "url": "https://gtavillage.com/gta-6/guides/10157-gta-6-new-year-gift-rainbow-zorrusso-fact-check"
+        },
+        {
+          "label": "AllThingsHow: story expansion rumors",
+          "url": "https://allthings.how/gta-6-story-expansion-rumors/"
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "kind": "Industry",
@@ -54,6 +106,22 @@
         {
           "label": "Magic Game World: alligator Blast at Mill Station",
           "url": "https://www.magicgameworld.com/gta-6-the-blast-full-of-alligators-and-the-74-vamos-at-mill-station/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "Industry",
+      "title": "Alinea estimates 65.4 million GTA VI copies and about $5.7 billion",
+      "summary": "Alinea Analytics estimates GTA VI has sold 65.4 million copies for about $5.7 billion on PlayStation and Xbox since Nov 19 (data to Dec 28), including about 2.5 million copies / $203.9 million in the Dec 22–28 holiday week (+67% week over week), which puts it in the all-time top 10 best sellers. This is a third-party estimate; Take-Two's last official figures (Nov 20) were $3.79 billion day-one retail sales and 32.5 million pre-order copies.",
+      "sources": [
+        {
+          "label": "Chip Dispatch: Alinea 65 million estimate",
+          "url": "https://chipdispatch.com/articles/gta-vi-passes-65-million-copies-and-5-7-billion-alinea-estimates"
+        },
+        {
+          "label": "indy100: top 10 best sellers",
+          "url": "https://www.indy100.com/gaming/gta-6-live-copies-sold"
         }
       ]
     },

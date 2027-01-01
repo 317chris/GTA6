@@ -435,6 +435,20 @@
     var hash = (location.hash || "").replace("#", "");
     if (byCat[hash]) active = hash;
     apply();
+    if (hash && !byCat[hash]) {
+      var target = document.getElementById(hash);
+      if (!target) {
+        Array.prototype.forEach.call(document.querySelectorAll(".set-fold"), function (details) {
+          var list = sets[details.getAttribute("data-set-key")] || [];
+          if (list.some(function (item) { return item.id === hash; })) {
+            details.open = true;
+            ensureFull(details);
+          }
+        });
+        target = document.getElementById(hash);
+      }
+      if (target && target.scrollIntoView) target.scrollIntoView();
+    }
     if (input) input.addEventListener("input", apply);
   }
 
